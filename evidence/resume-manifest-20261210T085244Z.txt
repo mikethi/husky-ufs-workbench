@@ -1,0 +1,33 @@
+UTC=20261210T085244Z
+WORKSPACE=/home/builder/husky-ufs-online-20261210T081133Z
+UBOOT_BUILD_OUTPUT=/home/builder/husky-ufs-online-20261210T081133Z/build/sandbox
+PYTHON_VERSION=Python 3.14.4
+PYTHON_HEADER=/usr/include/python3.14/Python.h
+SWIG=/usr/bin/swig
+
+[uboot]
+https://github.com/u-boot/u-boot.git
+ddb50d58ee013903c11cb9a8f066cfe0b845b842
+
+[pmos-husky]
+https://github.com/mikethi/pmos-husky.git
+eda1fc4261ad6b2d16602898d51c5128db665c7a
+
+[linux-omamobile]
+https://github.com/mikethi/linux-omamobile.git
+d51b3a8692c303d2e0f60831050d0ae3fc6fecbe
+
+[omamobile]
+https://github.com/derekross/omamobile.git
+cbd411b37724dd2cb7f6c12674baa1451c2bb8f4
+
+[pixel-boot-control]
+https://github.com/Trijal08/pixel-boot-control.git
+f75cab4079b8317ebf525fa87f8caee8951eebf6
+
+[sandbox-config]
+CONFIG_SCSI=y
+CONFIG_UFS=y
+
+[sandbox-binary]
+1562e50ab2e1793171edb10c93a3cc447b73da542a371b9c252d696427855c76  /home/builder/husky-ufs-online-20261210T081133Z/build/sandbox/u-boot

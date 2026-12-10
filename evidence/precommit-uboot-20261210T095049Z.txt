@@ -1,0 +1,124 @@
++ inspect-husky-ufs-uboot-commit.sh:15: echo '=== READ-ONLY PRE-COMMIT INSPECTION ==='
+=== READ-ONLY PRE-COMMIT INSPECTION ===
++ inspect-husky-ufs-uboot-commit.sh:16: echo 'Workspace: /home/builder/husky-ufs-online-20261210T081133Z'
+Workspace: /home/builder/husky-ufs-online-20261210T081133Z
++ inspect-husky-ufs-uboot-commit.sh:17: echo 'U-Boot:    /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot'
+U-Boot:    /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot
++ inspect-husky-ufs-uboot-commit.sh:18: echo 'No staging, commits, source edits, or pushes.'
+No staging, commits, source edits, or pushes.
++ inspect-husky-ufs-uboot-commit.sh:20: [[ ! -d /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/.git ]]
++ inspect-husky-ufs-uboot-commit.sh:25: cd /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot
++ inspect-husky-ufs-uboot-commit.sh:26: echo
+
++ inspect-husky-ufs-uboot-commit.sh:27: echo '=== REPOSITORY IDENTITY ==='
+=== REPOSITORY IDENTITY ===
++ inspect-husky-ufs-uboot-commit.sh:28: git remote -v
+origin	https://github.com/u-boot/u-boot.git (fetch)
+origin	https://github.com/u-boot/u-boot.git (push)
++ inspect-husky-ufs-uboot-commit.sh:29: git branch --show-current
+main
++ inspect-husky-ufs-uboot-commit.sh:30: git rev-parse HEAD
+ddb50d58ee013903c11cb9a8f066cfe0b845b842
++ inspect-husky-ufs-uboot-commit.sh:32: echo
+
++ inspect-husky-ufs-uboot-commit.sh:33: echo '=== WORKTREE STATUS ==='
+=== WORKTREE STATUS ===
++ inspect-husky-ufs-uboot-commit.sh:34: git status --short --branch
+## main...origin/main
++ inspect-husky-ufs-uboot-commit.sh:36: echo
+
++ inspect-husky-ufs-uboot-commit.sh:37: echo '=== EXISTING CHANGE SUMMARY ==='
+=== EXISTING CHANGE SUMMARY ===
++ inspect-husky-ufs-uboot-commit.sh:38: git diff --stat
++ inspect-husky-ufs-uboot-commit.sh:39: git diff --cached --stat
++ inspect-husky-ufs-uboot-commit.sh:41: echo
+
++ inspect-husky-ufs-uboot-commit.sh:42: echo '=== WORKBENCH SCRIPTS ==='
+=== WORKBENCH SCRIPTS ===
++ inspect-husky-ufs-uboot-commit.sh:43: for f in "$HOME/menu.sh" "$HOME/resume-husky-ufs-online-build.sh" "$HOME/resume-husky-ufs-online-build-v1.sh" "$HOME/resume-husky-ufs-integration-v2.sh" "$HOME/resume-husky-ufs-integration-v3.sh"
++ inspect-husky-ufs-uboot-commit.sh:49: [[ -f /home/builder/menu.sh ]]
++ inspect-husky-ufs-uboot-commit.sh:50: sha256sum /home/builder/menu.sh
+dad7f230d136b1305aa0f99f6d6f26eb58ab828873a09d0e562d8adac8c3a655  /home/builder/menu.sh
++ inspect-husky-ufs-uboot-commit.sh:43: for f in "$HOME/menu.sh" "$HOME/resume-husky-ufs-online-build.sh" "$HOME/resume-husky-ufs-online-build-v1.sh" "$HOME/resume-husky-ufs-integration-v2.sh" "$HOME/resume-husky-ufs-integration-v3.sh"
++ inspect-husky-ufs-uboot-commit.sh:49: [[ -f /home/builder/resume-husky-ufs-online-build.sh ]]
++ inspect-husky-ufs-uboot-commit.sh:50: sha256sum /home/builder/resume-husky-ufs-online-build.sh
+80f2ca6356d7ce3e01af3aa3b260770d16c6f8ddf4f62affed6a0324cb9ff71d  /home/builder/resume-husky-ufs-online-build.sh
++ inspect-husky-ufs-uboot-commit.sh:43: for f in "$HOME/menu.sh" "$HOME/resume-husky-ufs-online-build.sh" "$HOME/resume-husky-ufs-online-build-v1.sh" "$HOME/resume-husky-ufs-integration-v2.sh" "$HOME/resume-husky-ufs-integration-v3.sh"
++ inspect-husky-ufs-uboot-commit.sh:49: [[ -f /home/builder/resume-husky-ufs-online-build-v1.sh ]]
++ inspect-husky-ufs-uboot-commit.sh:50: sha256sum /home/builder/resume-husky-ufs-online-build-v1.sh
+80f2ca6356d7ce3e01af3aa3b260770d16c6f8ddf4f62affed6a0324cb9ff71d  /home/builder/resume-husky-ufs-online-build-v1.sh
++ inspect-husky-ufs-uboot-commit.sh:43: for f in "$HOME/menu.sh" "$HOME/resume-husky-ufs-online-build.sh" "$HOME/resume-husky-ufs-online-build-v1.sh" "$HOME/resume-husky-ufs-integration-v2.sh" "$HOME/resume-husky-ufs-integration-v3.sh"
++ inspect-husky-ufs-uboot-commit.sh:49: [[ -f /home/builder/resume-husky-ufs-integration-v2.sh ]]
++ inspect-husky-ufs-uboot-commit.sh:50: sha256sum /home/builder/resume-husky-ufs-integration-v2.sh
+bad37dc31e24c23861551e2119485174550339e35b8d284841a8fa1e4996d5a5  /home/builder/resume-husky-ufs-integration-v2.sh
++ inspect-husky-ufs-uboot-commit.sh:43: for f in "$HOME/menu.sh" "$HOME/resume-husky-ufs-online-build.sh" "$HOME/resume-husky-ufs-online-build-v1.sh" "$HOME/resume-husky-ufs-integration-v2.sh" "$HOME/resume-husky-ufs-integration-v3.sh"
++ inspect-husky-ufs-uboot-commit.sh:49: [[ -f /home/builder/resume-husky-ufs-integration-v3.sh ]]
++ inspect-husky-ufs-uboot-commit.sh:50: sha256sum /home/builder/resume-husky-ufs-integration-v3.sh
+e5af92aace7bf8795f236905d413968917e4b6279dfcdaedc042b36cb397fba4  /home/builder/resume-husky-ufs-integration-v3.sh
++ inspect-husky-ufs-uboot-commit.sh:56: echo
+
++ inspect-husky-ufs-uboot-commit.sh:57: echo '=== WORKSPACE REPORTS AND EVIDENCE ==='
+=== WORKSPACE REPORTS AND EVIDENCE ===
++ inspect-husky-ufs-uboot-commit.sh:58: [[ -d /home/builder/husky-ufs-online-20261210T081133Z/evidence ]]
++ inspect-husky-ufs-uboot-commit.sh:59: find /home/builder/husky-ufs-online-20261210T081133Z/evidence -type f -printf '%P\t%s bytes\n'
++ inspect-husky-ufs-uboot-commit.sh:59: sort
+husky-package-files.txt	294 bytes
+husky.h.reference	2154 bytes
+husky_defconfig.reference	1387 bytes
+linux-husky-dt-hits.txt	12521279 bytes
+linux-omamobile-source.txt	412 bytes
+linux-ufs-driver-index.txt	40032 bytes
+linux-ufs-files.txt	12528 bytes
+linux-ufs-hardware-hits.txt	193325 bytes
+logs/v2-session-20261210T091621Z.txt	392105 bytes
+logs/v2-session-20261210T093520Z.txt	694829 bytes
+logs/v2-session-20261210T094009Z.txt	13260 bytes
+logs/v2-session-20261210T094426Z.txt	106302 bytes
+logs/v3-ufs-tests-20261210T093541Z.txt	689547 bytes
+omamobile-husky-files.txt	3265 bytes
+omamobile-husky-reference.txt	243922 bytes
+omamobile-source.txt	411 bytes
+omarchy-boot-tests-20261210T094432Z/omarchy-boot-test-discovery.txt	86264 bytes
+pixel-boot-control-source.txt	407 bytes
+pmos-husky-source.txt	388 bytes
+precommit-uboot-20261210T095049Z.txt	5091 bytes
+reports/v2-report-20261210T091621Z.txt	79440 bytes
+reports/v2-report-20261210T094009Z.txt	835 bytes
+reports/v3-ufs-test-report-20261210T093541Z.txt	29216 bytes
+resume-manifest-20261210T085244Z.txt	955 bytes
+sandbox-ufs-config.txt	27 bytes
+uboot-sandbox-build-20261210T083444Z.txt	5955 bytes
+uboot-sandbox-build-20261210T084346Z.txt	44211 bytes
+uboot-sandbox-build-20261210T085244Z.txt	629666 bytes
+uboot-sandbox-build.txt	2222 bytes
+uboot-source.txt	316 bytes
+uboot-ufs-audit.txt	53540 bytes
+ufs-config-20261210T083444Z.txt	27 bytes
+ufs-config-20261210T084346Z.txt	27 bytes
+ufs-config-20261210T085244Z.txt	27 bytes
+v3-ufs-discovery-20261210T093541Z/uboot-ufs-unit-tests.txt	90 bytes
+v3-ufs-discovery-20261210T093541Z/ufs-named-tests.txt	0 bytes
+v3-ufs-discovery-20261210T093541Z/ufs-referenced-test-files.txt	4398 bytes
++ inspect-husky-ufs-uboot-commit.sh:61: [[ -d /home/builder/husky-ufs-online-20261210T081133Z/build ]]
++ inspect-husky-ufs-uboot-commit.sh:62: find /home/builder/husky-ufs-online-20261210T081133Z/build -type f '(' -name '*.txt' -o -name '*.log' -o -name '*manifest*' ')' -printf '%P\t%s bytes\n'
++ inspect-husky-ufs-uboot-commit.sh:64: sort
+sandbox/include/generated/env.txt	543 bytes
++ inspect-husky-ufs-uboot-commit.sh:67: echo
+
++ inspect-husky-ufs-uboot-commit.sh:68: echo '=== MENU MIGRATION STATE ==='
+=== MENU MIGRATION STATE ===
++ inspect-husky-ufs-uboot-commit.sh:69: [[ -f /home/builder/menu.sh ]]
++ inspect-husky-ufs-uboot-commit.sh:70: grep -nE 'VERSIONED SCRIPTS|INTEGRATION ACTIONS|UFS repository tests|read -r choice' /home/builder/menu.sh
+23:VERSIONED SCRIPTS
+28:INTEGRATION ACTIONS
+36:  [10] UFS repository tests - V3 test discovery and safe execution
+47:        IFS= read -r choice || choice=q
++ inspect-husky-ufs-uboot-commit.sh:75: grep -nE 'V2 is now a reusable action library|menu\(\)' /home/builder/resume-husky-ufs-integration-v2.sh
+57:pause_menu() {
+274:# V2 is now a reusable action library.
++ inspect-husky-ufs-uboot-commit.sh:78: echo
+
++ inspect-husky-ufs-uboot-commit.sh:79: echo '=== INSPECTION COMPLETE ==='
+=== INSPECTION COMPLETE ===
++ inspect-husky-ufs-uboot-commit.sh:80: echo 'Report: /home/builder/husky-ufs-online-20261210T081133Z/evidence/precommit-uboot-20261210T095049Z.txt'
+Report: /home/builder/husky-ufs-online-20261210T081133Z/evidence/precommit-uboot-20261210T095049Z.txt

@@ -1,0 +1,618 @@
++ install-husky-ufs-workbench-into-uboot.sh:38: echo ==================================================
+==================================================
++ install-husky-ufs-workbench-into-uboot.sh:39: echo 'HUSKY UFS WORKBENCH INSTALLATION INTO U-BOOT'
+HUSKY UFS WORKBENCH INSTALLATION INTO U-BOOT
++ install-husky-ufs-workbench-into-uboot.sh:40: echo ==================================================
+==================================================
++ install-husky-ufs-workbench-into-uboot.sh:41: echo 'Workspace: /home/builder/husky-ufs-online-20261210T081133Z'
+Workspace: /home/builder/husky-ufs-online-20261210T081133Z
++ install-husky-ufs-workbench-into-uboot.sh:42: echo 'U-Boot:    /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot'
+U-Boot:    /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot
++ install-husky-ufs-workbench-into-uboot.sh:43: echo 'Branch:    contrib/husky-ufs-workbench'
+Branch:    contrib/husky-ufs-workbench
++ install-husky-ufs-workbench-into-uboot.sh:44: echo 'Install:   /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/tools/husky-ufs-workbench'
+Install:   /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/tools/husky-ufs-workbench
++ install-husky-ufs-workbench-into-uboot.sh:45: echo 'Mode:      local installation and validation only'
+Mode:      local installation and validation only
++ install-husky-ufs-workbench-into-uboot.sh:46: echo 'Forbidden: staging, committing, pushing, flashing, device writes'
+Forbidden: staging, committing, pushing, flashing, device writes
++ install-husky-ufs-workbench-into-uboot.sh:48: [[ -d /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/.git ]]
++ install-husky-ufs-workbench-into-uboot.sh:49: [[ -d /home/builder/husky-ufs-online-20261210T081133Z/evidence ]]
+++ install-husky-ufs-workbench-into-uboot.sh:50: git -C /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot branch --show-current
++ install-husky-ufs-workbench-into-uboot.sh:50: [[ main == main ]]
+++ install-husky-ufs-workbench-into-uboot.sh:53: git -C /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot remote get-url origin
++ install-husky-ufs-workbench-into-uboot.sh:53: ORIGIN=https://github.com/u-boot/u-boot.git
++ install-husky-ufs-workbench-into-uboot.sh:54: [[ https://github.com/u-boot/u-boot.git == https\://github\.com/u\-boot/u\-boot\.git ]]
+++ install-husky-ufs-workbench-into-uboot.sh:57: git -C /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot rev-parse HEAD
++ install-husky-ufs-workbench-into-uboot.sh:57: HEAD_BEFORE=ddb50d58ee013903c11cb9a8f066cfe0b845b842
++ install-husky-ufs-workbench-into-uboot.sh:58: echo 'Origin: https://github.com/u-boot/u-boot.git'
+Origin: https://github.com/u-boot/u-boot.git
++ install-husky-ufs-workbench-into-uboot.sh:59: echo 'Starting HEAD: ddb50d58ee013903c11cb9a8f066cfe0b845b842'
+Starting HEAD: ddb50d58ee013903c11cb9a8f066cfe0b845b842
+++ install-husky-ufs-workbench-into-uboot.sh:61: git -C /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot status --porcelain
++ install-husky-ufs-workbench-into-uboot.sh:61: [[ -n '' ]]
++ install-husky-ufs-workbench-into-uboot.sh:66: git -C /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot show-ref --verify --quiet refs/heads/contrib/husky-ufs-workbench
++ install-husky-ufs-workbench-into-uboot.sh:70: [[ ! -e /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/tools/husky-ufs-workbench ]]
++ install-husky-ufs-workbench-into-uboot.sh:72: echo
+
++ install-husky-ufs-workbench-into-uboot.sh:73: echo '=== VERIFY REQUIRED SCRIPT INPUTS ==='
+=== VERIFY REQUIRED SCRIPT INPUTS ===
++ install-husky-ufs-workbench-into-uboot.sh:74: for name in menu.sh resume-husky-ufs-online-build.sh resume-husky-ufs-online-build-v1.sh resume-husky-ufs-integration-v2.sh resume-husky-ufs-integration-v3.sh
++ install-husky-ufs-workbench-into-uboot.sh:80: [[ -f /home/builder/menu.sh ]]
++ install-husky-ufs-workbench-into-uboot.sh:81: bash -n /home/builder/menu.sh
++ install-husky-ufs-workbench-into-uboot.sh:82: sha256sum /home/builder/menu.sh
+dad7f230d136b1305aa0f99f6d6f26eb58ab828873a09d0e562d8adac8c3a655  /home/builder/menu.sh
++ install-husky-ufs-workbench-into-uboot.sh:74: for name in menu.sh resume-husky-ufs-online-build.sh resume-husky-ufs-online-build-v1.sh resume-husky-ufs-integration-v2.sh resume-husky-ufs-integration-v3.sh
++ install-husky-ufs-workbench-into-uboot.sh:80: [[ -f /home/builder/resume-husky-ufs-online-build.sh ]]
++ install-husky-ufs-workbench-into-uboot.sh:81: bash -n /home/builder/resume-husky-ufs-online-build.sh
++ install-husky-ufs-workbench-into-uboot.sh:82: sha256sum /home/builder/resume-husky-ufs-online-build.sh
+80f2ca6356d7ce3e01af3aa3b260770d16c6f8ddf4f62affed6a0324cb9ff71d  /home/builder/resume-husky-ufs-online-build.sh
++ install-husky-ufs-workbench-into-uboot.sh:74: for name in menu.sh resume-husky-ufs-online-build.sh resume-husky-ufs-online-build-v1.sh resume-husky-ufs-integration-v2.sh resume-husky-ufs-integration-v3.sh
++ install-husky-ufs-workbench-into-uboot.sh:80: [[ -f /home/builder/resume-husky-ufs-online-build-v1.sh ]]
++ install-husky-ufs-workbench-into-uboot.sh:81: bash -n /home/builder/resume-husky-ufs-online-build-v1.sh
++ install-husky-ufs-workbench-into-uboot.sh:82: sha256sum /home/builder/resume-husky-ufs-online-build-v1.sh
+80f2ca6356d7ce3e01af3aa3b260770d16c6f8ddf4f62affed6a0324cb9ff71d  /home/builder/resume-husky-ufs-online-build-v1.sh
++ install-husky-ufs-workbench-into-uboot.sh:74: for name in menu.sh resume-husky-ufs-online-build.sh resume-husky-ufs-online-build-v1.sh resume-husky-ufs-integration-v2.sh resume-husky-ufs-integration-v3.sh
++ install-husky-ufs-workbench-into-uboot.sh:80: [[ -f /home/builder/resume-husky-ufs-integration-v2.sh ]]
++ install-husky-ufs-workbench-into-uboot.sh:81: bash -n /home/builder/resume-husky-ufs-integration-v2.sh
++ install-husky-ufs-workbench-into-uboot.sh:82: sha256sum /home/builder/resume-husky-ufs-integration-v2.sh
+bad37dc31e24c23861551e2119485174550339e35b8d284841a8fa1e4996d5a5  /home/builder/resume-husky-ufs-integration-v2.sh
++ install-husky-ufs-workbench-into-uboot.sh:74: for name in menu.sh resume-husky-ufs-online-build.sh resume-husky-ufs-online-build-v1.sh resume-husky-ufs-integration-v2.sh resume-husky-ufs-integration-v3.sh
++ install-husky-ufs-workbench-into-uboot.sh:80: [[ -f /home/builder/resume-husky-ufs-integration-v3.sh ]]
++ install-husky-ufs-workbench-into-uboot.sh:81: bash -n /home/builder/resume-husky-ufs-integration-v3.sh
++ install-husky-ufs-workbench-into-uboot.sh:82: sha256sum /home/builder/resume-husky-ufs-integration-v3.sh
+e5af92aace7bf8795f236905d413968917e4b6279dfcdaedc042b36cb397fba4  /home/builder/resume-husky-ufs-integration-v3.sh
++ install-husky-ufs-workbench-into-uboot.sh:85: echo
+
++ install-husky-ufs-workbench-into-uboot.sh:86: echo '=== VERIFY INTENTIONAL CURRENT/V1 IDENTITY ==='
+=== VERIFY INTENTIONAL CURRENT/V1 IDENTITY ===
+++ install-husky-ufs-workbench-into-uboot.sh:87: awk '{print $1}'
+++ install-husky-ufs-workbench-into-uboot.sh:87: sha256sum /home/builder/resume-husky-ufs-online-build.sh
++ install-husky-ufs-workbench-into-uboot.sh:87: CURRENT_HASH=80f2ca6356d7ce3e01af3aa3b260770d16c6f8ddf4f62affed6a0324cb9ff71d
+++ install-husky-ufs-workbench-into-uboot.sh:88: sha256sum /home/builder/resume-husky-ufs-online-build-v1.sh
+++ install-husky-ufs-workbench-into-uboot.sh:88: awk '{print $1}'
++ install-husky-ufs-workbench-into-uboot.sh:88: V1_HASH=80f2ca6356d7ce3e01af3aa3b260770d16c6f8ddf4f62affed6a0324cb9ff71d
++ install-husky-ufs-workbench-into-uboot.sh:89: [[ 80f2ca6356d7ce3e01af3aa3b260770d16c6f8ddf4f62affed6a0324cb9ff71d == 80f2ca6356d7ce3e01af3aa3b260770d16c6f8ddf4f62affed6a0324cb9ff71d ]]
++ install-husky-ufs-workbench-into-uboot.sh:91: echo 'Confirmed: current build script and V1 are identical snapshots.'
+Confirmed: current build script and V1 are identical snapshots.
++ install-husky-ufs-workbench-into-uboot.sh:92: echo 80f2ca6356d7ce3e01af3aa3b260770d16c6f8ddf4f62affed6a0324cb9ff71d
+80f2ca6356d7ce3e01af3aa3b260770d16c6f8ddf4f62affed6a0324cb9ff71d
++ install-husky-ufs-workbench-into-uboot.sh:94: echo
+
++ install-husky-ufs-workbench-into-uboot.sh:95: echo '=== CREATE DEDICATED CONTRIBUTION BRANCH ==='
+=== CREATE DEDICATED CONTRIBUTION BRANCH ===
++ install-husky-ufs-workbench-into-uboot.sh:96: git -C /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot switch -c contrib/husky-ufs-workbench
+Switched to a new branch 'contrib/husky-ufs-workbench'
+++ install-husky-ufs-workbench-into-uboot.sh:97: git -C /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot rev-parse HEAD
++ install-husky-ufs-workbench-into-uboot.sh:97: [[ ddb50d58ee013903c11cb9a8f066cfe0b845b842 == ddb50d58ee013903c11cb9a8f066cfe0b845b842 ]]
++ install-husky-ufs-workbench-into-uboot.sh:100: echo
+
++ install-husky-ufs-workbench-into-uboot.sh:101: echo '=== CREATE WORKBENCH LAYOUT ==='
+=== CREATE WORKBENCH LAYOUT ===
++ install-husky-ufs-workbench-into-uboot.sh:102: mkdir -p /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/tools/husky-ufs-workbench/evidence
++ install-husky-ufs-workbench-into-uboot.sh:104: echo
+
++ install-husky-ufs-workbench-into-uboot.sh:105: echo '=== COPY WORKBENCH SCRIPTS ==='
+=== COPY WORKBENCH SCRIPTS ===
++ install-husky-ufs-workbench-into-uboot.sh:106: for name in "${SCRIPTS[@]}"
++ install-husky-ufs-workbench-into-uboot.sh:107: [[ -f /home/builder/menu.sh ]]
++ install-husky-ufs-workbench-into-uboot.sh:108: install -m 700 /home/builder/menu.sh /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/tools/husky-ufs-workbench/menu.sh
++ install-husky-ufs-workbench-into-uboot.sh:109: echo 'INSTALLED menu.sh'
+INSTALLED menu.sh
++ install-husky-ufs-workbench-into-uboot.sh:106: for name in "${SCRIPTS[@]}"
++ install-husky-ufs-workbench-into-uboot.sh:107: [[ -f /home/builder/resume-husky-ufs-online-build.sh ]]
++ install-husky-ufs-workbench-into-uboot.sh:108: install -m 700 /home/builder/resume-husky-ufs-online-build.sh /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/tools/husky-ufs-workbench/resume-husky-ufs-online-build.sh
++ install-husky-ufs-workbench-into-uboot.sh:109: echo 'INSTALLED resume-husky-ufs-online-build.sh'
+INSTALLED resume-husky-ufs-online-build.sh
++ install-husky-ufs-workbench-into-uboot.sh:106: for name in "${SCRIPTS[@]}"
++ install-husky-ufs-workbench-into-uboot.sh:107: [[ -f /home/builder/resume-husky-ufs-online-build-v1.sh ]]
++ install-husky-ufs-workbench-into-uboot.sh:108: install -m 700 /home/builder/resume-husky-ufs-online-build-v1.sh /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/tools/husky-ufs-workbench/resume-husky-ufs-online-build-v1.sh
++ install-husky-ufs-workbench-into-uboot.sh:109: echo 'INSTALLED resume-husky-ufs-online-build-v1.sh'
+INSTALLED resume-husky-ufs-online-build-v1.sh
++ install-husky-ufs-workbench-into-uboot.sh:106: for name in "${SCRIPTS[@]}"
++ install-husky-ufs-workbench-into-uboot.sh:107: [[ -f /home/builder/resume-husky-ufs-integration-v2.sh ]]
++ install-husky-ufs-workbench-into-uboot.sh:108: install -m 700 /home/builder/resume-husky-ufs-integration-v2.sh /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/tools/husky-ufs-workbench/resume-husky-ufs-integration-v2.sh
++ install-husky-ufs-workbench-into-uboot.sh:109: echo 'INSTALLED resume-husky-ufs-integration-v2.sh'
+INSTALLED resume-husky-ufs-integration-v2.sh
++ install-husky-ufs-workbench-into-uboot.sh:106: for name in "${SCRIPTS[@]}"
++ install-husky-ufs-workbench-into-uboot.sh:107: [[ -f /home/builder/resume-husky-ufs-integration-v3.sh ]]
++ install-husky-ufs-workbench-into-uboot.sh:108: install -m 700 /home/builder/resume-husky-ufs-integration-v3.sh /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/tools/husky-ufs-workbench/resume-husky-ufs-integration-v3.sh
++ install-husky-ufs-workbench-into-uboot.sh:109: echo 'INSTALLED resume-husky-ufs-integration-v3.sh'
+INSTALLED resume-husky-ufs-integration-v3.sh
++ install-husky-ufs-workbench-into-uboot.sh:106: for name in "${SCRIPTS[@]}"
++ install-husky-ufs-workbench-into-uboot.sh:107: [[ -f /home/builder/patch-resume-husky-ufs-build-deps.sh ]]
++ install-husky-ufs-workbench-into-uboot.sh:108: install -m 700 /home/builder/patch-resume-husky-ufs-build-deps.sh /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/tools/husky-ufs-workbench/patch-resume-husky-ufs-build-deps.sh
++ install-husky-ufs-workbench-into-uboot.sh:109: echo 'INSTALLED patch-resume-husky-ufs-build-deps.sh'
+INSTALLED patch-resume-husky-ufs-build-deps.sh
++ install-husky-ufs-workbench-into-uboot.sh:106: for name in "${SCRIPTS[@]}"
++ install-husky-ufs-workbench-into-uboot.sh:107: [[ -f /home/builder/migrate-husky-ufs-to-shared-menu.sh ]]
++ install-husky-ufs-workbench-into-uboot.sh:108: install -m 700 /home/builder/migrate-husky-ufs-to-shared-menu.sh /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/tools/husky-ufs-workbench/migrate-husky-ufs-to-shared-menu.sh
++ install-husky-ufs-workbench-into-uboot.sh:109: echo 'INSTALLED migrate-husky-ufs-to-shared-menu.sh'
+INSTALLED migrate-husky-ufs-to-shared-menu.sh
++ install-husky-ufs-workbench-into-uboot.sh:106: for name in "${SCRIPTS[@]}"
++ install-husky-ufs-workbench-into-uboot.sh:107: [[ -f /home/builder/inspect-husky-ufs-uboot-commit.sh ]]
++ install-husky-ufs-workbench-into-uboot.sh:108: install -m 700 /home/builder/inspect-husky-ufs-uboot-commit.sh /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/tools/husky-ufs-workbench/inspect-husky-ufs-uboot-commit.sh
++ install-husky-ufs-workbench-into-uboot.sh:109: echo 'INSTALLED inspect-husky-ufs-uboot-commit.sh'
+INSTALLED inspect-husky-ufs-uboot-commit.sh
++ install-husky-ufs-workbench-into-uboot.sh:106: for name in "${SCRIPTS[@]}"
++ install-husky-ufs-workbench-into-uboot.sh:107: [[ -f /home/builder/audit-husky-ufs-commit-payload.sh ]]
++ install-husky-ufs-workbench-into-uboot.sh:111: echo 'OPTIONAL SCRIPT NOT PRESENT: audit-husky-ufs-commit-payload.sh'
+OPTIONAL SCRIPT NOT PRESENT: audit-husky-ufs-commit-payload.sh
++ install-husky-ufs-workbench-into-uboot.sh:106: for name in "${SCRIPTS[@]}"
++ install-husky-ufs-workbench-into-uboot.sh:107: [[ -f /home/builder/audit-husky-ufs-script-paths.sh ]]
++ install-husky-ufs-workbench-into-uboot.sh:108: install -m 700 /home/builder/audit-husky-ufs-script-paths.sh /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/tools/husky-ufs-workbench/audit-husky-ufs-script-paths.sh
++ install-husky-ufs-workbench-into-uboot.sh:109: echo 'INSTALLED audit-husky-ufs-script-paths.sh'
+INSTALLED audit-husky-ufs-script-paths.sh
++ install-husky-ufs-workbench-into-uboot.sh:115: echo
+
++ install-husky-ufs-workbench-into-uboot.sh:116: echo '=== COPY REPORTS AND EVIDENCE ==='
+=== COPY REPORTS AND EVIDENCE ===
++ install-husky-ufs-workbench-into-uboot.sh:118: cp -a /home/builder/husky-ufs-online-20261210T081133Z/evidence/. /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/tools/husky-ufs-workbench/evidence/
++ install-husky-ufs-workbench-into-uboot.sh:119: echo 'Evidence copied from: /home/builder/husky-ufs-online-20261210T081133Z/evidence'
+Evidence copied from: /home/builder/husky-ufs-online-20261210T081133Z/evidence
++ install-husky-ufs-workbench-into-uboot.sh:121: echo
+
++ install-husky-ufs-workbench-into-uboot.sh:122: echo '=== MAKE SCRIPT REFERENCES RELOCATABLE ==='
+=== MAKE SCRIPT REFERENCES RELOCATABLE ===
++ install-husky-ufs-workbench-into-uboot.sh:123: python3 - /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/tools/husky-ufs-workbench
+UPDATED companion paths: menu.sh
+UPDATED companion paths: resume-husky-ufs-online-build.sh
+UPDATED companion paths: resume-husky-ufs-online-build-v1.sh
+UPDATED companion paths: resume-husky-ufs-integration-v2.sh
+UPDATED companion paths: resume-husky-ufs-integration-v3.sh
+UPDATED companion paths: patch-resume-husky-ufs-build-deps.sh
+UPDATED companion paths: migrate-husky-ufs-to-shared-menu.sh
+UPDATED companion paths: inspect-husky-ufs-uboot-commit.sh
+UPDATED companion paths: audit-husky-ufs-script-paths.sh
++ install-husky-ufs-workbench-into-uboot.sh:175: echo
+
++ install-husky-ufs-workbench-into-uboot.sh:176: echo '=== SET EXECUTABLE PERMISSIONS ==='
+=== SET EXECUTABLE PERMISSIONS ===
++ install-husky-ufs-workbench-into-uboot.sh:177: find /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/tools/husky-ufs-workbench -maxdepth 1 -type f -name '*.sh' -exec chmod 700 '{}' +
++ install-husky-ufs-workbench-into-uboot.sh:179: echo
+
++ install-husky-ufs-workbench-into-uboot.sh:180: echo '=== INSTALLED SCRIPT SYNTAX CHECK ==='
+=== INSTALLED SCRIPT SYNTAX CHECK ===
++ install-husky-ufs-workbench-into-uboot.sh:181: IFS=
+++ install-husky-ufs-workbench-into-uboot.sh:184: find /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/tools/husky-ufs-workbench -maxdepth 1 -type f -name '*.sh' -print0
++ install-husky-ufs-workbench-into-uboot.sh:181: read -r -d '' f
++ install-husky-ufs-workbench-into-uboot.sh:182: bash -n /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/tools/husky-ufs-workbench/audit-husky-ufs-script-paths.sh
++ install-husky-ufs-workbench-into-uboot.sh:183: echo 'SYNTAX_OK audit-husky-ufs-script-paths.sh'
+SYNTAX_OK audit-husky-ufs-script-paths.sh
++ install-husky-ufs-workbench-into-uboot.sh:181: IFS=
++ install-husky-ufs-workbench-into-uboot.sh:181: read -r -d '' f
++ install-husky-ufs-workbench-into-uboot.sh:182: bash -n /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/tools/husky-ufs-workbench/patch-resume-husky-ufs-build-deps.sh
++ install-husky-ufs-workbench-into-uboot.sh:183: echo 'SYNTAX_OK patch-resume-husky-ufs-build-deps.sh'
+SYNTAX_OK patch-resume-husky-ufs-build-deps.sh
++ install-husky-ufs-workbench-into-uboot.sh:181: IFS=
++ install-husky-ufs-workbench-into-uboot.sh:181: read -r -d '' f
++ install-husky-ufs-workbench-into-uboot.sh:182: bash -n /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/tools/husky-ufs-workbench/menu.sh
++ install-husky-ufs-workbench-into-uboot.sh:183: echo 'SYNTAX_OK menu.sh'
+SYNTAX_OK menu.sh
++ install-husky-ufs-workbench-into-uboot.sh:181: IFS=
++ install-husky-ufs-workbench-into-uboot.sh:181: read -r -d '' f
++ install-husky-ufs-workbench-into-uboot.sh:182: bash -n /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/tools/husky-ufs-workbench/resume-husky-ufs-integration-v3.sh
++ install-husky-ufs-workbench-into-uboot.sh:183: echo 'SYNTAX_OK resume-husky-ufs-integration-v3.sh'
+SYNTAX_OK resume-husky-ufs-integration-v3.sh
++ install-husky-ufs-workbench-into-uboot.sh:181: IFS=
++ install-husky-ufs-workbench-into-uboot.sh:181: read -r -d '' f
++ install-husky-ufs-workbench-into-uboot.sh:182: bash -n /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/tools/husky-ufs-workbench/resume-husky-ufs-online-build.sh
++ install-husky-ufs-workbench-into-uboot.sh:183: echo 'SYNTAX_OK resume-husky-ufs-online-build.sh'
+SYNTAX_OK resume-husky-ufs-online-build.sh
++ install-husky-ufs-workbench-into-uboot.sh:181: IFS=
++ install-husky-ufs-workbench-into-uboot.sh:181: read -r -d '' f
++ install-husky-ufs-workbench-into-uboot.sh:182: bash -n /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/tools/husky-ufs-workbench/resume-husky-ufs-online-build-v1.sh
++ install-husky-ufs-workbench-into-uboot.sh:183: echo 'SYNTAX_OK resume-husky-ufs-online-build-v1.sh'
+SYNTAX_OK resume-husky-ufs-online-build-v1.sh
++ install-husky-ufs-workbench-into-uboot.sh:181: IFS=
++ install-husky-ufs-workbench-into-uboot.sh:181: read -r -d '' f
++ install-husky-ufs-workbench-into-uboot.sh:182: bash -n /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/tools/husky-ufs-workbench/inspect-husky-ufs-uboot-commit.sh
++ install-husky-ufs-workbench-into-uboot.sh:183: echo 'SYNTAX_OK inspect-husky-ufs-uboot-commit.sh'
+SYNTAX_OK inspect-husky-ufs-uboot-commit.sh
++ install-husky-ufs-workbench-into-uboot.sh:181: IFS=
++ install-husky-ufs-workbench-into-uboot.sh:181: read -r -d '' f
++ install-husky-ufs-workbench-into-uboot.sh:182: bash -n /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/tools/husky-ufs-workbench/resume-husky-ufs-integration-v2.sh
++ install-husky-ufs-workbench-into-uboot.sh:183: echo 'SYNTAX_OK resume-husky-ufs-integration-v2.sh'
+SYNTAX_OK resume-husky-ufs-integration-v2.sh
++ install-husky-ufs-workbench-into-uboot.sh:181: IFS=
++ install-husky-ufs-workbench-into-uboot.sh:181: read -r -d '' f
++ install-husky-ufs-workbench-into-uboot.sh:182: bash -n /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/tools/husky-ufs-workbench/migrate-husky-ufs-to-shared-menu.sh
++ install-husky-ufs-workbench-into-uboot.sh:183: echo 'SYNTAX_OK migrate-husky-ufs-to-shared-menu.sh'
+SYNTAX_OK migrate-husky-ufs-to-shared-menu.sh
++ install-husky-ufs-workbench-into-uboot.sh:181: IFS=
++ install-husky-ufs-workbench-into-uboot.sh:181: read -r -d '' f
++ install-husky-ufs-workbench-into-uboot.sh:186: echo
+
++ install-husky-ufs-workbench-into-uboot.sh:187: echo '=== CHECK FOR OLD COMPANION SCRIPT PATHS ==='
+=== CHECK FOR OLD COMPANION SCRIPT PATHS ===
++ install-husky-ufs-workbench-into-uboot.sh:188: grep -RInE '\$HOME/(menu\.sh|resume-husky-ufs-online-build(-v1)?\.sh|resume-husky-ufs-integration-v[23]\.sh)' /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/tools/husky-ufs-workbench '--include=*.sh'
++ install-husky-ufs-workbench-into-uboot.sh:193: echo 'No old HOME-based companion-script references found.'
+No old HOME-based companion-script references found.
++ install-husky-ufs-workbench-into-uboot.sh:196: echo
+
++ install-husky-ufs-workbench-into-uboot.sh:197: echo '=== VERIFY INSTALLED CURRENT/V1 IDENTITY ==='
+=== VERIFY INSTALLED CURRENT/V1 IDENTITY ===
+++ install-husky-ufs-workbench-into-uboot.sh:198: awk '{print $1}'
+++ install-husky-ufs-workbench-into-uboot.sh:198: sha256sum /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/tools/husky-ufs-workbench/resume-husky-ufs-online-build.sh
++ install-husky-ufs-workbench-into-uboot.sh:198: INSTALLED_CURRENT=396d3dacdc85fb5bf549b974377643cc46c30b5be33bd969d8038b610aabad5b
+++ install-husky-ufs-workbench-into-uboot.sh:199: sha256sum /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/tools/husky-ufs-workbench/resume-husky-ufs-online-build-v1.sh
+++ install-husky-ufs-workbench-into-uboot.sh:199: awk '{print $1}'
++ install-husky-ufs-workbench-into-uboot.sh:199: INSTALLED_V1=396d3dacdc85fb5bf549b974377643cc46c30b5be33bd969d8038b610aabad5b
++ install-husky-ufs-workbench-into-uboot.sh:200: [[ 396d3dacdc85fb5bf549b974377643cc46c30b5be33bd969d8038b610aabad5b == 396d3dacdc85fb5bf549b974377643cc46c30b5be33bd969d8038b610aabad5b ]]
++ install-husky-ufs-workbench-into-uboot.sh:202: echo 'Installed current and V1 remain identical: 396d3dacdc85fb5bf549b974377643cc46c30b5be33bd969d8038b610aabad5b'
+Installed current and V1 remain identical: 396d3dacdc85fb5bf549b974377643cc46c30b5be33bd969d8038b610aabad5b
++ install-husky-ufs-workbench-into-uboot.sh:204: echo
+
++ install-husky-ufs-workbench-into-uboot.sh:205: echo '=== CHECK MENU COMPANION REFERENCES ==='
+=== CHECK MENU COMPANION REFERENCES ===
++ install-husky-ufs-workbench-into-uboot.sh:206: grep -nE 'SCRIPT_DIR|resume-husky-ufs-integration-v2|resume-husky-ufs-integration-v3|resume-husky-ufs-online-build' /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/tools/husky-ufs-workbench/menu.sh
+3:SCRIPT_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd -P)"
+6:V2="$SCRIPT_DIR/resume-husky-ufs-integration-v2.sh"
+7:V3="$SCRIPT_DIR/resume-husky-ufs-integration-v3.sh"
+8:ORIGINAL="$SCRIPT_DIR/resume-husky-ufs-online-build.sh"
+9:V1="$SCRIPT_DIR/resume-husky-ufs-online-build-v1.sh"
++ install-husky-ufs-workbench-into-uboot.sh:209: echo
+
++ install-husky-ufs-workbench-into-uboot.sh:210: echo '=== TEST MENU FROM OUTSIDE THE REPOSITORY ==='
+=== TEST MENU FROM OUTSIDE THE REPOSITORY ===
++ install-husky-ufs-workbench-into-uboot.sh:212: cd /tmp
++ install-husky-ufs-workbench-into-uboot.sh:213: printf 'q\n'
++ install-husky-ufs-workbench-into-uboot.sh:213: timeout 30s bash /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/tools/husky-ufs-workbench/menu.sh
+++ resume-husky-ufs-integration-v2.sh:277: [[ /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/tools/husky-ufs-workbench/resume-husky-ufs-integration-v2.sh == /home/builder/husky\-ufs\-online\-20261210T081133Z/sources/uboot/tools/husky\-ufs\-workbench/menu\.sh ]]
++ menu.sh:70: log 'Central menu starting.'
+++ resume-husky-ufs-integration-v2.sh:57: date -u +%FT%TZ
++ resume-husky-ufs-integration-v2.sh:57: printf '[%s] %s\n' 2026-12-10T10:00:25Z 'Central menu starting.'
+[2026-12-10T10:00:25Z] Central menu starting.
++ menu.sh:71: log 'V2 action library: /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/tools/husky-ufs-workbench/resume-husky-ufs-integration-v2.sh'
+++ resume-husky-ufs-integration-v2.sh:57: date -u +%FT%TZ
++ resume-husky-ufs-integration-v2.sh:57: printf '[%s] %s\n' 2026-12-10T10:00:25Z 'V2 action library: /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/tools/husky-ufs-workbench/resume-husky-ufs-integration-v2.sh'
+[2026-12-10T10:00:25Z] V2 action library: /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/tools/husky-ufs-workbench/resume-husky-ufs-integration-v2.sh
++ menu.sh:72: log 'V3 UFS test action: /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/tools/husky-ufs-workbench/resume-husky-ufs-integration-v3.sh'
+++ resume-husky-ufs-integration-v2.sh:57: date -u +%FT%TZ
++ resume-husky-ufs-integration-v2.sh:57: printf '[%s] %s\n' 2026-12-10T10:00:25Z 'V3 UFS test action: /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/tools/husky-ufs-workbench/resume-husky-ufs-integration-v3.sh'
+[2026-12-10T10:00:25Z] V3 UFS test action: /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/tools/husky-ufs-workbench/resume-husky-ufs-integration-v3.sh
++ menu.sh:73: menu
++ menu.sh:18: true
++ menu.sh:19: cat
+
+HUSKY UFS / U-BOOT WORKBENCH
+Central menu - menu.sh
+
+VERSIONED SCRIPTS
+  [0] Original - Initial U-Boot sandbox build workflow
+  [1] V1       - Preserved copy of the original build script
+  [2] V2       - Integration audit and action library checks
+
+INTEGRATION ACTIONS
+  [3] Source audit       - U-Boot / Husky / Zuma UFS implementation
+  [4] Hardware audit     - GS301 clocks, reset, PHY, power and pinctrl
+  [5] UFS audit          - Read-only discovery and LU enumeration
+  [6] Boot audit         - Boot-LU semantics and boot-flow readiness
+  [7] Build validation   - Run the original sandbox build workflow
+  [8] Reports            - View timestamped reports and session logs
+  [9] Version checks     - Syntax, hashes and V1 identity check
+  [10] UFS repository tests - V3 test discovery and safe execution
+
+  [11] Omarchy boot tests - inspect local Omarchy boot test runner
+  [Q] Quit
+
+V2 contains reusable actions; it no longer owns the menu.
+V3 is a standalone UFS test action.
+No physical-device writes, flashing or rebooting are performed.
++ menu.sh:47: printf '\nSelect an action (0-10, Q): '
+
+Select an action (0-10, Q): + menu.sh:48: IFS=
++ menu.sh:48: read -r choice
++ menu.sh:49: choice=q
++ menu.sh:51: case "$choice" in
++ menu.sh:64: log 'User selected Quit.'
+++ resume-husky-ufs-integration-v2.sh:57: date -u +%FT%TZ
++ resume-husky-ufs-integration-v2.sh:57: printf '[%s] %s\n' 2026-12-10T10:00:25Z 'User selected Quit.'
+[2026-12-10T10:00:25Z] User selected Quit.
++ menu.sh:64: break
++ menu.sh:74: log 'Central menu exited.'
+++ resume-husky-ufs-integration-v2.sh:57: date -u +%FT%TZ
++ resume-husky-ufs-integration-v2.sh:57: printf '[%s] %s\n' 2026-12-10T10:00:25Z 'Central menu exited.'
+[2026-12-10T10:00:25Z] Central menu exited.
++ install-husky-ufs-workbench-into-uboot.sh:216: echo
+
++ install-husky-ufs-workbench-into-uboot.sh:217: echo '=== POST-INSTALL PATH RESOLUTION AUDIT ==='
+=== POST-INSTALL PATH RESOLUTION AUDIT ===
++ install-husky-ufs-workbench-into-uboot.sh:218: python3 - /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/tools/husky-ufs-workbench /home/builder/husky-ufs-online-20261210T081133Z
+<stdin>:37: FutureWarning: Possible nested set at position 21
+Installed workbench: /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/tools/husky-ufs-workbench
+External workspace: /home/builder/husky-ufs-online-20261210T081133Z
+
+[audit-husky-ufs-script-paths.sh]
+  script directory anchor: present
+
+[inspect-husky-ufs-uboot-commit.sh]
+  script directory anchor: present
+
+[menu.sh]
+  script directory anchor: present
+
+[migrate-husky-ufs-to-shared-menu.sh]
+  script directory anchor: present
+
+[patch-resume-husky-ufs-build-deps.sh]
+  script directory anchor: present
+
+[resume-husky-ufs-integration-v2.sh]
+  script directory anchor: present
+
+[resume-husky-ufs-integration-v3.sh]
+  script directory anchor: present
+
+[resume-husky-ufs-online-build-v1.sh]
+  script directory anchor: present
+
+[resume-husky-ufs-online-build.sh]
+  script directory anchor: present
+
+External source repositories:
+  FOUND /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot
+  FOUND /home/builder/husky-ufs-online-20261210T081133Z/sources/pmos-husky
+  FOUND /home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile
+  FOUND /home/builder/husky-ufs-online-20261210T081133Z/sources/omamobile
+  FOUND /home/builder/husky-ufs-online-20261210T081133Z/sources/pixel-boot-control
+
+No stale companion paths or fixed /home/builder references detected.
++ install-husky-ufs-workbench-into-uboot.sh:275: PATH_AUDIT_STATUS=0
++ install-husky-ufs-workbench-into-uboot.sh:276: ((  PATH_AUDIT_STATUS != 0  ))
++ install-husky-ufs-workbench-into-uboot.sh:280: echo
+
++ install-husky-ufs-workbench-into-uboot.sh:281: echo '=== CREDENTIAL MARKER SCAN ==='
+=== CREDENTIAL MARKER SCAN ===
++ install-husky-ufs-workbench-into-uboot.sh:282: PATTERN='(-----BEGIN ([A-Z ]+ )?PRIVATE KEY-----|gh[pousr]_[A-Za-z0-9_]{20,}|github_pat_[A-Za-z0-9_]{20,}|AKIA[0-9A-Z]{16})'
++ install-husky-ufs-workbench-into-uboot.sh:283: FOUND=0
++ install-husky-ufs-workbench-into-uboot.sh:284: IFS=
+++ install-husky-ufs-workbench-into-uboot.sh:290: find /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/tools/husky-ufs-workbench -type f -print0
++ install-husky-ufs-workbench-into-uboot.sh:284: read -r -d '' f
++ install-husky-ufs-workbench-into-uboot.sh:285: grep -IEni '(-----BEGIN ([A-Z ]+ )?PRIVATE KEY-----|gh[pousr]_[A-Za-z0-9_]{20,}|github_pat_[A-Za-z0-9_]{20,}|AKIA[0-9A-Z]{16})' /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/tools/husky-ufs-workbench/audit-husky-ufs-script-paths.sh
++ install-husky-ufs-workbench-into-uboot.sh:284: IFS=
++ install-husky-ufs-workbench-into-uboot.sh:284: read -r -d '' f
++ install-husky-ufs-workbench-into-uboot.sh:285: grep -IEni '(-----BEGIN ([A-Z ]+ )?PRIVATE KEY-----|gh[pousr]_[A-Za-z0-9_]{20,}|github_pat_[A-Za-z0-9_]{20,}|AKIA[0-9A-Z]{16})' /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/tools/husky-ufs-workbench/evidence/omarchy-boot-tests-20261210T094432Z/omarchy-boot-test-discovery.txt
++ install-husky-ufs-workbench-into-uboot.sh:284: IFS=
++ install-husky-ufs-workbench-into-uboot.sh:284: read -r -d '' f
++ install-husky-ufs-workbench-into-uboot.sh:285: grep -IEni '(-----BEGIN ([A-Z ]+ )?PRIVATE KEY-----|gh[pousr]_[A-Za-z0-9_]{20,}|github_pat_[A-Za-z0-9_]{20,}|AKIA[0-9A-Z]{16})' /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/tools/husky-ufs-workbench/evidence/uboot-sandbox-build-20261210T083444Z.txt
++ install-husky-ufs-workbench-into-uboot.sh:284: IFS=
++ install-husky-ufs-workbench-into-uboot.sh:284: read -r -d '' f
++ install-husky-ufs-workbench-into-uboot.sh:285: grep -IEni '(-----BEGIN ([A-Z ]+ )?PRIVATE KEY-----|gh[pousr]_[A-Za-z0-9_]{20,}|github_pat_[A-Za-z0-9_]{20,}|AKIA[0-9A-Z]{16})' /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/tools/husky-ufs-workbench/evidence/logs/v2-session-20261210T093520Z.txt
++ install-husky-ufs-workbench-into-uboot.sh:284: IFS=
++ install-husky-ufs-workbench-into-uboot.sh:284: read -r -d '' f
++ install-husky-ufs-workbench-into-uboot.sh:285: grep -IEni '(-----BEGIN ([A-Z ]+ )?PRIVATE KEY-----|gh[pousr]_[A-Za-z0-9_]{20,}|github_pat_[A-Za-z0-9_]{20,}|AKIA[0-9A-Z]{16})' /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/tools/husky-ufs-workbench/evidence/logs/v2-session-20261210T094009Z.txt
++ install-husky-ufs-workbench-into-uboot.sh:284: IFS=
++ install-husky-ufs-workbench-into-uboot.sh:284: read -r -d '' f
++ install-husky-ufs-workbench-into-uboot.sh:285: grep -IEni '(-----BEGIN ([A-Z ]+ )?PRIVATE KEY-----|gh[pousr]_[A-Za-z0-9_]{20,}|github_pat_[A-Za-z0-9_]{20,}|AKIA[0-9A-Z]{16})' /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/tools/husky-ufs-workbench/evidence/logs/v2-session-20261210T091621Z.txt
++ install-husky-ufs-workbench-into-uboot.sh:284: IFS=
++ install-husky-ufs-workbench-into-uboot.sh:284: read -r -d '' f
++ install-husky-ufs-workbench-into-uboot.sh:285: grep -IEni '(-----BEGIN ([A-Z ]+ )?PRIVATE KEY-----|gh[pousr]_[A-Za-z0-9_]{20,}|github_pat_[A-Za-z0-9_]{20,}|AKIA[0-9A-Z]{16})' /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/tools/husky-ufs-workbench/evidence/logs/v2-session-20261210T094426Z.txt
++ install-husky-ufs-workbench-into-uboot.sh:284: IFS=
++ install-husky-ufs-workbench-into-uboot.sh:284: read -r -d '' f
++ install-husky-ufs-workbench-into-uboot.sh:285: grep -IEni '(-----BEGIN ([A-Z ]+ )?PRIVATE KEY-----|gh[pousr]_[A-Za-z0-9_]{20,}|github_pat_[A-Za-z0-9_]{20,}|AKIA[0-9A-Z]{16})' /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/tools/husky-ufs-workbench/evidence/logs/v3-ufs-tests-20261210T093541Z.txt
++ install-husky-ufs-workbench-into-uboot.sh:284: IFS=
++ install-husky-ufs-workbench-into-uboot.sh:284: read -r -d '' f
++ install-husky-ufs-workbench-into-uboot.sh:285: grep -IEni '(-----BEGIN ([A-Z ]+ )?PRIVATE KEY-----|gh[pousr]_[A-Za-z0-9_]{20,}|github_pat_[A-Za-z0-9_]{20,}|AKIA[0-9A-Z]{16})' /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/tools/husky-ufs-workbench/evidence/ufs-config-20261210T085244Z.txt
++ install-husky-ufs-workbench-into-uboot.sh:284: IFS=
++ install-husky-ufs-workbench-into-uboot.sh:284: read -r -d '' f
++ install-husky-ufs-workbench-into-uboot.sh:285: grep -IEni '(-----BEGIN ([A-Z ]+ )?PRIVATE KEY-----|gh[pousr]_[A-Za-z0-9_]{20,}|github_pat_[A-Za-z0-9_]{20,}|AKIA[0-9A-Z]{16})' /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/tools/husky-ufs-workbench/evidence/pixel-boot-control-source.txt
++ install-husky-ufs-workbench-into-uboot.sh:284: IFS=
++ install-husky-ufs-workbench-into-uboot.sh:284: read -r -d '' f
++ install-husky-ufs-workbench-into-uboot.sh:285: grep -IEni '(-----BEGIN ([A-Z ]+ )?PRIVATE KEY-----|gh[pousr]_[A-Za-z0-9_]{20,}|github_pat_[A-Za-z0-9_]{20,}|AKIA[0-9A-Z]{16})' /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/tools/husky-ufs-workbench/evidence/linux-ufs-driver-index.txt
++ install-husky-ufs-workbench-into-uboot.sh:284: IFS=
++ install-husky-ufs-workbench-into-uboot.sh:284: read -r -d '' f
++ install-husky-ufs-workbench-into-uboot.sh:285: grep -IEni '(-----BEGIN ([A-Z ]+ )?PRIVATE KEY-----|gh[pousr]_[A-Za-z0-9_]{20,}|github_pat_[A-Za-z0-9_]{20,}|AKIA[0-9A-Z]{16})' /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/tools/husky-ufs-workbench/evidence/uboot-source.txt
++ install-husky-ufs-workbench-into-uboot.sh:284: IFS=
++ install-husky-ufs-workbench-into-uboot.sh:284: read -r -d '' f
++ install-husky-ufs-workbench-into-uboot.sh:285: grep -IEni '(-----BEGIN ([A-Z ]+ )?PRIVATE KEY-----|gh[pousr]_[A-Za-z0-9_]{20,}|github_pat_[A-Za-z0-9_]{20,}|AKIA[0-9A-Z]{16})' /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/tools/husky-ufs-workbench/evidence/ufs-config-20261210T083444Z.txt
++ install-husky-ufs-workbench-into-uboot.sh:284: IFS=
++ install-husky-ufs-workbench-into-uboot.sh:284: read -r -d '' f
++ install-husky-ufs-workbench-into-uboot.sh:285: grep -IEni '(-----BEGIN ([A-Z ]+ )?PRIVATE KEY-----|gh[pousr]_[A-Za-z0-9_]{20,}|github_pat_[A-Za-z0-9_]{20,}|AKIA[0-9A-Z]{16})' /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/tools/husky-ufs-workbench/evidence/linux-omamobile-source.txt
++ install-husky-ufs-workbench-into-uboot.sh:284: IFS=
++ install-husky-ufs-workbench-into-uboot.sh:284: read -r -d '' f
++ install-husky-ufs-workbench-into-uboot.sh:285: grep -IEni '(-----BEGIN ([A-Z ]+ )?PRIVATE KEY-----|gh[pousr]_[A-Za-z0-9_]{20,}|github_pat_[A-Za-z0-9_]{20,}|AKIA[0-9A-Z]{16})' /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/tools/husky-ufs-workbench/evidence/pmos-husky-source.txt
++ install-husky-ufs-workbench-into-uboot.sh:284: IFS=
++ install-husky-ufs-workbench-into-uboot.sh:284: read -r -d '' f
++ install-husky-ufs-workbench-into-uboot.sh:285: grep -IEni '(-----BEGIN ([A-Z ]+ )?PRIVATE KEY-----|gh[pousr]_[A-Za-z0-9_]{20,}|github_pat_[A-Za-z0-9_]{20,}|AKIA[0-9A-Z]{16})' /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/tools/husky-ufs-workbench/evidence/v3-ufs-discovery-20261210T093541Z/uboot-ufs-unit-tests.txt
++ install-husky-ufs-workbench-into-uboot.sh:284: IFS=
++ install-husky-ufs-workbench-into-uboot.sh:284: read -r -d '' f
++ install-husky-ufs-workbench-into-uboot.sh:285: grep -IEni '(-----BEGIN ([A-Z ]+ )?PRIVATE KEY-----|gh[pousr]_[A-Za-z0-9_]{20,}|github_pat_[A-Za-z0-9_]{20,}|AKIA[0-9A-Z]{16})' /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/tools/husky-ufs-workbench/evidence/v3-ufs-discovery-20261210T093541Z/ufs-referenced-test-files.txt
++ install-husky-ufs-workbench-into-uboot.sh:284: IFS=
++ install-husky-ufs-workbench-into-uboot.sh:284: read -r -d '' f
++ install-husky-ufs-workbench-into-uboot.sh:285: grep -IEni '(-----BEGIN ([A-Z ]+ )?PRIVATE KEY-----|gh[pousr]_[A-Za-z0-9_]{20,}|github_pat_[A-Za-z0-9_]{20,}|AKIA[0-9A-Z]{16})' /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/tools/husky-ufs-workbench/evidence/v3-ufs-discovery-20261210T093541Z/ufs-named-tests.txt
++ install-husky-ufs-workbench-into-uboot.sh:284: IFS=
++ install-husky-ufs-workbench-into-uboot.sh:284: read -r -d '' f
++ install-husky-ufs-workbench-into-uboot.sh:285: grep -IEni '(-----BEGIN ([A-Z ]+ )?PRIVATE KEY-----|gh[pousr]_[A-Za-z0-9_]{20,}|github_pat_[A-Za-z0-9_]{20,}|AKIA[0-9A-Z]{16})' /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/tools/husky-ufs-workbench/evidence/husky_defconfig.reference
++ install-husky-ufs-workbench-into-uboot.sh:284: IFS=
++ install-husky-ufs-workbench-into-uboot.sh:284: read -r -d '' f
++ install-husky-ufs-workbench-into-uboot.sh:285: grep -IEni '(-----BEGIN ([A-Z ]+ )?PRIVATE KEY-----|gh[pousr]_[A-Za-z0-9_]{20,}|github_pat_[A-Za-z0-9_]{20,}|AKIA[0-9A-Z]{16})' /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/tools/husky-ufs-workbench/evidence/precommit-uboot-20261210T095049Z.txt
++ install-husky-ufs-workbench-into-uboot.sh:284: IFS=
++ install-husky-ufs-workbench-into-uboot.sh:284: read -r -d '' f
++ install-husky-ufs-workbench-into-uboot.sh:285: grep -IEni '(-----BEGIN ([A-Z ]+ )?PRIVATE KEY-----|gh[pousr]_[A-Za-z0-9_]{20,}|github_pat_[A-Za-z0-9_]{20,}|AKIA[0-9A-Z]{16})' /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/tools/husky-ufs-workbench/evidence/husky-package-files.txt
++ install-husky-ufs-workbench-into-uboot.sh:284: IFS=
++ install-husky-ufs-workbench-into-uboot.sh:284: read -r -d '' f
++ install-husky-ufs-workbench-into-uboot.sh:285: grep -IEni '(-----BEGIN ([A-Z ]+ )?PRIVATE KEY-----|gh[pousr]_[A-Za-z0-9_]{20,}|github_pat_[A-Za-z0-9_]{20,}|AKIA[0-9A-Z]{16})' /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/tools/husky-ufs-workbench/evidence/ufs-config-20261210T084346Z.txt
++ install-husky-ufs-workbench-into-uboot.sh:284: IFS=
++ install-husky-ufs-workbench-into-uboot.sh:284: read -r -d '' f
++ install-husky-ufs-workbench-into-uboot.sh:285: grep -IEni '(-----BEGIN ([A-Z ]+ )?PRIVATE KEY-----|gh[pousr]_[A-Za-z0-9_]{20,}|github_pat_[A-Za-z0-9_]{20,}|AKIA[0-9A-Z]{16})' /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/tools/husky-ufs-workbench/evidence/omamobile-husky-files.txt
++ install-husky-ufs-workbench-into-uboot.sh:284: IFS=
++ install-husky-ufs-workbench-into-uboot.sh:284: read -r -d '' f
++ install-husky-ufs-workbench-into-uboot.sh:285: grep -IEni '(-----BEGIN ([A-Z ]+ )?PRIVATE KEY-----|gh[pousr]_[A-Za-z0-9_]{20,}|github_pat_[A-Za-z0-9_]{20,}|AKIA[0-9A-Z]{16})' /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/tools/husky-ufs-workbench/evidence/husky.h.reference
++ install-husky-ufs-workbench-into-uboot.sh:284: IFS=
++ install-husky-ufs-workbench-into-uboot.sh:284: read -r -d '' f
++ install-husky-ufs-workbench-into-uboot.sh:285: grep -IEni '(-----BEGIN ([A-Z ]+ )?PRIVATE KEY-----|gh[pousr]_[A-Za-z0-9_]{20,}|github_pat_[A-Za-z0-9_]{20,}|AKIA[0-9A-Z]{16})' /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/tools/husky-ufs-workbench/evidence/linux-ufs-hardware-hits.txt
++ install-husky-ufs-workbench-into-uboot.sh:284: IFS=
++ install-husky-ufs-workbench-into-uboot.sh:284: read -r -d '' f
++ install-husky-ufs-workbench-into-uboot.sh:285: grep -IEni '(-----BEGIN ([A-Z ]+ )?PRIVATE KEY-----|gh[pousr]_[A-Za-z0-9_]{20,}|github_pat_[A-Za-z0-9_]{20,}|AKIA[0-9A-Z]{16})' /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/tools/husky-ufs-workbench/evidence/reports/v2-report-20261210T094009Z.txt
++ install-husky-ufs-workbench-into-uboot.sh:284: IFS=
++ install-husky-ufs-workbench-into-uboot.sh:284: read -r -d '' f
++ install-husky-ufs-workbench-into-uboot.sh:285: grep -IEni '(-----BEGIN ([A-Z ]+ )?PRIVATE KEY-----|gh[pousr]_[A-Za-z0-9_]{20,}|github_pat_[A-Za-z0-9_]{20,}|AKIA[0-9A-Z]{16})' /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/tools/husky-ufs-workbench/evidence/reports/v3-ufs-test-report-20261210T093541Z.txt
++ install-husky-ufs-workbench-into-uboot.sh:284: IFS=
++ install-husky-ufs-workbench-into-uboot.sh:284: read -r -d '' f
++ install-husky-ufs-workbench-into-uboot.sh:285: grep -IEni '(-----BEGIN ([A-Z ]+ )?PRIVATE KEY-----|gh[pousr]_[A-Za-z0-9_]{20,}|github_pat_[A-Za-z0-9_]{20,}|AKIA[0-9A-Z]{16})' /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/tools/husky-ufs-workbench/evidence/reports/v2-report-20261210T091621Z.txt
++ install-husky-ufs-workbench-into-uboot.sh:284: IFS=
++ install-husky-ufs-workbench-into-uboot.sh:284: read -r -d '' f
++ install-husky-ufs-workbench-into-uboot.sh:285: grep -IEni '(-----BEGIN ([A-Z ]+ )?PRIVATE KEY-----|gh[pousr]_[A-Za-z0-9_]{20,}|github_pat_[A-Za-z0-9_]{20,}|AKIA[0-9A-Z]{16})' /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/tools/husky-ufs-workbench/evidence/linux-ufs-files.txt
++ install-husky-ufs-workbench-into-uboot.sh:284: IFS=
++ install-husky-ufs-workbench-into-uboot.sh:284: read -r -d '' f
++ install-husky-ufs-workbench-into-uboot.sh:285: grep -IEni '(-----BEGIN ([A-Z ]+ )?PRIVATE KEY-----|gh[pousr]_[A-Za-z0-9_]{20,}|github_pat_[A-Za-z0-9_]{20,}|AKIA[0-9A-Z]{16})' /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/tools/husky-ufs-workbench/evidence/uboot-sandbox-build.txt
++ install-husky-ufs-workbench-into-uboot.sh:284: IFS=
++ install-husky-ufs-workbench-into-uboot.sh:284: read -r -d '' f
++ install-husky-ufs-workbench-into-uboot.sh:285: grep -IEni '(-----BEGIN ([A-Z ]+ )?PRIVATE KEY-----|gh[pousr]_[A-Za-z0-9_]{20,}|github_pat_[A-Za-z0-9_]{20,}|AKIA[0-9A-Z]{16})' /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/tools/husky-ufs-workbench/evidence/uboot-ufs-audit.txt
++ install-husky-ufs-workbench-into-uboot.sh:284: IFS=
++ install-husky-ufs-workbench-into-uboot.sh:284: read -r -d '' f
++ install-husky-ufs-workbench-into-uboot.sh:285: grep -IEni '(-----BEGIN ([A-Z ]+ )?PRIVATE KEY-----|gh[pousr]_[A-Za-z0-9_]{20,}|github_pat_[A-Za-z0-9_]{20,}|AKIA[0-9A-Z]{16})' /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/tools/husky-ufs-workbench/evidence/sandbox-ufs-config.txt
++ install-husky-ufs-workbench-into-uboot.sh:284: IFS=
++ install-husky-ufs-workbench-into-uboot.sh:284: read -r -d '' f
++ install-husky-ufs-workbench-into-uboot.sh:285: grep -IEni '(-----BEGIN ([A-Z ]+ )?PRIVATE KEY-----|gh[pousr]_[A-Za-z0-9_]{20,}|github_pat_[A-Za-z0-9_]{20,}|AKIA[0-9A-Z]{16})' /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/tools/husky-ufs-workbench/evidence/omamobile-husky-reference.txt
++ install-husky-ufs-workbench-into-uboot.sh:284: IFS=
++ install-husky-ufs-workbench-into-uboot.sh:284: read -r -d '' f
++ install-husky-ufs-workbench-into-uboot.sh:285: grep -IEni '(-----BEGIN ([A-Z ]+ )?PRIVATE KEY-----|gh[pousr]_[A-Za-z0-9_]{20,}|github_pat_[A-Za-z0-9_]{20,}|AKIA[0-9A-Z]{16})' /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/tools/husky-ufs-workbench/evidence/resume-manifest-20261210T085244Z.txt
++ install-husky-ufs-workbench-into-uboot.sh:284: IFS=
++ install-husky-ufs-workbench-into-uboot.sh:284: read -r -d '' f
++ install-husky-ufs-workbench-into-uboot.sh:285: grep -IEni '(-----BEGIN ([A-Z ]+ )?PRIVATE KEY-----|gh[pousr]_[A-Za-z0-9_]{20,}|github_pat_[A-Za-z0-9_]{20,}|AKIA[0-9A-Z]{16})' /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/tools/husky-ufs-workbench/evidence/script-path-audit-20261210T095638Z.txt
++ install-husky-ufs-workbench-into-uboot.sh:284: IFS=
++ install-husky-ufs-workbench-into-uboot.sh:284: read -r -d '' f
++ install-husky-ufs-workbench-into-uboot.sh:285: grep -IEni '(-----BEGIN ([A-Z ]+ )?PRIVATE KEY-----|gh[pousr]_[A-Za-z0-9_]{20,}|github_pat_[A-Za-z0-9_]{20,}|AKIA[0-9A-Z]{16})' /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/tools/husky-ufs-workbench/evidence/omamobile-source.txt
++ install-husky-ufs-workbench-into-uboot.sh:284: IFS=
++ install-husky-ufs-workbench-into-uboot.sh:284: read -r -d '' f
++ install-husky-ufs-workbench-into-uboot.sh:285: grep -IEni '(-----BEGIN ([A-Z ]+ )?PRIVATE KEY-----|gh[pousr]_[A-Za-z0-9_]{20,}|github_pat_[A-Za-z0-9_]{20,}|AKIA[0-9A-Z]{16})' /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/tools/husky-ufs-workbench/evidence/linux-husky-dt-hits.txt
++ install-husky-ufs-workbench-into-uboot.sh:284: IFS=
++ install-husky-ufs-workbench-into-uboot.sh:284: read -r -d '' f
++ install-husky-ufs-workbench-into-uboot.sh:285: grep -IEni '(-----BEGIN ([A-Z ]+ )?PRIVATE KEY-----|gh[pousr]_[A-Za-z0-9_]{20,}|github_pat_[A-Za-z0-9_]{20,}|AKIA[0-9A-Z]{16})' /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/tools/husky-ufs-workbench/evidence/uboot-workbench-install-20261210T100023Z.txt
++ install-husky-ufs-workbench-into-uboot.sh:284: IFS=
++ install-husky-ufs-workbench-into-uboot.sh:284: read -r -d '' f
++ install-husky-ufs-workbench-into-uboot.sh:285: grep -IEni '(-----BEGIN ([A-Z ]+ )?PRIVATE KEY-----|gh[pousr]_[A-Za-z0-9_]{20,}|github_pat_[A-Za-z0-9_]{20,}|AKIA[0-9A-Z]{16})' /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/tools/husky-ufs-workbench/evidence/uboot-sandbox-build-20261210T084346Z.txt
++ install-husky-ufs-workbench-into-uboot.sh:284: IFS=
++ install-husky-ufs-workbench-into-uboot.sh:284: read -r -d '' f
++ install-husky-ufs-workbench-into-uboot.sh:285: grep -IEni '(-----BEGIN ([A-Z ]+ )?PRIVATE KEY-----|gh[pousr]_[A-Za-z0-9_]{20,}|github_pat_[A-Za-z0-9_]{20,}|AKIA[0-9A-Z]{16})' /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/tools/husky-ufs-workbench/evidence/uboot-sandbox-build-20261210T085244Z.txt
++ install-husky-ufs-workbench-into-uboot.sh:284: IFS=
++ install-husky-ufs-workbench-into-uboot.sh:284: read -r -d '' f
++ install-husky-ufs-workbench-into-uboot.sh:285: grep -IEni '(-----BEGIN ([A-Z ]+ )?PRIVATE KEY-----|gh[pousr]_[A-Za-z0-9_]{20,}|github_pat_[A-Za-z0-9_]{20,}|AKIA[0-9A-Z]{16})' /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/tools/husky-ufs-workbench/patch-resume-husky-ufs-build-deps.sh
++ install-husky-ufs-workbench-into-uboot.sh:284: IFS=
++ install-husky-ufs-workbench-into-uboot.sh:284: read -r -d '' f
++ install-husky-ufs-workbench-into-uboot.sh:285: grep -IEni '(-----BEGIN ([A-Z ]+ )?PRIVATE KEY-----|gh[pousr]_[A-Za-z0-9_]{20,}|github_pat_[A-Za-z0-9_]{20,}|AKIA[0-9A-Z]{16})' /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/tools/husky-ufs-workbench/menu.sh
++ install-husky-ufs-workbench-into-uboot.sh:284: IFS=
++ install-husky-ufs-workbench-into-uboot.sh:284: read -r -d '' f
++ install-husky-ufs-workbench-into-uboot.sh:285: grep -IEni '(-----BEGIN ([A-Z ]+ )?PRIVATE KEY-----|gh[pousr]_[A-Za-z0-9_]{20,}|github_pat_[A-Za-z0-9_]{20,}|AKIA[0-9A-Z]{16})' /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/tools/husky-ufs-workbench/resume-husky-ufs-integration-v3.sh
++ install-husky-ufs-workbench-into-uboot.sh:284: IFS=
++ install-husky-ufs-workbench-into-uboot.sh:284: read -r -d '' f
++ install-husky-ufs-workbench-into-uboot.sh:285: grep -IEni '(-----BEGIN ([A-Z ]+ )?PRIVATE KEY-----|gh[pousr]_[A-Za-z0-9_]{20,}|github_pat_[A-Za-z0-9_]{20,}|AKIA[0-9A-Z]{16})' /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/tools/husky-ufs-workbench/resume-husky-ufs-online-build.sh
++ install-husky-ufs-workbench-into-uboot.sh:284: IFS=
++ install-husky-ufs-workbench-into-uboot.sh:284: read -r -d '' f
++ install-husky-ufs-workbench-into-uboot.sh:285: grep -IEni '(-----BEGIN ([A-Z ]+ )?PRIVATE KEY-----|gh[pousr]_[A-Za-z0-9_]{20,}|github_pat_[A-Za-z0-9_]{20,}|AKIA[0-9A-Z]{16})' /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/tools/husky-ufs-workbench/resume-husky-ufs-online-build-v1.sh
++ install-husky-ufs-workbench-into-uboot.sh:284: IFS=
++ install-husky-ufs-workbench-into-uboot.sh:284: read -r -d '' f
++ install-husky-ufs-workbench-into-uboot.sh:285: grep -IEni '(-----BEGIN ([A-Z ]+ )?PRIVATE KEY-----|gh[pousr]_[A-Za-z0-9_]{20,}|github_pat_[A-Za-z0-9_]{20,}|AKIA[0-9A-Z]{16})' /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/tools/husky-ufs-workbench/inspect-husky-ufs-uboot-commit.sh
++ install-husky-ufs-workbench-into-uboot.sh:284: IFS=
++ install-husky-ufs-workbench-into-uboot.sh:284: read -r -d '' f
++ install-husky-ufs-workbench-into-uboot.sh:285: grep -IEni '(-----BEGIN ([A-Z ]+ )?PRIVATE KEY-----|gh[pousr]_[A-Za-z0-9_]{20,}|github_pat_[A-Za-z0-9_]{20,}|AKIA[0-9A-Z]{16})' /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/tools/husky-ufs-workbench/resume-husky-ufs-integration-v2.sh
++ install-husky-ufs-workbench-into-uboot.sh:284: IFS=
++ install-husky-ufs-workbench-into-uboot.sh:284: read -r -d '' f
++ install-husky-ufs-workbench-into-uboot.sh:285: grep -IEni '(-----BEGIN ([A-Z ]+ )?PRIVATE KEY-----|gh[pousr]_[A-Za-z0-9_]{20,}|github_pat_[A-Za-z0-9_]{20,}|AKIA[0-9A-Z]{16})' /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/tools/husky-ufs-workbench/migrate-husky-ufs-to-shared-menu.sh
++ install-husky-ufs-workbench-into-uboot.sh:284: IFS=
++ install-husky-ufs-workbench-into-uboot.sh:284: read -r -d '' f
++ install-husky-ufs-workbench-into-uboot.sh:292: ((  FOUND > 0  ))
++ install-husky-ufs-workbench-into-uboot.sh:295: echo 'No credential-marker matches detected.'
+No credential-marker matches detected.
++ install-husky-ufs-workbench-into-uboot.sh:297: echo
+
++ install-husky-ufs-workbench-into-uboot.sh:298: echo '=== WRITE PAYLOAD MANIFEST ==='
+=== WRITE PAYLOAD MANIFEST ===
++ install-husky-ufs-workbench-into-uboot.sh:300: cd /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/tools/husky-ufs-workbench
++ install-husky-ufs-workbench-into-uboot.sh:301: find . -type f '!' -name SHA256SUMS -print0
++ install-husky-ufs-workbench-into-uboot.sh:302: sort -z
++ install-husky-ufs-workbench-into-uboot.sh:303: xargs -0 -r sha256sum
++ install-husky-ufs-workbench-into-uboot.sh:305: echo 'Manifest: /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/tools/husky-ufs-workbench/SHA256SUMS'
+Manifest: /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/tools/husky-ufs-workbench/SHA256SUMS
++ install-husky-ufs-workbench-into-uboot.sh:307: echo
+
++ install-husky-ufs-workbench-into-uboot.sh:308: echo '=== FINAL REPOSITORY STATUS ==='
+=== FINAL REPOSITORY STATUS ===
++ install-husky-ufs-workbench-into-uboot.sh:309: git -C /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot status --short --branch
+## contrib/husky-ufs-workbench
+?? tools/husky-ufs-workbench/
++ install-husky-ufs-workbench-into-uboot.sh:310: git -C /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot diff --stat
++ install-husky-ufs-workbench-into-uboot.sh:311: git -C /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot diff --cached --stat
++ install-husky-ufs-workbench-into-uboot.sh:313: echo
+
++ install-husky-ufs-workbench-into-uboot.sh:314: echo '=== INSTALLED PAYLOAD SUMMARY ==='
+=== INSTALLED PAYLOAD SUMMARY ===
++ install-husky-ufs-workbench-into-uboot.sh:315: sort -n
++ install-husky-ufs-workbench-into-uboot.sh:315: find /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/tools/husky-ufs-workbench -type f -printf '%s\t%P\n'
+0	evidence/v3-ufs-discovery-20261210T093541Z/ufs-named-tests.txt
+27	evidence/sandbox-ufs-config.txt
+27	evidence/ufs-config-20261210T083444Z.txt
+27	evidence/ufs-config-20261210T084346Z.txt
+27	evidence/ufs-config-20261210T085244Z.txt
+90	evidence/v3-ufs-discovery-20261210T093541Z/uboot-ufs-unit-tests.txt
+294	evidence/husky-package-files.txt
+316	evidence/uboot-source.txt
+388	evidence/pmos-husky-source.txt
+407	evidence/pixel-boot-control-source.txt
+411	evidence/omamobile-source.txt
+412	evidence/linux-omamobile-source.txt
+835	evidence/reports/v2-report-20261210T094009Z.txt
+955	evidence/resume-manifest-20261210T085244Z.txt
+1270	patch-resume-husky-ufs-build-deps.sh
+1387	evidence/husky_defconfig.reference
+2112	inspect-husky-ufs-uboot-commit.sh
+2154	evidence/husky.h.reference
+2222	evidence/uboot-sandbox-build.txt
+2774	menu.sh
+3265	evidence/omamobile-husky-files.txt
+3784	audit-husky-ufs-script-paths.sh
+4398	evidence/v3-ufs-discovery-20261210T093541Z/ufs-referenced-test-files.txt
+5243	SHA256SUMS
+5675	migrate-husky-ufs-to-shared-menu.sh
+5955	evidence/uboot-sandbox-build-20261210T083444Z.txt
+7370	resume-husky-ufs-online-build-v1.sh
+7370	resume-husky-ufs-online-build.sh
+7613	resume-husky-ufs-integration-v3.sh
+8278	evidence/precommit-uboot-20261210T095049Z.txt
+10180	resume-husky-ufs-integration-v2.sh
+12528	evidence/linux-ufs-files.txt
+13260	evidence/logs/v2-session-20261210T094009Z.txt
+14952	evidence/uboot-workbench-install-20261210T100023Z.txt
+29216	evidence/reports/v3-ufs-test-report-20261210T093541Z.txt
+40032	evidence/linux-ufs-driver-index.txt
+44211	evidence/uboot-sandbox-build-20261210T084346Z.txt
+50246	evidence/script-path-audit-20261210T095638Z.txt
+53540	evidence/uboot-ufs-audit.txt
+79440	evidence/reports/v2-report-20261210T091621Z.txt
+86264	evidence/omarchy-boot-tests-20261210T094432Z/omarchy-boot-test-discovery.txt
+106302	evidence/logs/v2-session-20261210T094426Z.txt
+193325	evidence/linux-ufs-hardware-hits.txt
+243922	evidence/omamobile-husky-reference.txt
+392105	evidence/logs/v2-session-20261210T091621Z.txt
+629666	evidence/uboot-sandbox-build-20261210T085244Z.txt
+689547	evidence/logs/v3-ufs-tests-20261210T093541Z.txt
+694829	evidence/logs/v2-session-20261210T093520Z.txt
+12521279	evidence/linux-husky-dt-hits.txt
++ install-husky-ufs-workbench-into-uboot.sh:316: du -sh /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/tools/husky-ufs-workbench
+16M	/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/tools/husky-ufs-workbench
++ install-husky-ufs-workbench-into-uboot.sh:318: echo
+
++ install-husky-ufs-workbench-into-uboot.sh:319: echo ==================================================
+==================================================
++ install-husky-ufs-workbench-into-uboot.sh:320: echo 'INSTALLATION AND VALIDATION COMPLETE'
+INSTALLATION AND VALIDATION COMPLETE
++ install-husky-ufs-workbench-into-uboot.sh:321: echo ==================================================
+==================================================
++ install-husky-ufs-workbench-into-uboot.sh:322: echo 'Branch: contrib/husky-ufs-workbench'
+Branch: contrib/husky-ufs-workbench
++ install-husky-ufs-workbench-into-uboot.sh:323: echo 'Payload: /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/tools/husky-ufs-workbench'
+Payload: /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/tools/husky-ufs-workbench
++ install-husky-ufs-workbench-into-uboot.sh:324: echo 'Install report: /home/builder/husky-ufs-online-20261210T081133Z/evidence/uboot-workbench-install-20261210T100023Z.txt'
+Install report: /home/builder/husky-ufs-online-20261210T081133Z/evidence/uboot-workbench-install-20261210T100023Z.txt
++ install-husky-ufs-workbench-into-uboot.sh:325: echo
+
++ install-husky-ufs-workbench-into-uboot.sh:326: echo 'No files were staged.'
+No files were staged.
++ install-husky-ufs-workbench-into-uboot.sh:327: echo 'No commit was created.'
+No commit was created.
++ install-husky-ufs-workbench-into-uboot.sh:328: echo 'Nothing was pushed.'
+Nothing was pushed.
++ install-husky-ufs-workbench-into-uboot.sh:329: echo 'Review the installed path audit and Git diff before committing.'
+Review the installed path audit and Git diff before committing.

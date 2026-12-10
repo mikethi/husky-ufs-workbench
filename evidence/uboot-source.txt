@@ -1,0 +1,8 @@
+NAME=uboot
+URL=https://github.com/u-boot/u-boot.git
+BRANCH=main
+HEAD=ddb50d58ee013903c11cb9a8f066cfe0b845b842
+COMMIT=ddb50d58ee013903c11cb9a8f066cfe0b845b842 2026-12-07T17:51:58-06:00 Prepare v2027.01-rc4
+REMOTE:
+origin	https://github.com/u-boot/u-boot.git (fetch)
+origin	https://github.com/u-boot/u-boot.git (push)

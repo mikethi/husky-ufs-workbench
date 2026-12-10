@@ -1,0 +1,192 @@
+++ resume-husky-ufs-integration-v2.sh:276: [[ /home/builder/resume-husky-ufs-integration-v2.sh == /home/builder/menu\.sh ]]
++ menu.sh:67: log 'Central menu starting.'
+++ resume-husky-ufs-integration-v2.sh:56: date -u +%FT%TZ
++ resume-husky-ufs-integration-v2.sh:56: printf '[%s] %s\n' 2026-12-10T09:40:09Z 'Central menu starting.'
+[2026-12-10T09:40:09Z] Central menu starting.
++ menu.sh:68: log 'V2 action library: /home/builder/resume-husky-ufs-integration-v2.sh'
+++ resume-husky-ufs-integration-v2.sh:56: date -u +%FT%TZ
++ resume-husky-ufs-integration-v2.sh:56: printf '[%s] %s\n' 2026-12-10T09:40:09Z 'V2 action library: /home/builder/resume-husky-ufs-integration-v2.sh'
+[2026-12-10T09:40:09Z] V2 action library: /home/builder/resume-husky-ufs-integration-v2.sh
++ menu.sh:69: log 'V3 UFS test action: /home/builder/resume-husky-ufs-integration-v3.sh'
+++ resume-husky-ufs-integration-v2.sh:56: date -u +%FT%TZ
++ resume-husky-ufs-integration-v2.sh:56: printf '[%s] %s\n' 2026-12-10T09:40:09Z 'V3 UFS test action: /home/builder/resume-husky-ufs-integration-v3.sh'
+[2026-12-10T09:40:09Z] V3 UFS test action: /home/builder/resume-husky-ufs-integration-v3.sh
++ menu.sh:70: menu
++ menu.sh:17: true
++ menu.sh:18: cat
+
+HUSKY UFS / U-BOOT WORKBENCH
+Central menu - menu.sh
+
+VERSIONED SCRIPTS
+  [0] Original - Initial U-Boot sandbox build workflow
+  [1] V1       - Preserved copy of the original build script
+  [2] V2       - Integration audit and action library checks
+
+INTEGRATION ACTIONS
+  [3] Source audit       - U-Boot / Husky / Zuma UFS implementation
+  [4] Hardware audit     - GS301 clocks, reset, PHY, power and pinctrl
+  [5] UFS audit          - Read-only discovery and LU enumeration
+  [6] Boot audit         - Boot-LU semantics and boot-flow readiness
+  [7] Build validation   - Run the original sandbox build workflow
+  [8] Reports            - View timestamped reports and session logs
+  [9] Version checks     - Syntax, hashes and V1 identity check
+  [10] UFS repository tests - V3 test discovery and safe execution
+
+  [Q] Quit
+
+V2 contains reusable actions; it no longer owns the menu.
+V3 is a standalone UFS test action.
+No physical-device writes, flashing or rebooting are performed.
++ menu.sh:45: printf '\nSelect an action (0-10, Q): '
+
+Select an action (0-10, Q): + menu.sh:46: IFS=
++ menu.sh:46: read -r choice
++ menu.sh:47: choice=9
++ menu.sh:49: case "$choice" in
++ menu.sh:59: action_versions
++ resume-husky-ufs-integration-v2.sh:217: header
++ resume-husky-ufs-integration-v2.sh:62: clear
+[H[2J[3J+ resume-husky-ufs-integration-v2.sh:63: cat
+============================================================
+       HUSKY GS301 UFS INTEGRATION WORKBENCH
+============================================================
+Pixel 8 Pro Husky | Tensor G3 | GS301
+Versioned build and integration workflow
+============================================================
++ resume-husky-ufs-integration-v2.sh:218: report_start
++ resume-husky-ufs-integration-v2.sh:74: echo 'HUSKY GS301 UFS INTEGRATION REPORT'
+++ resume-husky-ufs-integration-v2.sh:75: date -u +%FT%TZ
++ resume-husky-ufs-integration-v2.sh:75: echo 'UTC: 2026-12-10T09:40:23Z'
++ resume-husky-ufs-integration-v2.sh:76: echo 'Workspace: /home/builder/husky-ufs-online-20261210T081133Z'
++ resume-husky-ufs-integration-v2.sh:77: echo 'Original: /home/builder/resume-husky-ufs-online-build.sh'
++ resume-husky-ufs-integration-v2.sh:78: echo 'V1: /home/builder/resume-husky-ufs-online-build-v1.sh'
++ resume-husky-ufs-integration-v2.sh:79: echo 'V2: /home/builder/resume-husky-ufs-integration-v2.sh'
++ resume-husky-ufs-integration-v2.sh:80: echo 'Safety: no device writes, flashing or rebooting'
++ resume-husky-ufs-integration-v2.sh:81: echo
++ resume-husky-ufs-integration-v2.sh:219: log 'VERSION AND INTEGRITY CHECK'
+++ resume-husky-ufs-integration-v2.sh:56: date -u +%FT%TZ
++ resume-husky-ufs-integration-v2.sh:56: printf '[%s] %s\n' 2026-12-10T09:40:23Z 'VERSION AND INTEGRITY CHECK'
+[2026-12-10T09:40:23Z] VERSION AND INTEGRITY CHECK
++ resume-husky-ufs-integration-v2.sh:220: for f in "$ORIGINAL" "$V1" "$V2"
++ resume-husky-ufs-integration-v2.sh:221: [[ -f /home/builder/resume-husky-ufs-online-build.sh ]]
++ resume-husky-ufs-integration-v2.sh:222: report_add 'FILE: /home/builder/resume-husky-ufs-online-build.sh'
++ resume-husky-ufs-integration-v2.sh:85: printf '%s\n' 'FILE: /home/builder/resume-husky-ufs-online-build.sh'
++ resume-husky-ufs-integration-v2.sh:85: tee -a /home/builder/husky-ufs-online-20261210T081133Z/evidence/reports/v2-report-20261210T094009Z.txt
+FILE: /home/builder/resume-husky-ufs-online-build.sh
+++ resume-husky-ufs-integration-v2.sh:223: sha256sum /home/builder/resume-husky-ufs-online-build.sh
+++ resume-husky-ufs-integration-v2.sh:223: awk '{print $1}'
++ resume-husky-ufs-integration-v2.sh:223: report_add 'SHA256: 80f2ca6356d7ce3e01af3aa3b260770d16c6f8ddf4f62affed6a0324cb9ff71d'
++ resume-husky-ufs-integration-v2.sh:85: printf '%s\n' 'SHA256: 80f2ca6356d7ce3e01af3aa3b260770d16c6f8ddf4f62affed6a0324cb9ff71d'
++ resume-husky-ufs-integration-v2.sh:85: tee -a /home/builder/husky-ufs-online-20261210T081133Z/evidence/reports/v2-report-20261210T094009Z.txt
+SHA256: 80f2ca6356d7ce3e01af3aa3b260770d16c6f8ddf4f62affed6a0324cb9ff71d
+++ resume-husky-ufs-integration-v2.sh:224: stat -c %a /home/builder/resume-husky-ufs-online-build.sh
++ resume-husky-ufs-integration-v2.sh:224: report_add 'MODE: 700'
++ resume-husky-ufs-integration-v2.sh:85: printf '%s\n' 'MODE: 700'
++ resume-husky-ufs-integration-v2.sh:85: tee -a /home/builder/husky-ufs-online-20261210T081133Z/evidence/reports/v2-report-20261210T094009Z.txt
+MODE: 700
++ resume-husky-ufs-integration-v2.sh:220: for f in "$ORIGINAL" "$V1" "$V2"
++ resume-husky-ufs-integration-v2.sh:221: [[ -f /home/builder/resume-husky-ufs-online-build-v1.sh ]]
++ resume-husky-ufs-integration-v2.sh:222: report_add 'FILE: /home/builder/resume-husky-ufs-online-build-v1.sh'
++ resume-husky-ufs-integration-v2.sh:85: printf '%s\n' 'FILE: /home/builder/resume-husky-ufs-online-build-v1.sh'
++ resume-husky-ufs-integration-v2.sh:85: tee -a /home/builder/husky-ufs-online-20261210T081133Z/evidence/reports/v2-report-20261210T094009Z.txt
+FILE: /home/builder/resume-husky-ufs-online-build-v1.sh
+++ resume-husky-ufs-integration-v2.sh:223: sha256sum /home/builder/resume-husky-ufs-online-build-v1.sh
+++ resume-husky-ufs-integration-v2.sh:223: awk '{print $1}'
++ resume-husky-ufs-integration-v2.sh:223: report_add 'SHA256: 80f2ca6356d7ce3e01af3aa3b260770d16c6f8ddf4f62affed6a0324cb9ff71d'
++ resume-husky-ufs-integration-v2.sh:85: printf '%s\n' 'SHA256: 80f2ca6356d7ce3e01af3aa3b260770d16c6f8ddf4f62affed6a0324cb9ff71d'
++ resume-husky-ufs-integration-v2.sh:85: tee -a /home/builder/husky-ufs-online-20261210T081133Z/evidence/reports/v2-report-20261210T094009Z.txt
+SHA256: 80f2ca6356d7ce3e01af3aa3b260770d16c6f8ddf4f62affed6a0324cb9ff71d
+++ resume-husky-ufs-integration-v2.sh:224: stat -c %a /home/builder/resume-husky-ufs-online-build-v1.sh
++ resume-husky-ufs-integration-v2.sh:224: report_add 'MODE: 700'
++ resume-husky-ufs-integration-v2.sh:85: printf '%s\n' 'MODE: 700'
++ resume-husky-ufs-integration-v2.sh:85: tee -a /home/builder/husky-ufs-online-20261210T081133Z/evidence/reports/v2-report-20261210T094009Z.txt
+MODE: 700
++ resume-husky-ufs-integration-v2.sh:220: for f in "$ORIGINAL" "$V1" "$V2"
++ resume-husky-ufs-integration-v2.sh:221: [[ -f /home/builder/resume-husky-ufs-integration-v2.sh ]]
++ resume-husky-ufs-integration-v2.sh:222: report_add 'FILE: /home/builder/resume-husky-ufs-integration-v2.sh'
++ resume-husky-ufs-integration-v2.sh:85: printf '%s\n' 'FILE: /home/builder/resume-husky-ufs-integration-v2.sh'
++ resume-husky-ufs-integration-v2.sh:85: tee -a /home/builder/husky-ufs-online-20261210T081133Z/evidence/reports/v2-report-20261210T094009Z.txt
+FILE: /home/builder/resume-husky-ufs-integration-v2.sh
+++ resume-husky-ufs-integration-v2.sh:223: sha256sum /home/builder/resume-husky-ufs-integration-v2.sh
+++ resume-husky-ufs-integration-v2.sh:223: awk '{print $1}'
++ resume-husky-ufs-integration-v2.sh:223: report_add 'SHA256: bad37dc31e24c23861551e2119485174550339e35b8d284841a8fa1e4996d5a5'
++ resume-husky-ufs-integration-v2.sh:85: printf '%s\n' 'SHA256: bad37dc31e24c23861551e2119485174550339e35b8d284841a8fa1e4996d5a5'
++ resume-husky-ufs-integration-v2.sh:85: tee -a /home/builder/husky-ufs-online-20261210T081133Z/evidence/reports/v2-report-20261210T094009Z.txt
+SHA256: bad37dc31e24c23861551e2119485174550339e35b8d284841a8fa1e4996d5a5
+++ resume-husky-ufs-integration-v2.sh:224: stat -c %a /home/builder/resume-husky-ufs-integration-v2.sh
++ resume-husky-ufs-integration-v2.sh:224: report_add 'MODE: 700'
++ resume-husky-ufs-integration-v2.sh:85: printf '%s\n' 'MODE: 700'
++ resume-husky-ufs-integration-v2.sh:85: tee -a /home/builder/husky-ufs-online-20261210T081133Z/evidence/reports/v2-report-20261210T094009Z.txt
+MODE: 700
++ resume-husky-ufs-integration-v2.sh:229: [[ -f /home/builder/resume-husky-ufs-online-build.sh ]]
++ resume-husky-ufs-integration-v2.sh:229: [[ -f /home/builder/resume-husky-ufs-online-build-v1.sh ]]
++ resume-husky-ufs-integration-v2.sh:230: cmp -s /home/builder/resume-husky-ufs-online-build.sh /home/builder/resume-husky-ufs-online-build-v1.sh
++ resume-husky-ufs-integration-v2.sh:231: report_add 'V1 byte-identical to original: YES'
++ resume-husky-ufs-integration-v2.sh:85: printf '%s\n' 'V1 byte-identical to original: YES'
++ resume-husky-ufs-integration-v2.sh:85: tee -a /home/builder/husky-ufs-online-20261210T081133Z/evidence/reports/v2-report-20261210T094009Z.txt
+V1 byte-identical to original: YES
++ resume-husky-ufs-integration-v2.sh:236: bash -n /home/builder/resume-husky-ufs-online-build.sh
++ resume-husky-ufs-integration-v2.sh:236: report_add 'Original syntax: PASS'
++ resume-husky-ufs-integration-v2.sh:85: printf '%s\n' 'Original syntax: PASS'
++ resume-husky-ufs-integration-v2.sh:85: tee -a /home/builder/husky-ufs-online-20261210T081133Z/evidence/reports/v2-report-20261210T094009Z.txt
+Original syntax: PASS
++ resume-husky-ufs-integration-v2.sh:237: bash -n /home/builder/resume-husky-ufs-online-build-v1.sh
++ resume-husky-ufs-integration-v2.sh:237: report_add 'V1 syntax: PASS'
++ resume-husky-ufs-integration-v2.sh:85: tee -a /home/builder/husky-ufs-online-20261210T081133Z/evidence/reports/v2-report-20261210T094009Z.txt
++ resume-husky-ufs-integration-v2.sh:85: printf '%s\n' 'V1 syntax: PASS'
+V1 syntax: PASS
++ resume-husky-ufs-integration-v2.sh:238: bash -n /home/builder/resume-husky-ufs-integration-v2.sh
++ resume-husky-ufs-integration-v2.sh:238: report_add 'V2 syntax: PASS'
++ resume-husky-ufs-integration-v2.sh:85: printf '%s\n' 'V2 syntax: PASS'
++ resume-husky-ufs-integration-v2.sh:85: tee -a /home/builder/husky-ufs-online-20261210T081133Z/evidence/reports/v2-report-20261210T094009Z.txt
+V2 syntax: PASS
++ resume-husky-ufs-integration-v2.sh:239: log 'Report: /home/builder/husky-ufs-online-20261210T081133Z/evidence/reports/v2-report-20261210T094009Z.txt'
+++ resume-husky-ufs-integration-v2.sh:56: date -u +%FT%TZ
++ resume-husky-ufs-integration-v2.sh:56: printf '[%s] %s\n' 2026-12-10T09:40:23Z 'Report: /home/builder/husky-ufs-online-20261210T081133Z/evidence/reports/v2-report-20261210T094009Z.txt'
+[2026-12-10T09:40:23Z] Report: /home/builder/husky-ufs-online-20261210T081133Z/evidence/reports/v2-report-20261210T094009Z.txt
++ menu.sh:59: pause_menu
++ resume-husky-ufs-integration-v2.sh:58: printf '\nAction complete. Press Enter to return to the menu...'
+
+Action complete. Press Enter to return to the menu...+ resume-husky-ufs-integration-v2.sh:59: read -r _
++ menu.sh:17: true
++ menu.sh:18: cat
+
+HUSKY UFS / U-BOOT WORKBENCH
+Central menu - menu.sh
+
+VERSIONED SCRIPTS
+  [0] Original - Initial U-Boot sandbox build workflow
+  [1] V1       - Preserved copy of the original build script
+  [2] V2       - Integration audit and action library checks
+
+INTEGRATION ACTIONS
+  [3] Source audit       - U-Boot / Husky / Zuma UFS implementation
+  [4] Hardware audit     - GS301 clocks, reset, PHY, power and pinctrl
+  [5] UFS audit          - Read-only discovery and LU enumeration
+  [6] Boot audit         - Boot-LU semantics and boot-flow readiness
+  [7] Build validation   - Run the original sandbox build workflow
+  [8] Reports            - View timestamped reports and session logs
+  [9] Version checks     - Syntax, hashes and V1 identity check
+  [10] UFS repository tests - V3 test discovery and safe execution
+
+  [Q] Quit
+
+V2 contains reusable actions; it no longer owns the menu.
+V3 is a standalone UFS test action.
+No physical-device writes, flashing or rebooting are performed.
++ menu.sh:45: printf '\nSelect an action (0-10, Q): '
+
+Select an action (0-10, Q): + menu.sh:46: IFS=
++ menu.sh:46: read -r choice
++ menu.sh:47: choice=q
++ menu.sh:49: case "$choice" in
++ menu.sh:61: log 'User selected Quit.'
+++ resume-husky-ufs-integration-v2.sh:56: date -u +%FT%TZ
++ resume-husky-ufs-integration-v2.sh:56: printf '[%s] %s\n' 2026-12-10T09:40:32Z 'User selected Quit.'
+[2026-12-10T09:40:32Z] User selected Quit.
++ menu.sh:61: break
++ menu.sh:71: log 'Central menu exited.'
+++ resume-husky-ufs-integration-v2.sh:56: date -u +%FT%TZ
++ resume-husky-ufs-integration-v2.sh:56: printf '[%s] %s\n' 2026-12-10T09:40:32Z 'Central menu exited.'
+[2026-12-10T09:40:32Z] Central menu exited.

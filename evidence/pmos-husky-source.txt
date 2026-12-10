@@ -1,0 +1,8 @@
+NAME=pmos-husky
+URL=https://github.com/mikethi/pmos-husky.git
+BRANCH=main
+HEAD=eda1fc4261ad6b2d16602898d51c5128db665c7a
+COMMIT=eda1fc4261ad6b2d16602898d51c5128db665c7a 2026-04-22T08:45:10-04:00 Merge pull request #2 from mikethi/copilot/create-public-repo-with-uboot
+REMOTE:
+origin	https://github.com/mikethi/pmos-husky.git (fetch)
+origin	https://github.com/mikethi/pmos-husky.git (push)

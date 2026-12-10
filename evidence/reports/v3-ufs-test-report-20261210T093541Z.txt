@@ -1,0 +1,331 @@
+V3 UFS TEST REPORT
+UTC: 20261210T093541Z
+WORKSPACE: /home/builder/husky-ufs-online-20261210T081133Z
+POLICY: READ-ONLY SOURCE AUDIT; NO DEVICE WRITES
+
+===== REPOSITORY INVENTORY =====
+
+REPOSITORY: pixel-boot-control
+PATH: /home/builder/husky-ufs-online-20261210T081133Z/sources/pixel-boot-control
+ORIGIN: https://github.com/Trijal08/pixel-boot-control.git
+BRANCH: main
+HEAD: f75cab4079b8317ebf525fa87f8caee8951eebf6
+WORKTREE: CLEAN
+
+REPOSITORY: linux-omamobile
+PATH: /home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile
+ORIGIN: https://github.com/mikethi/linux-omamobile.git
+BRANCH: omamobile
+HEAD: d51b3a8692c303d2e0f60831050d0ae3fc6fecbe
+WORKTREE: CLEAN
+
+REPOSITORY: pmos-husky
+PATH: /home/builder/husky-ufs-online-20261210T081133Z/sources/pmos-husky
+ORIGIN: https://github.com/mikethi/pmos-husky.git
+BRANCH: main
+HEAD: eda1fc4261ad6b2d16602898d51c5128db665c7a
+WORKTREE: CLEAN
+
+REPOSITORY: omamobile
+PATH: /home/builder/husky-ufs-online-20261210T081133Z/sources/omamobile
+ORIGIN: https://github.com/derekross/omamobile.git
+BRANCH: main
+HEAD: cbd411b37724dd2cb7f6c12674baa1451c2bb8f4
+WORKTREE: CLEAN
+
+REPOSITORY: uboot
+PATH: /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot
+ORIGIN: https://github.com/u-boot/u-boot.git
+BRANCH: main
+HEAD: ddb50d58ee013903c11cb9a8f066cfe0b845b842
+WORKTREE: CLEAN
+
+===== UFS TEST DISCOVERY =====
+UFS-NAMED TEST FILES:
+NONE FOUND BY FILENAME
+
+TEST FILES REFERENCING UFS:
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/mtd/tests/stresstest.c
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/mtd/tests/torturetest.c
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/mtd/tests/subpagetest.c
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/mtd/tests/pagetest.c
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/gpu/drm/xe/tests/xe_guc_buf_kunit.c
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/lib/tests/kunit_iov_iter.c
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/lib/tests/printf_kunit.c
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/lib/crypto/tests/sha3_kunit.c
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/tools/perf/tests/task-exit.c
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/tools/perf/tests/openat-syscall.c
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/tools/perf/tests/event-times.c
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/tools/perf/tests/sw-clock.c
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/tools/perf/tests/backward-ring-buffer.c
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/tools/perf/tests/mmap-basic.c
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/tools/perf/tests/openat-syscall-tp-fields.c
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/tools/perf/tests/openat-syscall-all-cpus.c
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/tools/perf/tests/dso-data.c
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/tools/perf/tests/perf-record.c
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/tools/perf/tests/sample-parsing.c
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/tools/perf/tests/code-reading.c
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/tools/perf/tests/sigtrap.c
+/home/builder/husky-ufs-online-20261210T081133Z/sources/omamobile/tests/persistent-root-boot.py
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/lib/lwip/lwip/test/sockets/sockets_stresstest.c
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/lib/lwip/lwip/test/unit/tcp/test_tcp.c
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/lib/lwip/lwip/test/unit/tcp/test_tcp_oos.c
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/lib/lwip/lwip/test/unit/core/test_def.c
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/lib/lwip/lwip/test/unit/core/test_pbuf.c
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/lib/lwip/lwip/test/unit/ip6/test_ip6.c
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/lib/mbedtls/external/mbedtls/programs/test/benchmark.c
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/lib/mbedtls/external/mbedtls/tests/include/test/ssl_helpers.h
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/lib/mbedtls/external/mbedtls/tests/src/test_helpers/ssl_helpers.c
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/lib/mbedtls/external/mbedtls/tests/scripts/test_psa_compliance.py
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/test/image/spl_load_net.c
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/test/lib/part_efi.c
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/test/dm/lwip_dhcp_proxy.c
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/test/dm/lwip_dhcp_options.c
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/test/dm/lwip_net_loop.c
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/test/dm/lwip_dhcp.c
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/test/dm/lwip_bootp.c
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/test/dm/eth.c
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/test/dm/lwip.c
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/test/dm/netconsole.c
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/test/dm/tftp.c
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/test/cmd/wget.c
+
+===== U-BOOT UFS UNIT TEST REGISTRATION =====
+REGISTERED-TEST-CANDIDATE: /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/test/dm/lwip_dhcp_options.c
+  89:		 * Exercise the application parser with a value split between pbufs.
+  128:	if (priv->recv_packets >= PKTBUFSRX)
+  348:static int dhcp_cache_check(struct unit_test_state *uts, struct dhcp_options_test *test)
+  371:static int dhcp_server_check(struct unit_test_state *uts, struct dhcp_options_test *test)
+  399:static int dhcp_options_check(struct unit_test_state *uts, struct dhcp_options_test *test)
+  640:static int dm_test_lwip_dhcp_options(struct unit_test_state *uts)
+  691:DM_TEST(dm_test_lwip_dhcp_options, UTF_SCAN_FDT);
+
+===== UFS DRIVER AND TEST DOCUMENTATION =====
+
+INSPECTING: /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufshcd-dwc.c
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ti-j721e-ufs.c
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs.h
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-rpmb.c
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufshci.h
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufshcd-dwc.h
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-qcom.c
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-uclass.c
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-qcom.h
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-renesas.c
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-rockchip.h
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-mediatek.c
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-pci.c
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-amd-versal2.c
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-renesas-rcar-gen5.c
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-mediatek-sip.h
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufshci-dwc.h
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-mediatek.h
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-rockchip.c
+
+INSPECTING: /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/test
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/test/test-main.c
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/test/image/test-imagetools.sh
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/test/log/syslog_test.c
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/test/log/cont_test.c
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/test/log/log_test.c
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/test/log/nolog_test.c
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/test/log/syslog_test.h
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/test/log/syslog_test_ndebug.c
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/test/log/pr_cont_test.c
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/test/lib/test_sha256_hkdf.c
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/test/lib/test_crc8.c
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/test/lib/test_errno_str.c
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/test/lib/test_clz.c
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/test/lib/test_crypt.c
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/test/lib/test_sha256_hmac.c
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/test/lib/test_ctz.c
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/test/lib/test_aes.c
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/test/lib/test_print.c
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/test/py/conftest.py
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/test/py/tests/test_bootstage.py
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/test/py/tests/test_fit_ecdsa.py
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/test/py/tests/test_ofplatdata.py
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/test/py/tests/test_fit_verity.py
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/test/py/tests/test_android/test_abootimg.py
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/test/py/tests/test_android/test_ab.py
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/test/py/tests/test_android/test_avb.py
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/test/py/tests/test_tpm2.py
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/test/py/tests/test_dm.py
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/test/py/tests/test_load_sandbox.py
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/test/py/tests/test_stackprotector.py
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/test/py/tests/test_log.py
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/test/py/tests/test_fit_auto_signed.py
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/test/py/tests/test_help.py
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/test/py/tests/test_trace.py
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/test/py/tests/test_efi_loader.py
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/test/py/tests/test_upl.py
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/test/py/tests/test_sleep.py
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/test/py/tests/test_zynqmp_rpu.py
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/test/py/tests/test_pstore.py
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/test/py/tests/test_fit.py
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/test/py/tests/test_fit_image_data.py
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/test/py/tests/test_unknown_cmd.py
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/test/py/tests/test_fit_mkimage_validate.py
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/test/py/tests/test_mmc_rd.py
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/test/py/tests/test_mmc_wr.py
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/test/py/tests/test_spl.py
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/test/py/tests/test_distro.py
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/test/py/tests/test_md.py
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/test/py/tests/test_fw_handoff.py
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/test/py/tests/test_cleanup_build.py
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/test/py/tests/test_ums.py
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/test/py/tests/test_pstore_data_console.hex
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/test/py/tests/test_mii.py
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/test/py/tests/test_fit_hashes.py
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/test/py/tests/test_part.py
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/test/py/tests/test_fit_verity_sign.py
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/test/py/tests/test_usb.py
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/test/py/tests/test_efi_fit.py
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/test/py/tests/test_fit_import_data.py
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/test/py/tests/test_mdio.py
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/test/py/tests/test_shell_basics.py
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/test/py/tests/test_cat.py
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/test/py/tests/test_xxd.py
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/test/py/tests/test_suite.py
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/test/py/tests/test_qfw.py
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/test/py/tests/test_zynq_secure.py
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/test/py/tests/test_mmc.py
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/test/py/tests/test_env.py
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/test/py/tests/test_scsi.py
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/test/py/tests/test_bind.py
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/test/py/tests/test_handoff.py
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/test/py/tests/test_ut.py
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/test/py/tests/test_zynqmp_secure.py
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/test/py/tests/test_bootmenu.py
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/test/py/tests/test_gpt.py
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/test/py/tests/test_net_boot.py
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/test/py/tests/test_efi_ecpt.py
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/test/py/tests/test_000_version.py
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/test/py/tests/test_vpl.py
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/test/py/tests/test_sandbox_exit.py
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/test/py/tests/test_efi_capsule/test_capsule_firmware_raw.py
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/test/py/tests/test_efi_capsule/test_capsule_firmware_fit.py
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/test/py/tests/test_efi_capsule/test_capsule_firmware_signed_fit.py
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/test/py/tests/test_efi_capsule/conftest.py
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/test/py/tests/test_efi_capsule/test_capsule_firmware_signed_raw.py
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/test/py/tests/test_spi.py
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/test/py/tests/test_pstore_data_panic1.hex
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/test/py/tests/test_smbios.py
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/test/py/tests/test_efi_bootmgr.py
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/test/py/tests/test_dfu.py
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/test/py/tests/test_pstore_data_panic2.hex
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/test/py/tests/test_button.py
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/test/py/tests/test_reset.py
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/test/py/tests/test_source.py
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/test/py/tests/test_nand.py
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/test/py/tests/test_memtest.py
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/test/py/tests/test_pinmux.py
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/test/py/tests/test_saveenv.py
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/test/py/tests/test_eficonfig.py
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/test/py/tests/test_sf.py
+
+INSPECTING: /home/builder/husky-ufs-online-20261210T081133Z/sources/pmos-husky
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/pmos-husky/README.md
+
+INSPECTING: /home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/soc/fsl/qbman/qman_test_api.c
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/soc/fsl/qbman/qman_test_stash.c
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/soc/fsl/qbman/bman_test_api.c
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/soc/fsl/qbman/qman_test.h
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/soc/fsl/qbman/qman_test.c
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/soc/fsl/qbman/bman_test.c
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/soc/fsl/qbman/bman_test.h
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/pinctrl/qcom/tlmm-test.c
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/input/tests/input_test.c
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/spi/spi-loopback-test.c
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/spi/spi-test.h
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/comedi/drivers/ni_routing/README
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/comedi/drivers/tests/unittest.h
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/comedi/drivers/tests/ni_routes_test.c
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/comedi/drivers/tests/comedi_example_test.c
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/comedi/drivers/comedi_test.c
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/iio/test/iio-test-multiply.c
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/iio/test/iio-test-format.c
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/iio/test/iio-test-gts.c
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/iio/test/iio-test-rescale.c
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/platform/chrome/cros_ec_proto_test_util.h
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/platform/chrome/cros_ec_proto_test_util.c
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/platform/chrome/cros_ec_proto_test.c
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/platform/raspberrypi/vchiq-interface/TESTING
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/mtd/tests/stresstest.c
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/mtd/tests/speedtest.c
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/mtd/tests/torturetest.c
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/mtd/tests/subpagetest.c
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/mtd/tests/mtd_nandecctest.c
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/mtd/tests/mtd_test.c
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/mtd/tests/readtest.c
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/mtd/tests/pagetest.c
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/mtd/tests/oobtest.c
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/mtd/tests/mtd_test.h
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/thunderbolt/dma_test.c
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/thunderbolt/test.c
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3-test.c
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/iommu/io-pgtable-arm-selftests.c
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/iommu/iommufd/iommufd_test.h
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/iommu/iommufd/selftest.c
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/block/rnbd/README
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/dma/dmatest.c
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/staging/nvec/README
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/staging/axis-fifo/README
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/staging/sm750fb/readme
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/staging/fbtft/README
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/vhost/test.c
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/vhost/test.h
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/thermal/testing/thermal_testing.h
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/gpu/drm/ci/test.yml
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/gpu/drm/radeon/radeon_test.c
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/gpu/drm/i915/i915_selftest.h
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/gpu/drm/imagination/pvr_test.c
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/gpu/drm/tests/drm_sysfb_modeset_test.c
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/gpu/drm/tests/drm_probe_helper_test.c
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/gpu/drm/tests/drm_modes_test.c
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/gpu/drm/tests/drm_dp_mst_helper_test.c
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/gpu/drm/tests/drm_hdmi_state_helper_test.c
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/gpu/drm/tests/drm_atomic_commit_test.c
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/gpu/drm/tests/drm_format_helper_test.c
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/gpu/drm/tests/drm_connector_test.c
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/gpu/drm/tests/drm_damage_helper_test.c
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/gpu/drm/tests/drm_fixp_test.c
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/gpu/drm/tests/drm_atomic_test.c
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/gpu/drm/tests/drm_format_test.c
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/gpu/drm/tests/drm_managed_test.c
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/gpu/drm/tests/drm_framebuffer_test.c
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/gpu/drm/tests/drm_mm_test.c
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/gpu/drm/tests/drm_client_modeset_test.c
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/gpu/drm/tests/drm_gem_shmem_test.c
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/gpu/drm/tests/drm_rect_test.c
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/gpu/drm/tests/drm_bridge_test.c
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/gpu/drm/tests/drm_cmdline_parser_test.c
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/gpu/drm/tests/drm_exec_test.c
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/gpu/drm/tests/drm_plane_helper_test.c
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/gpu/drm/tests/drm_panic_test.c
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/gpu/tests/gpu_buddy_test.c
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/firewire/uapi-test.c
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/firewire/ohci-serdes-test.c
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/firewire/packet-serdes-test.c
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/firewire/device-attribute-test.c
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/firewire/self-id-sequence-helper-test.c
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/firewire/node-tree-test.c
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/leds/led-test.c
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/virt/nitro_enclaves/ne_misc_dev_test.c
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/hte/hte-tegra194-test.c
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/pci/endpoint/functions/pci-epf-test.c
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/mailbox/mailbox-test.c
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/ufs/host/ufshcd-dwc.c
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/ufs/host/ufshcd-pci.c
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/ufs/host/ti-j721e-ufs.c
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/ufs/host/ufs-hisi.c
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/ufs/host/ufs-hisi.h
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/ufs/host/ufshcd-dwc.h
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/ufs/host/ufs-qcom.c
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/ufs/host/ufs-qcom.h
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/ufs/host/ufshcd-pltfrm.h
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/ufs/host/ufs-renesas.c
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/ufs/host/ufshcd-pltfrm.c
+  /home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/ufs/host/ufs-rockchip.h

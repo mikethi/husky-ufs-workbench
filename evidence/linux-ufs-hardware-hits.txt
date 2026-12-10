@@ -1,0 +1,1132 @@
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/soc/fsl/qbman/bman.c:48:#define BM_REG_IIR		0x3ec0
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/soc/tegra/cbb/tegra194-cbb.c:414:	{ 0x0, 0x5, 0x06, 0x0, 0x13ec0000,  2, 0x13ec0000 },
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/soc/samsung/gs101-pmu.c:346:#define ZUMA_PHY_CTRL_UFS		0x3ec0
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/soc/google/aoc/aoc_v1.c:259:	 * Firmware-managed AoCs (zumapro) are not restarted: keep the fault
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/soc/google/aoc/aoc.c:545: * clocks don't cache their rate). On zumapro the firmware faulted at every
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/soc/google/aoc/aoc.c:1248:static const struct aoc_soc_data zumapro_aoc_data = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/soc/google/aoc/aoc.c:1265:	{ .compatible = "google,zumapro-aoc", .data = &zumapro_aoc_data },
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/soc/google/aoc/aoc.c:2551:	 * zumapro do the same before the firmware is ever authenticated.
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/soc/google/aoc/mailbox-wc.c:67:		.compatible = "google,zumapro-aoc-mbox",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/soc/google/Kconfig:77:	  probe. Supports gs201 and zumapro (Tensor G4).
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/soc/google/cpif/Kconfig:60:	  (pantah_defconfig: CONFIG_LINK_DEVICE_PCIE_IOCC=y). On zumapro it
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/soc/google/cpif/link_rx_pktproc.c:1821:	 * (zumapro's without samsung,sysreg) says use_hw_iocc 0, and is fine
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/soc/google/gsa.c:860:	{ .compatible = "google,zumapro-gsa" },
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/pinctrl/samsung/pinctrl-samsung.c:1495:	{ .compatible = "google,zumapro-pinctrl",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/pinctrl/samsung/pinctrl-samsung.c:1496:		.data = &zumapro_of_data },
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/pinctrl/samsung/pinctrl-samsung.h:411:extern const struct samsung_pinctrl_of_match_data zumapro_of_data;
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/pinctrl/samsung/pinctrl-exynos-arm64.c:2451:static const struct samsung_pin_bank_data zumapro_pin_alive[] __initconst = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/pinctrl/samsung/pinctrl-exynos-arm64.c:2482:static const struct samsung_pin_bank_data zumapro_pin_custom[] __initconst = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/pinctrl/samsung/pinctrl-exynos-arm64.c:2495:static const struct samsung_pin_bank_data zumapro_pin_far[] __initconst = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/pinctrl/samsung/pinctrl-exynos-arm64.c:2499:static const struct samsung_pin_bank_data zumapro_pin_gsacore0[] __initconst = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/pinctrl/samsung/pinctrl-exynos-arm64.c:2503:static const struct samsung_pin_bank_data zumapro_pin_gsacore1[] __initconst = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/pinctrl/samsung/pinctrl-exynos-arm64.c:2507:static const struct samsung_pin_bank_data zumapro_pin_gsacore2[] __initconst = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/pinctrl/samsung/pinctrl-exynos-arm64.c:2511:static const struct samsung_pin_bank_data zumapro_pin_gsacore3[] __initconst = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/pinctrl/samsung/pinctrl-exynos-arm64.c:2515:static const struct samsung_pin_bank_data zumapro_pin_gsactrl[] __initconst = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/pinctrl/samsung/pinctrl-exynos-arm64.c:2519:static const struct samsung_pin_bank_data zumapro_pin_hsi1[] __initconst = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/pinctrl/samsung/pinctrl-exynos-arm64.c:2525:static const struct samsung_pin_bank_data zumapro_pin_hsi2[] __initconst = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/pinctrl/samsung/pinctrl-exynos-arm64.c:2530:static const struct samsung_pin_bank_data zumapro_pin_hsi2ufs[] __initconst = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/pinctrl/samsung/pinctrl-exynos-arm64.c:2534:static const struct samsung_pin_bank_data zumapro_pin_peric0[] __initconst = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/pinctrl/samsung/pinctrl-exynos-arm64.c:2555:static const struct samsung_pin_bank_data zumapro_pin_peric1[] __initconst = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/pinctrl/samsung/pinctrl-exynos-arm64.c:2564:static const struct samsung_pin_ctrl zumapro_pin_ctrl[] __initconst = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/pinctrl/samsung/pinctrl-exynos-arm64.c:2567:		.pin_banks	= zumapro_pin_alive,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/pinctrl/samsung/pinctrl-exynos-arm64.c:2568:		.nr_banks	= ARRAY_SIZE(zumapro_pin_alive),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/pinctrl/samsung/pinctrl-exynos-arm64.c:2573:		.pin_banks	= zumapro_pin_custom,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/pinctrl/samsung/pinctrl-exynos-arm64.c:2574:		.nr_banks	= ARRAY_SIZE(zumapro_pin_custom),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/pinctrl/samsung/pinctrl-exynos-arm64.c:2578:		.pin_banks	= zumapro_pin_far,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/pinctrl/samsung/pinctrl-exynos-arm64.c:2579:		.nr_banks	= ARRAY_SIZE(zumapro_pin_far),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/pinctrl/samsung/pinctrl-exynos-arm64.c:2583:		.pin_banks	= zumapro_pin_gsacore0,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/pinctrl/samsung/pinctrl-exynos-arm64.c:2584:		.nr_banks	= ARRAY_SIZE(zumapro_pin_gsacore0),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/pinctrl/samsung/pinctrl-exynos-arm64.c:2588:		.pin_banks	= zumapro_pin_gsacore1,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/pinctrl/samsung/pinctrl-exynos-arm64.c:2589:		.nr_banks	= ARRAY_SIZE(zumapro_pin_gsacore1),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/pinctrl/samsung/pinctrl-exynos-arm64.c:2593:		.pin_banks	= zumapro_pin_gsacore2,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/pinctrl/samsung/pinctrl-exynos-arm64.c:2594:		.nr_banks	= ARRAY_SIZE(zumapro_pin_gsacore2),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/pinctrl/samsung/pinctrl-exynos-arm64.c:2598:		.pin_banks	= zumapro_pin_gsacore3,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/pinctrl/samsung/pinctrl-exynos-arm64.c:2599:		.nr_banks	= ARRAY_SIZE(zumapro_pin_gsacore3),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/pinctrl/samsung/pinctrl-exynos-arm64.c:2603:		.pin_banks	= zumapro_pin_gsactrl,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/pinctrl/samsung/pinctrl-exynos-arm64.c:2604:		.nr_banks	= ARRAY_SIZE(zumapro_pin_gsactrl),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/pinctrl/samsung/pinctrl-exynos-arm64.c:2608:		.pin_banks	= zumapro_pin_hsi1,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/pinctrl/samsung/pinctrl-exynos-arm64.c:2609:		.nr_banks	= ARRAY_SIZE(zumapro_pin_hsi1),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/pinctrl/samsung/pinctrl-exynos-arm64.c:2613:		.pin_banks	= zumapro_pin_hsi2,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/pinctrl/samsung/pinctrl-exynos-arm64.c:2614:		.nr_banks	= ARRAY_SIZE(zumapro_pin_hsi2),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/pinctrl/samsung/pinctrl-exynos-arm64.c:2618:		.pin_banks	= zumapro_pin_hsi2ufs,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/pinctrl/samsung/pinctrl-exynos-arm64.c:2619:		.nr_banks	= ARRAY_SIZE(zumapro_pin_hsi2ufs),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/pinctrl/samsung/pinctrl-exynos-arm64.c:2623:		.pin_banks	= zumapro_pin_peric0,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/pinctrl/samsung/pinctrl-exynos-arm64.c:2624:		.nr_banks	= ARRAY_SIZE(zumapro_pin_peric0),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/pinctrl/samsung/pinctrl-exynos-arm64.c:2628:		.pin_banks	= zumapro_pin_peric1,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/pinctrl/samsung/pinctrl-exynos-arm64.c:2629:		.nr_banks	= ARRAY_SIZE(zumapro_pin_peric1),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/pinctrl/samsung/pinctrl-exynos-arm64.c:2634:const struct samsung_pinctrl_of_match_data zumapro_of_data __initconst = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/pinctrl/samsung/pinctrl-exynos-arm64.c:2635:	.ctrl		= zumapro_pin_ctrl,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/pinctrl/samsung/pinctrl-exynos-arm64.c:2636:	.num_ctrl	= ARRAY_SIZE(zumapro_pin_ctrl),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/pinctrl/samsung/pinctrl-exynos-arm64.c:2664:		.pin_banks	= zumapro_pin_custom,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/pinctrl/samsung/pinctrl-exynos-arm64.c:2665:		.nr_banks	= ARRAY_SIZE(zumapro_pin_custom),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/pinctrl/samsung/pinctrl-exynos-arm64.c:2669:		.pin_banks	= zumapro_pin_far,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/pinctrl/samsung/pinctrl-exynos-arm64.c:2670:		.nr_banks	= ARRAY_SIZE(zumapro_pin_far),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/pinctrl/samsung/pinctrl-exynos-arm64.c:2674:		.pin_banks	= zumapro_pin_gsacore0,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/pinctrl/samsung/pinctrl-exynos-arm64.c:2675:		.nr_banks	= ARRAY_SIZE(zumapro_pin_gsacore0),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/pinctrl/samsung/pinctrl-exynos-arm64.c:2679:		.pin_banks	= zumapro_pin_gsacore1,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/pinctrl/samsung/pinctrl-exynos-arm64.c:2680:		.nr_banks	= ARRAY_SIZE(zumapro_pin_gsacore1),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/pinctrl/samsung/pinctrl-exynos-arm64.c:2684:		.pin_banks	= zumapro_pin_gsacore2,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/pinctrl/samsung/pinctrl-exynos-arm64.c:2685:		.nr_banks	= ARRAY_SIZE(zumapro_pin_gsacore2),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/pinctrl/samsung/pinctrl-exynos-arm64.c:2689:		.pin_banks	= zumapro_pin_gsacore3,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/pinctrl/samsung/pinctrl-exynos-arm64.c:2690:		.nr_banks	= ARRAY_SIZE(zumapro_pin_gsacore3),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/pinctrl/samsung/pinctrl-exynos-arm64.c:2694:		.pin_banks	= zumapro_pin_gsactrl,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/pinctrl/samsung/pinctrl-exynos-arm64.c:2695:		.nr_banks	= ARRAY_SIZE(zumapro_pin_gsactrl),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/pinctrl/samsung/pinctrl-exynos-arm64.c:2699:		.pin_banks	= zumapro_pin_hsi1,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/pinctrl/samsung/pinctrl-exynos-arm64.c:2700:		.nr_banks	= ARRAY_SIZE(zumapro_pin_hsi1),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/pinctrl/samsung/pinctrl-exynos-arm64.c:2704:		.pin_banks	= zumapro_pin_hsi2,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/pinctrl/samsung/pinctrl-exynos-arm64.c:2705:		.nr_banks	= ARRAY_SIZE(zumapro_pin_hsi2),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/pinctrl/samsung/pinctrl-exynos-arm64.c:2709:		.pin_banks	= zumapro_pin_hsi2ufs,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/pinctrl/samsung/pinctrl-exynos-arm64.c:2710:		.nr_banks	= ARRAY_SIZE(zumapro_pin_hsi2ufs),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/pinctrl/samsung/pinctrl-exynos-arm64.c:2714:		.pin_banks	= zumapro_pin_peric0,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/pinctrl/samsung/pinctrl-exynos-arm64.c:2715:		.nr_banks	= ARRAY_SIZE(zumapro_pin_peric0),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/pinctrl/samsung/pinctrl-exynos-arm64.c:2719:		.pin_banks	= zumapro_pin_peric1,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/pinctrl/samsung/pinctrl-exynos-arm64.c:2720:		.nr_banks	= ARRAY_SIZE(zumapro_pin_peric1),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/pinctrl/samsung/pinctrl-exynos.c:682:static const struct exynos_irq_chip zumapro_wkup_irq_chip __initconst = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/pinctrl/samsung/pinctrl-exynos.c:684:		.name = "zumapro_wkup_irq_chip",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/pinctrl/samsung/pinctrl-exynos.c:700:	{ .compatible = "google,zumapro-wakeup-eint",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/pinctrl/samsung/pinctrl-exynos.c:701:			.data = &zumapro_wkup_irq_chip },
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/pinctrl/samsung/pinctrl-exynos.c:823:		if (irq_chip == &zumapro_wkup_irq_chip &&
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/pinctrl/samsung/pinctrl-exynos.c:834:		if (irq_chip == &zumapro_wkup_irq_chip) {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/spi/spi-s3c64xx.c:1661:static const struct s3c64xx_spi_port_config zumapro_spi_port_config = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/spi/spi-s3c64xx.c:1686:			.data = &zumapro_spi_port_config,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/spi/spi-s3c64xx.c:1688:	{ .compatible = "google,zumapro-spi",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/spi/spi-s3c64xx.c:1689:			.data = &zumapro_spi_port_config,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/thermal/samsung/Kconfig:26:	  Pixel 7) and Tensor G4 (zumapro, Pixel 9a) devices.
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/thermal/samsung/gs101_acpm_tmu.c:21: * zumapro also AUR, in the firmware's order.
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/thermal/samsung/gs101_acpm_tmu.c:118:/* zuma's TMU service is zumapro's: channel 9, the same seven sensors. */
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/thermal/samsung/gs101_acpm_tmu.c:119:static const struct gs101_tmu_data zumapro_tmu_data = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/thermal/samsung/gs101_acpm_tmu.c:127:	{ .compatible = "google,zuma-acpm-tmu", .data = &zumapro_tmu_data },
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/thermal/samsung/gs101_acpm_tmu.c:128:	{ .compatible = "google,zumapro-acpm-tmu", .data = &zumapro_tmu_data },
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/gpu/drm/xe/regs/xe_engine_regs.h:42:#define XEHPC_BCS7_RING_BASE			0x3ec000
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/gpu/drm/panthor/panthor_drv.c:1879:static const struct panthor_soc_data soc_data_google_zumapro = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/gpu/drm/panthor/panthor_drv.c:1891:		/* zuma's l2-hash-values are zumapro's. */
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/gpu/drm/panthor/panthor_drv.c:1893:		.data = &soc_data_google_zumapro,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/gpu/drm/panthor/panthor_drv.c:1896:		.compatible = "google,zumapro-mali",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/gpu/drm/panthor/panthor_drv.c:1897:		.data = &soc_data_google_zumapro,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/gpu/drm/i915/i915_reg.h:269:#define XEHPC_BCS7_RING_BASE	0x3ec000
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/gpu/drm/google/gs-decon.c:301:static const struct gs_decon_soc_data zumapro_decon_data = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/gpu/drm/google/gs-decon.c:1642:	{ .compatible = "google,zumapro-decon", .data = &zumapro_decon_data },
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/gpu/drm/amd/include/asic_reg/smu/smu_7_1_1_d.h:848:#define ixSMU_PM_STATUS_48                                                      0x33ec0
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/gpu/drm/amd/include/asic_reg/nbio/nbio_7_0_default.h:4174:#define smnBIF_BX_PF0_BIF_VDDGFX_GFX4_LOWER_DEFAULT                               0xc003ec00
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/gpu/drm/amd/include/asic_reg/nbio/nbio_7_0_default.h:14428:#define smnBIF_BX_PF1_BIF_VDDGFX_GFX4_LOWER_DEFAULT                               0xc003ec00
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/gpu/drm/amd/include/asic_reg/nbio/nbio_7_0_default.h:14703:#define mmBIF_VDDGFX_GFX4_LOWER_DEFAULT                                          0xc003ec00
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/gpu/drm/amd/include/asic_reg/nbio/nbio_6_3_2_offset.h:11750:#define regDMA_CLK0_SW4_CL0_CNTL                                                                        0x4f3ec0
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/gpu/drm/amd/include/asic_reg/nbio/nbio_6_1_default.h:2307:#define mmBIF_VDDGFX_GFX4_LOWER_DEFAULT                                          0xc003ec00
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/gpu/drm/amd/include/asic_reg/nbio/nbio_6_1_default.h:2835:#define smnBIF_BX_PF1_BIF_VDDGFX_GFX4_LOWER_DEFAULT                               0xc003ec00
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/gpu/drm/amd/include/asic_reg/gc/gc_12_1_0_offset.h:12127:#define regGCMC_VM_L2_PERFCOUNTER0_CFG                                                                  0x3ec0
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/gpu/drm/amd/display/dc/sspl/dc_spl_scl_easf_filters.c:1693:0x3ec0, 0x0e94, 0x02dc, 0x3fd0,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/gpu/drm/amd/display/dc/sspl/dc_spl_scl_easf_filters.c:1949:0x0014, 0x3ec0, 0x0d04, 0x0588, 0x3e74, 0x002c,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/gpu/drm/amd/display/dc/sspl/dc_spl_scl_easf_filters.c:1986:0x0080, 0x3dc4, 0x0dd8, 0x0500, 0x3ec0, 0x0024,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/gpu/drm/amd/pm/powerplay/inc/polaris10_pwrvirus.h:1075:	0x97c0fff8, 0x0b300001, 0x43300007, 0x53300002, 0x7db30011, 0xd3000025, 0xc03ec005, 0x2bfca200,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/pci/controller/dwc/pcie-gs201-cp.c:39: *   atu        the secure-ATU SMC (config and memory windows); on zumapro
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/pci/controller/dwc/pcie-gs201-cp.c:61: * zumapro (Tensor G4, "google,zumapro-pcie-cp") connects the Pixel 9a's
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/pci/controller/dwc/pcie-gs201-cp.c:155:#define CP_ELBI_APP_XFER_PENDING	0x074	/* zumapro */
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/pci/controller/dwc/pcie-gs201-cp.c:156:#define CP_ELBI_SOFT_RESET_ALL		0xf	/* zumapro: written as a word */
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/pci/controller/dwc/pcie-gs201-cp.c:157:#define CP_ELBI_SLV_PEND_SEL_NAK	0x3d8	/* zumapro */
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/pci/controller/dwc/pcie-gs201-cp.c:174:/* zumapro: the unrolled outbound iATU, DBI + 0x300000, 0x200 per region */
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/pci/controller/dwc/pcie-gs201-cp.c:251: *	(gs201, zumapro): the noirq sleep callbacks run, and the root port is
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/pci/controller/dwc/pcie-gs201-cp.c:552:	 * zumapro: as Google's exynos_pcie_rc_rd_other_conf(), hold the link
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/pci/controller/dwc/pcie-gs201-cp.c:868:	 * tried (sleep_guard: gs201, zumapro).
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/pci/controller/dwc/pcie-gs201-cp.c:1071: * zumapro: exynos_pcie_rc_poweroff() from PERST# on, while the PHY still
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/pci/controller/dwc/pcie-gs201-cp.c:1100: * zumapro: the link down with the PHY powered down but left out of
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/pci/controller/dwc/pcie-gs201-cp.c:1203: * zumapro: exynos_pcie_rc_poweron() and _establish_link() up to the LTSSM.
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/pci/controller/dwc/pcie-gs201-cp.c:1333:	/* zumapro: the PHY stays initialized; only a powered-down one trains */
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/pci/controller/dwc/pcie-gs201-cp.c:1374:	/* zumapro: PLL and bias held on (Google's poweron, channel 0) */
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/pci/controller/dwc/pcie-gs201-cp.c:1398: * zumapro: exynos_pcie_rc_prog_viewport_cfg0() and _mem_outbound(), in
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/pci/controller/dwc/pcie-gs201-cp.c:2064:	/* zumapro: the controller only while the PHY is powered */
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/pci/controller/dwc/pcie-gs201-cp.c:2172:/* The shareability register for I/O coherency; zumapro may run without */
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/pci/controller/dwc/pcie-gs201-cp.c:2400: * System sleep (s2idle) with the modem up, on gs201 and zumapro only
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/pci/controller/dwc/pcie-gs201-cp.c:2469:static const struct gs201_pcie_cp_data zumapro_pcie_cp_data = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/pci/controller/dwc/pcie-gs201-cp.c:2479:	{ .compatible = "google,zumapro-pcie-cp", .data = &zumapro_pcie_cp_data },
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/pci/controller/dwc/pcie-gs201-cp.c:2497:MODULE_DESCRIPTION("Google gs201 and zumapro PCIe modem link bring-up");
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/pci/controller/dwc/Kconfig:407:	tristate "Google gs201 and zumapro PCIe for the modem (bring-up)"
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/pci/controller/dwc/Kconfig:416:	  zumapro (Tensor G4, Pixel 9a), whose two-lane PHY is driven by
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/pci/controller/dwc/pcie-gs201.c:198: *	exynos_pcie_rc_poweroff() does for the zuma family. Only zumapro so
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/pci/controller/dwc/pcie-gs201.c:1403:static const struct gs201_pcie_soc_data zumapro_pcie_data = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/pci/controller/dwc/pcie-gs201.c:1411:	{ .compatible = "google,zumapro-pcie", .data = &zumapro_pcie_data },
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/ufs/host/Makefile:9:obj-$(CONFIG_SCSI_UFS_EXYNOS) += ufs-exynos.o
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/ufs/host/ufs-exynos.c:30:#include "ufs-exynos.h"
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/ufs/host/ufs-exynos.c:265:static int zuma_ufs_drv_init(struct exynos_ufs *ufs)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/ufs/host/ufs-exynos.c:277:static int zumapro_ufs_drv_init(struct exynos_ufs *ufs)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/ufs/host/ufs-exynos.c:286:	return zuma_ufs_drv_init(ufs);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/ufs/host/ufs-exynos.c:1175:	 * On SoCs whose CMU gates really stop the host clocks (zumapro), the
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/ufs/host/ufs-exynos.c:1904:		 * On zumapro the UFS pads (the device's reference clock and
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/ufs/host/ufs-exynos.c:2196:static int zumapro_ufs_pre_link(struct exynos_ufs *ufs)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/ufs/host/ufs-exynos.c:2316:static int zumapro_ufs_post_link(struct exynos_ufs *ufs)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/ufs/host/ufs-exynos.c:2336:static int zumapro_ufs_pre_pwr_change(struct exynos_ufs *ufs,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/ufs/host/ufs-exynos.c:2573:static const struct exynos_ufs_drv_data zuma_ufs_drvs = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/ufs/host/ufs-exynos.c:2584:	.drv_init		= zuma_ufs_drv_init,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/ufs/host/ufs-exynos.c:2586:	.pre_link		= zumapro_ufs_pre_link,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/ufs/host/ufs-exynos.c:2587:	.post_link		= zumapro_ufs_post_link,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/ufs/host/ufs-exynos.c:2588:	.pre_pwr_change		= zumapro_ufs_pre_pwr_change,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/ufs/host/ufs-exynos.c:2591:static const struct exynos_ufs_drv_data zumapro_ufs_drvs = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/ufs/host/ufs-exynos.c:2602:	.drv_init		= zumapro_ufs_drv_init,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/ufs/host/ufs-exynos.c:2604:	.pre_link		= zumapro_ufs_pre_link,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/ufs/host/ufs-exynos.c:2605:	.post_link		= zumapro_ufs_post_link,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/ufs/host/ufs-exynos.c:2606:	.pre_pwr_change		= zumapro_ufs_pre_pwr_change,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/ufs/host/ufs-exynos.c:2630:	  .data	      = &zuma_ufs_drvs },
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/ufs/host/ufs-exynos.c:2631:	{ .compatible = "google,zumapro-ufs",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/ufs/host/ufs-exynos.c:2632:	  .data	      = &zumapro_ufs_drvs },
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/phy-snps-eusb2.c:318:static int exynos_snps_eusb2_hsphy_init_common(struct phy *p, bool zumapro)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/phy-snps-eusb2.c:337:	if (zumapro)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/phy-snps-eusb2.c:348:	if (zumapro)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/phy-snps-eusb2.c:354:				    zumapro ? BIT(0) : USB_PHY_RST_MASK, 0);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/phy-snps-eusb2.c:355:	if (zumapro)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/phy-snps-eusb2.c:360:	if (zumapro)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/phy-snps-eusb2.c:374:static int zumapro_snps_eusb2_hsphy_init(struct phy *p)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/phy-snps-eusb2.c:389:static const struct snps_eusb2_phy_drvdata zumapro_snps_eusb2_phy = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/phy-snps-eusb2.c:390:	.phy_init	= zumapro_snps_eusb2_hsphy_init,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/phy-snps-eusb2.c:646:		.compatible = "google,zumapro-eusb2-phy",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/phy-snps-eusb2.c:647:		.data = &zumapro_snps_eusb2_phy,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.h:169:extern const struct samsung_ufs_phy_drvdata tensor_zumapro_ufs_phy;
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/Kconfig:49:	  and zumapro (Tensor G4) SoCs: the one-lane PHY that connects the
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/Kconfig:50:	  Wi-Fi chip on Pixel 8 phones and on the Pixel 9a, and zumapro's
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-zumapro-ufs.c:5: * Google Tensor G4 (zumapro) UFS PHY calibration.
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-zumapro-ufs.c:19:static const struct samsung_ufs_phy_cfg zumapro_pre_init[] = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-zumapro-ufs.c:60:static const struct samsung_ufs_phy_cfg zumapro_post_h8_enter[] = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-zumapro-ufs.c:70:static const struct samsung_ufs_phy_cfg zumapro_pre_h8_exit[] = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-zumapro-ufs.c:80:static const struct samsung_ufs_phy_cfg *zumapro_cfgs[CFG_TAG_MAX] = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-zumapro-ufs.c:81:	[CFG_PRE_INIT] = zumapro_pre_init,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-zumapro-ufs.c:84:static const struct samsung_ufs_phy_cfg *zumapro_hibern8_cfgs[] = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-zumapro-ufs.c:85:	[CFG_POST_HIBERN8_ENTER]	= zumapro_post_h8_enter,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-zumapro-ufs.c:86:	[CFG_PRE_HIBERN8_EXIT]		= zumapro_pre_h8_exit,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-zumapro-ufs.c:89:static const char * const zumapro_clks[] = { "ref_clk" };
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-zumapro-ufs.c:91:static int zumapro_wait_for_cal(struct phy *phy, u8 lane)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-zumapro-ufs.c:106:const struct samsung_ufs_phy_drvdata tensor_zumapro_ufs_phy = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-zumapro-ufs.c:107:	.cfgs = zumapro_cfgs,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-zumapro-ufs.c:108:	.cfgs_hibern8 = zumapro_hibern8_cfgs,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-zumapro-ufs.c:110:		.offset = 0x3ec0,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-zumapro-ufs.c:114:	.clk_list = zumapro_clks,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-zumapro-ufs.c:115:	.num_clks = ARRAY_SIZE(zumapro_clks),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-zumapro-ufs.c:116:	.wait_for_cal = zumapro_wait_for_cal,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.c:378:		.compatible = "google,zumapro-ufs-phy",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.c:379:		.data = &tensor_zumapro_ufs_phy,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/Makefile:10:phy-exynos-ufs-y			+= phy-zumapro-ufs.o
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-zuma-pcie.c:6: * the two-lane PHY of zumapro's first controller (the modem's). Their
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-zuma-pcie.c:10: * builds for zuma and zumapro (pcie-exynos-zuma-rc-cal.c and
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-zuma-pcie.c:232: *	exynos_pcie_rc_poweroff() do. Only zumapro so far: zuma does them in
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-zuma-pcie.c:515: * The two-lane PHY (zumapro's channel 0, the modem's link). Its CAL adds
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-zuma-pcie.c:701: * PHY does on zumapro. power_on selects the PHY's clock there, and the
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-zuma-pcie.c:795:static const struct zuma_pcie_phy_data zumapro_pcie_phy_data = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-zuma-pcie.c:800:static const struct zuma_pcie_phy_data zumapro_pcie_gen3x2_phy_data = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-zuma-pcie.c:805:	{ .compatible = "google,zumapro-pcie-gen3x2-phy", .data = &zumapro_pcie_gen3x2_phy_data },
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-zuma-pcie.c:806:	{ .compatible = "google,zumapro-pcie-phy", .data = &zumapro_pcie_phy_data },
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/regulator/fp9931.c:45:	12610000, 12830000, 13050000, 13280000, 13500000, 13720000, /* 1Dh-22h */
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/net/ethernet/8390/pcnet_cs.c:1567:	PCMCIA_DEVICE_PROD_ID12("corega K.K.", "(CG-LAPCCTXD)", 0x5261440f, 0x73ec0d88),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/net/ethernet/broadcom/bnx2x/bnx2x_dump.h:548:	{ 0x3ec00, 1, 0x1f, 0x1c0},
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/net/ethernet/broadcom/bnx2x/bnx2x_dump.h:549:	{ 0x3ec04, 255, 0x1f, 0x180},
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/net/wireless/ath/ath9k/ar9340_initvals.h:252:	{0x0000a204, 0x00003ec0, 0x00003ec4, 0x00003ec4, 0x00003ec0},
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/net/wireless/ath/ath9k/ar956x_initvals.h:121:	{0x0000a3b8, 0x00b3ec0a},
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/net/wireless/zydas/zd1211rw/zd_rf_al7230b.c:27:	RF_CHANNEL(13) = { 0x03ec00, 0x8cccc8 },
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/net/wireless/zydas/zd1211rw/zd_rf_al7230b.c:28:	RF_CHANNEL(14) = { 0x03ec00, 0x866660 },
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/firmware/xilinx/zynqmp-ufs.c:28:#define UFS_CAL_1_OFFSET		0xBE8 /* UFS Calibration Value */
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/firmware/xilinx/zynqmp-ufs.c:116:	return zynqmp_pm_sec_read_reg(PM_REGNODE_EFUSE_CACHE, UFS_CAL_1_OFFSET, val);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/firmware/samsung/exynos-acpm.c:990:static const struct acpm_match_data acpm_zumapro = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/firmware/samsung/exynos-acpm.c:992:	.acpm_clk_dev_name = "zumapro-acpm-clk",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/firmware/samsung/exynos-acpm.c:1006:		.compatible = "google,zumapro-acpm-ipc",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/firmware/samsung/exynos-acpm.c:1007:		.data = &acpm_zumapro,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/imx/clk-imx6sl.c:422:	ret = clk_set_rate(hws[IMX6SL_CLK_AHB]->clk, 132000000);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/imx/clk-imx6sll.c:353:	clk_set_rate(hws[IMX6SLL_CLK_AHB]->clk, 132000000);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/imx/clk-imx6sx.c:499:	clk_set_rate(hws[IMX6SX_CLK_EIM_SLOW]->clk, 132000000);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/imx/clk-imx6ul.c:519:	clk_set_rate(hws[IMX6UL_CLK_AHB]->clk, 132000000);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/qcom/gcc-ipq806x.c:2888:	{ 213200000, P_PLL11, 5, 1, 1 },
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/qcom/gcc-ipq806x.c:2948:	{ 213200000, P_PLL11, 5, 1, 1 },
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/qcom/gcc-ipq806x.c:3008:	{ 213200000, P_PLL11, 5, 1, 1 },
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/sprd/sc9863a-clk.c:267:static const u64 itable_dpll[5] = {4, 1211000000, 1320000000, 1570000000,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:19:#include <dt-bindings/clock/google,zumapro.h>
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:27:	PLL(pll_0517x, CLK_FOUT_SHARED0, "zumapro_shared0", "oscclk",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:29:	PLL(pll_0517x, CLK_FOUT_SHARED1, "zumapro_shared1", "oscclk",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:31:	PLL(pll_0518x, CLK_FOUT_SHARED2, "zumapro_shared2", "oscclk",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:33:	PLL(pll_0518x, CLK_FOUT_SHARED3, "zumapro_shared3", "oscclk",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:35:	PLL(pll_0518x, CLK_FOUT_SPARE, "zumapro_spare", "oscclk",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:40:	FFACTOR(CLK_SHARED0_D2, "zumapro_shared0_d2", "zumapro_shared0", 1, 2, 0),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:41:	FFACTOR(CLK_SHARED0_D3, "zumapro_shared0_d3", "zumapro_shared0", 1, 3, 0),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:42:	FFACTOR(CLK_SHARED1_D2, "zumapro_shared1_d2", "zumapro_shared1", 1, 2, 0),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:43:	FFACTOR(CLK_SHARED1_D3, "zumapro_shared1_d3", "zumapro_shared1", 1, 3, 0),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:44:	FFACTOR(CLK_SHARED0_D4, "zumapro_shared0_d4", "zumapro_shared0", 1, 4, 0),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:45:	FFACTOR(CLK_SHARED1_D4, "zumapro_shared1_d4", "zumapro_shared1", 1, 4, 0),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:46:	FFACTOR(CLK_SHARED2_D2, "zumapro_shared2_d2", "zumapro_shared2", 1, 2, 0),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:47:	FFACTOR(CLK_SHARED3_D2, "zumapro_shared3_d2", "zumapro_shared3", 1, 2, 0),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:51:	"zumapro_shared0_d4", "zumapro_shared1_d4", "zumapro_shared2_d2",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:52:	"zumapro_shared3_d2", "zumapro_spare", "oscclk", "oscclk",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:57:	"oscclk", "zumapro_shared0_d4", "zumapro_shared2_d2", "zumapro_spare",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:60:PNAME(hsi2_pcie_parents) = { "oscclk", "zumapro_shared2_d2" };
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:63:	"zumapro_shared0_d4", "zumapro_shared2_d2", "zumapro_shared3_d2",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:64:	"zumapro_spare",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:68:	"zumapro_shared0_d2", "zumapro_shared1_d2", "zumapro_shared2",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:69:	"zumapro_shared3", "zumapro_shared0_d3", "zumapro_shared1_d3",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:70:	"zumapro_shared0_d4", "zumapro_spare",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:74:	"zumapro_shared2", "zumapro_shared0_d3", "zumapro_shared3",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:75:	"zumapro_shared1_d3", "zumapro_shared0_d4", "zumapro_shared1_d4",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:76:	"zumapro_spare", "zumapro_spare",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:80:	"oscclk", "zumapro_shared0_d3", "zumapro_shared1_d3",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:81:	"zumapro_shared2_d2", "zumapro_shared3_d2", "zumapro_spare",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:86:	"zumapro_shared0_d3", "zumapro_shared3", "zumapro_shared1_d3",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:87:	"zumapro_shared0_d4", "zumapro_shared1_d4", "zumapro_shared2_d2",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:88:	"zumapro_spare", "oscclk",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:92:	MUX_F(CLK_MOUT_HSI2_NOC, "zumapro_mout_hsi2_noc", hsi2_noc_parents,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:94:	MUX_F(CLK_MOUT_HSI2_UFS, "zumapro_mout_hsi2_ufs", hsi2_ufs_parents,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:96:	MUX_F(CLK_MOUT_PERIC0_NOC, "zumapro_mout_peric0_noc", peric0_noc_parents,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:98:	MUX_F(CLK_MOUT_HSI0_NOC, "zumapro_mout_hsi0_noc", hsi2_noc_parents,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:100:	MUX_F(CLK_MOUT_HSI0_PERI, "zumapro_mout_hsi0_peri", peric0_noc_parents,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:102:	MUX_F(CLK_MOUT_HSI2_PCIE, "zumapro_mout_hsi2_pcie", hsi2_pcie_parents,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:104:	MUX_F(CLK_MOUT_MISC_NOC, "zumapro_mout_misc_noc", peric0_noc_parents,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:106:	MUX_F(CLK_MOUT_G3D_GLB, "zumapro_mout_g3d_glb", g3d_glb_parents,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:108:	MUX_F(CLK_MOUT_G3D_NOCD, "zumapro_mout_g3d_nocd", g3d_glb_parents,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:110:	MUX_F(CLK_MOUT_G3D_SWITCH, "zumapro_mout_g3d_switch", g3d_switch_parents,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:112:	MUX_F(CLK_MOUT_HSI1_NOC, "zumapro_mout_hsi1_noc", hsi2_noc_parents,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:114:	MUX_F(CLK_MOUT_PERIC1_NOC, "zumapro_mout_peric1_noc", peric0_noc_parents,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:116:	MUX_F(CLK_MOUT_PERIC1_IP, "zumapro_mout_peric1_ip", peric0_noc_parents,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:118:	MUX_F(CLK_MOUT_PERIC0_IP, "zumapro_mout_peric0_ip", peric0_noc_parents,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:121:	MUX(CLK_MOUT_CIS_CLK0, "zumapro_mout_cis_clk0", cis_clk_parents,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:123:	MUX(CLK_MOUT_CIS_CLK1, "zumapro_mout_cis_clk1", cis_clk_parents,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:125:	MUX(CLK_MOUT_CIS_CLK2, "zumapro_mout_cis_clk2", cis_clk_parents,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:127:	MUX(CLK_MOUT_CIS_CLK3, "zumapro_mout_cis_clk3", cis_clk_parents,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:129:	MUX_F(CLK_MOUT_ISPFE_NOC, "zumapro_mout_ispfe_noc", ispfe_noc_parents,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:135:	GATE(CLK_GOUT_HSI2_NOC, "zumapro_gout_hsi2_noc", "zumapro_mout_hsi2_noc",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:137:	GATE(CLK_GOUT_HSI2_UFS, "zumapro_gout_hsi2_ufs", "zumapro_mout_hsi2_ufs",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:139:	GATE(CLK_GOUT_PERIC0_NOC, "zumapro_gout_peric0_noc",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:140:	     "zumapro_mout_peric0_noc", 0x2114, 21, CLK_IGNORE_UNUSED, 0),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:141:	GATE(CLK_GOUT_HSI2_PCIE, "zumapro_gout_hsi2_pcie", "zumapro_mout_hsi2_pcie",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:143:	GATE(CLK_GOUT_CIS_CLK0, "zumapro_gout_cis_clk0", "zumapro_mout_cis_clk0",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:145:	GATE(CLK_GOUT_CIS_CLK1, "zumapro_gout_cis_clk1", "zumapro_mout_cis_clk1",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:147:	GATE(CLK_GOUT_CIS_CLK2, "zumapro_gout_cis_clk2", "zumapro_mout_cis_clk2",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:149:	GATE(CLK_GOUT_CIS_CLK3, "zumapro_gout_cis_clk3", "zumapro_mout_cis_clk3",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:155:	GATE(CLK_GOUT_MISC_NOC, "zumapro_gout_misc_noc", "zumapro_mout_misc_noc",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:157:	GATE(CLK_GOUT_HSI0_NOC, "zumapro_gout_hsi0_noc", "zumapro_mout_hsi0_noc",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:159:	GATE(CLK_GOUT_HSI0_PERI, "zumapro_gout_hsi0_peri", "zumapro_mout_hsi0_peri",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:161:	GATE(CLK_GOUT_G3D_GLB, "zumapro_gout_g3d_glb", "zumapro_mout_g3d_glb",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:163:	GATE(CLK_GOUT_G3D_NOCD, "zumapro_gout_g3d_nocd", "zumapro_mout_g3d_nocd",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:165:	GATE(CLK_GOUT_G3D_SWITCH, "zumapro_gout_g3d_switch",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:166:	     "zumapro_mout_g3d_switch", 0x209c, 21, CLK_IGNORE_UNUSED, 0),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:167:	GATE(CLK_GOUT_HSI1_NOC, "zumapro_gout_hsi1_noc", "zumapro_mout_hsi1_noc",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:169:	GATE(CLK_GOUT_PERIC1_NOC, "zumapro_gout_peric1_noc",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:170:	     "zumapro_mout_peric1_noc", 0x211c, 21, CLK_IGNORE_UNUSED, 0),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:171:	GATE(CLK_GOUT_PERIC1_IP, "zumapro_gout_peric1_ip", "zumapro_mout_peric1_ip",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:173:	GATE(CLK_GOUT_PERIC0_IP, "zumapro_gout_peric0_ip", "zumapro_mout_peric0_ip",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:175:	GATE(CLK_GOUT_ISPFE_NOC, "zumapro_gout_ispfe_noc", "zumapro_mout_ispfe_noc",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:180:	DIV_F(CLK_DOUT_HSI2_NOC, "zumapro_dout_hsi2_noc", "zumapro_gout_hsi2_noc",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:182:	DIV_F(CLK_DOUT_HSI2_UFS, "zumapro_dout_hsi2_ufs", "zumapro_gout_hsi2_ufs",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:184:	DIV_F(CLK_DOUT_PERIC0_NOC, "zumapro_dout_peric0_noc",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:185:	      "zumapro_gout_peric0_noc", 0x18e8, 0, 4, 0, CLK_DIVIDER_READ_ONLY),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:186:	DIV_F(CLK_DOUT_HSI0_NOC, "zumapro_dout_hsi0_noc", "zumapro_gout_hsi0_noc",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:188:	DIV_F(CLK_DOUT_HSI0_PERI, "zumapro_dout_hsi0_peri",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:189:	      "zumapro_gout_hsi0_peri", 0x1890, 0, 4, 0, CLK_DIVIDER_READ_ONLY),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:190:	DIV_F(CLK_DOUT_HSI2_PCIE, "zumapro_dout_hsi2_pcie", "zumapro_gout_hsi2_pcie",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:192:	DIV_F(CLK_DOUT_MISC_NOC, "zumapro_dout_misc_noc", "zumapro_gout_misc_noc",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:194:	DIV_F(CLK_DOUT_G3D_GLB, "zumapro_dout_g3d_glb", "zumapro_gout_g3d_glb",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:196:	DIV_F(CLK_DOUT_G3D_NOCD, "zumapro_dout_g3d_nocd", "zumapro_gout_g3d_nocd",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:198:	DIV_F(CLK_DOUT_G3D_SWITCH, "zumapro_dout_g3d_switch",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:199:	      "zumapro_gout_g3d_switch", 0x186c, 0, 3, 0, CLK_DIVIDER_READ_ONLY),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:200:	DIV_F(CLK_DOUT_HSI1_NOC, "zumapro_dout_hsi1_noc", "zumapro_gout_hsi1_noc",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:202:	DIV_F(CLK_DOUT_PERIC1_NOC, "zumapro_dout_peric1_noc",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:203:	      "zumapro_gout_peric1_noc", 0x18f0, 0, 4, 0, CLK_DIVIDER_READ_ONLY),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:204:	DIV_F(CLK_DOUT_PERIC1_IP, "zumapro_dout_peric1_ip", "zumapro_gout_peric1_ip",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:206:	DIV_F(CLK_DOUT_PERIC0_IP, "zumapro_dout_peric0_ip", "zumapro_gout_peric0_ip",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:208:	DIV(CLK_DOUT_CIS_CLK0, "zumapro_dout_cis_clk0", "zumapro_gout_cis_clk0",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:210:	DIV(CLK_DOUT_CIS_CLK1, "zumapro_dout_cis_clk1", "zumapro_gout_cis_clk1",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:212:	DIV(CLK_DOUT_CIS_CLK2, "zumapro_dout_cis_clk2", "zumapro_gout_cis_clk2",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:214:	DIV(CLK_DOUT_CIS_CLK3, "zumapro_dout_cis_clk3", "zumapro_gout_cis_clk3",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:216:	DIV(CLK_DOUT_ISPFE_NOC, "zumapro_dout_ispfe_noc", "zumapro_gout_ispfe_noc",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:251:static void __init zumapro_top_init(struct device_node *np)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:256:CLK_OF_DECLARE(zumapro_cmu_top, "google,zumapro-cmu-top", zumapro_top_init);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:259:PNAME(hsi2_noc_user_parents) = { "oscclk", "zumapro_dout_hsi2_noc" };
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:260:PNAME(hsi2_ufs_user_parents) = { "oscclk", "zumapro_dout_hsi2_ufs" };
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:261:PNAME(hsi2_pcie_user_parents) = { "oscclk", "zumapro_dout_hsi2_pcie" };
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:264:	MUX_F(CLK_MOUT_HSI2_NOC_USER, "zumapro_hsi2_noc_user", hsi2_noc_user_parents,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:266:	MUX_F(CLK_MOUT_HSI2_UFS_USER, "zumapro_hsi2_ufs_user", hsi2_ufs_user_parents,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:268:	MUX_F(CLK_MOUT_HSI2_PCIE_USER, "zumapro_hsi2_pcie_user",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:273:	DIV_F(CLK_DOUT_HSI2_NOCP, "zumapro_hsi2_nocp", "zumapro_hsi2_noc_user",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:278:	GATE(CLK_GOUT_UFS_ACLK, "zumapro_ufs_aclk", "zumapro_hsi2_noc_user",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:280:	GATE(CLK_GOUT_UFS_UNIPRO, "zumapro_ufs_unipro", "zumapro_hsi2_ufs_user",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:282:	GATE(CLK_GOUT_UFS_FMP, "zumapro_ufs_fmp", "zumapro_hsi2_noc_user",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:284:	GATE(CLK_GOUT_QE_UFS_ACLK, "zumapro_qe_ufs_aclk", "zumapro_hsi2_noc_user",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:286:	GATE(CLK_GOUT_QE_UFS_PCLK, "zumapro_qe_ufs_pclk", "zumapro_hsi2_noc_user",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:288:	GATE(CLK_GOUT_SYSREG_HSI2, "zumapro_sysreg_hsi2", "zumapro_hsi2_noc_user",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:291:	GATE(CLK_GOUT_GPIO_HSI2UFS, "zumapro_gpio_hsi2ufs", "zumapro_hsi2_noc_user",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:293:	GATE(CLK_GOUT_GPIO_HSI2, "zumapro_gpio_hsi2", "zumapro_hsi2_noc_user",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:295:	GATE(CLK_GOUT_PCIE1_CTL_APB, "zumapro_pcie1_ctl_apb",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:296:	     "zumapro_hsi2_noc_user", 0x2094, 21, CLK_IGNORE_UNUSED, 0),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:297:	GATE(CLK_GOUT_PCIE1_DBI_ACLK, "zumapro_pcie1_dbi_aclk",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:298:	     "zumapro_hsi2_noc_user", 0x2088, 21, CLK_IGNORE_UNUSED, 0),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:299:	GATE(CLK_GOUT_PCIE1_SLV_ACLK, "zumapro_pcie1_slv_aclk",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:300:	     "zumapro_hsi2_noc_user", 0x2090, 21, CLK_IGNORE_UNUSED, 0),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:301:	GATE(CLK_GOUT_PCIE1_MSTR_ACLK, "zumapro_pcie1_mstr_aclk",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:302:	     "zumapro_hsi2_noc_user", 0x208c, 21, CLK_IGNORE_UNUSED, 0),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:303:	GATE(CLK_GOUT_PCIE1_PHY_UDBG_APB, "zumapro_pcie1_phy_udbg_apb",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:304:	     "zumapro_hsi2_noc_user", 0x2098, 21, CLK_IGNORE_UNUSED, 0),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:305:	GATE(CLK_GOUT_PCIE1_PHY_PAL_APB, "zumapro_pcie1_phy_pal_apb",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:306:	     "zumapro_hsi2_noc_user", 0x209c, 21, CLK_IGNORE_UNUSED, 0),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:307:	GATE(CLK_GOUT_PCIE1_PHY_REF, "zumapro_pcie1_phy_ref",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:308:	     "zumapro_hsi2_pcie_user", 0x201c, 21, CLK_IGNORE_UNUSED, 0),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:309:	GATE(CLK_GOUT_PCIE1_PHY_BRIDGE_APB, "zumapro_pcie1_phy_bridge_apb",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:310:	     "zumapro_hsi2_nocp", 0x2000, 21, CLK_IGNORE_UNUSED, 0),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:311:	GATE(CLK_GOUT_PCIE1_PHY_TEST_APB, "zumapro_pcie1_phy_test_apb",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:312:	     "zumapro_hsi2_nocp", 0x2020, 21, CLK_IGNORE_UNUSED, 0),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:313:	GATE(CLK_GOUT_PCIE1_IA_CLK, "zumapro_pcie1_ia_clk",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:314:	     "zumapro_hsi2_noc_user", 0x20a4, 21, CLK_IGNORE_UNUSED, 0),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:315:	GATE(CLK_GOUT_PCIE1_SSMT_IA_ACLK, "zumapro_pcie1_ssmt_ia_aclk",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:316:	     "zumapro_hsi2_noc_user", 0x2038, 21, CLK_IGNORE_UNUSED, 0),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:317:	GATE(CLK_GOUT_PCIE1_SSMT_IA_PCLK, "zumapro_pcie1_ssmt_ia_pclk",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:318:	     "zumapro_hsi2_noc_user", 0x203c, 21, CLK_IGNORE_UNUSED, 0),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:319:	GATE(CLK_GOUT_PCIE1_SYSMMU_CLK, "zumapro_pcie1_sysmmu_clk",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:320:	     "zumapro_hsi2_noc_user", 0x204c, 21, CLK_IGNORE_UNUSED, 0),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:321:	GATE(CLK_GOUT_PCIE1_PMMU_CLK, "zumapro_pcie1_pmmu_clk",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:322:	     "zumapro_hsi2_noc_user", 0x2050, 21, CLK_IGNORE_UNUSED, 0),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:350:PNAME(g3d_switch_user_parents) = { "oscclk", "zumapro_dout_g3d_switch" };
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:351:PNAME(g3d_glb_user_parents) = { "oscclk", "zumapro_dout_g3d_glb" };
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:352:PNAME(g3d_nocd_user_parents) = { "oscclk", "zumapro_dout_g3d_nocd" };
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:353:PNAME(g3d_l2_glb_parents) = { "zumapro_fout_g3d_l2", "zumapro_mout_g3d_glb_user" };
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:354:PNAME(g3d_stacks_parents) = { "zumapro_fout_g3d", "zumapro_mout_g3d_switch_user" };
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:356:	"zumapro_mout_g3d_stacks", "zumapro_mout_g3d_nocd_user",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:357:	"zumapro_mout_g3d_l2_glb", "oscclk",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:360:PNAME(g3d_coregroup_user_parents) = { "oscclk", "zumapro_dout_g3d_l2_glb" };
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:361:PNAME(g3d_stacks_user_parents) = { "oscclk", "zumapro_dout_g3d_stacks" };
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:362:PNAME(g3d_top_user_parents) = { "oscclk", "zumapro_dout_g3d_top" };
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:365:	PLL(pll_0822x, CLK_FOUT_G3D, "zumapro_fout_g3d", "oscclk",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:367:	PLL(pll_0822x, CLK_FOUT_G3D_L2, "zumapro_fout_g3d_l2", "oscclk",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:372:	MUX_F(CLK_MOUT_G3D_SWITCH_USER, "zumapro_mout_g3d_switch_user",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:374:	MUX_F(CLK_MOUT_G3D_GLB_USER, "zumapro_mout_g3d_glb_user",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:376:	MUX_F(CLK_MOUT_G3D_NOCD_USER, "zumapro_mout_g3d_nocd_user",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:378:	MUX_F(CLK_MOUT_G3D_L2_GLB, "zumapro_mout_g3d_l2_glb",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:380:	MUX_F(CLK_MOUT_G3D_STACKS, "zumapro_mout_g3d_stacks",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:382:	MUX_F(CLK_MOUT_G3D_TOP, "zumapro_mout_g3d_top",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:384:	MUX_F(CLK_MOUT_G3D_COREGROUP_USER, "zumapro_mout_g3d_coregroup_user",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:386:	MUX_F(CLK_MOUT_G3D_STACKS_USER, "zumapro_mout_g3d_stacks_user",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:388:	MUX_F(CLK_MOUT_G3D_TOP_USER, "zumapro_mout_g3d_top_user",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:394:	FFACTOR(CLK_DOUT_G3D_L2_GLB, "zumapro_dout_g3d_l2_glb",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:395:		"zumapro_mout_g3d_l2_glb", 1, 1, 0),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:396:	FFACTOR(CLK_DOUT_G3D_STACKS, "zumapro_dout_g3d_stacks",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:397:		"zumapro_mout_g3d_stacks", 1, 1, 0),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:401:	DIV_F(CLK_DOUT_G3D_TOP, "zumapro_dout_g3d_top", "zumapro_mout_g3d_top",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:403:	DIV_F(CLK_DOUT_G3D_NOCP, "zumapro_dout_g3d_nocp", "zumapro_dout_g3d_l2_glb",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:408:	GATE(CLK_GOUT_G3D_CMU, "zumapro_gout_g3d_cmu", "zumapro_dout_g3d_nocp",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:410:	GATE(CLK_GOUT_G3D_CORE, "zumapro_gout_g3d_core", "zumapro_mout_g3d_top_user",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:412:	GATE(CLK_GOUT_G3D_COREGROUP, "zumapro_gout_g3d_coregroup",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:413:	     "zumapro_mout_g3d_coregroup_user", 0x2020, 21, CLK_IGNORE_UNUSED, 0),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:414:	GATE(CLK_GOUT_G3D_STACKS, "zumapro_gout_g3d_stacks",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:415:	     "zumapro_mout_g3d_stacks_user", 0x2024, 21, CLK_IGNORE_UNUSED, 0),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:442:	FRATE(CLK_APM_PLL_ALV_DIV2, "zumapro_apm_pll_alv_div2", NULL, 0, 393216000),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:443:	FRATE(CLK_APM_PLL_ALV_DIV4, "zumapro_apm_pll_alv_div4", NULL, 0, 196608000),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:444:	FRATE(CLK_APM_PLL_ALV_DIV8, "zumapro_apm_pll_alv_div8", NULL, 0, 98304000),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:445:	FRATE(CLK_APM_PLL_ALV_DIV16, "zumapro_apm_pll_alv_div16", NULL, 0, 49152000),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:449:	"zumapro_apm_pll_alv_div2", "zumapro_apm_pll_alv_div4",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:450:	"zumapro_apm_pll_alv_div16", "zumapro_apm_pll_alv_div8",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:454:	"oscclk", "zumapro_mout_apm_funcsrc", "pad_clk_apm", "oscclk",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:458:	MUX_F(CLK_MOUT_APM_FUNCSRC, "zumapro_mout_apm_funcsrc",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:460:	MUX_F(CLK_MOUT_APM_FUNC, "zumapro_mout_apm_func", mout_apm_func_parents,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:465:	DIV_F(CLK_DOUT_APM_NOC, "zumapro_dout_apm_noc", "zumapro_gout_apm_func",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:467:	DIV_F(CLK_DOUT_APM_USI1_UART, "zumapro_dout_apm_usi1_uart",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:468:	      "zumapro_gout_apm_func", 0x1818, 0, 7, 0, CLK_DIVIDER_READ_ONLY),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:472:	GATE(CLK_GOUT_APM_FUNC, "zumapro_gout_apm_func", "zumapro_mout_apm_func",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:474:	GATE(CLK_GOUT_APM_CMU, "zumapro_gout_apm_cmu", "zumapro_dout_apm_noc",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:476:	GATE(CLK_GOUT_APM_MAILBOX_AP, "zumapro_gout_apm_mailbox_ap",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:477:	     "zumapro_dout_apm_noc", 0x211c, 21, CLK_IGNORE_UNUSED, 0),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:478:	GATE(CLK_GOUT_APM_INTMEM_ACLK, "zumapro_gout_apm_intmem_aclk",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:479:	     "zumapro_dout_apm_noc", 0x2108, 21, CLK_IGNORE_UNUSED, 0),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:480:	GATE(CLK_GOUT_APM_INTMEM_PCLK, "zumapro_gout_apm_intmem_pclk",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:481:	     "zumapro_dout_apm_noc", 0x210c, 21, CLK_IGNORE_UNUSED, 0),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:482:	GATE(CLK_GOUT_APM_GPIO_CUSTOM_ALIVE, "zumapro_gout_apm_gpio_custom_alive",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:483:	     "zumapro_dout_apm_noc", 0x2000, 21, CLK_IGNORE_UNUSED, 0),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:484:	GATE(CLK_GOUT_APM_GPIO_ALIVE, "zumapro_gout_apm_gpio_alive",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:485:	     "zumapro_dout_apm_noc", 0x20d8, 21, CLK_IGNORE_UNUSED, 0),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:486:	GATE(CLK_GOUT_APM_GPIO_FAR_ALIVE, "zumapro_gout_apm_gpio_far_alive",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:487:	     "zumapro_dout_apm_noc", 0x20dc, 21, CLK_IGNORE_UNUSED, 0),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:488:	GATE(CLK_GOUT_APM_USI1_UART_IPCLK, "zumapro_gout_apm_usi1_uart_ipclk",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:489:	     "zumapro_dout_apm_usi1_uart", 0x20f4, 21, CLK_IGNORE_UNUSED, 0),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:490:	GATE(CLK_GOUT_APM_USI1_UART_PCLK, "zumapro_gout_apm_usi1_uart_pclk",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:491:	     "zumapro_dout_apm_noc", 0x20f8, 21, CLK_IGNORE_UNUSED, 0),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:492:	GATE(CLK_GOUT_APM_USI1_UART_RSTNSYNC, "zumapro_gout_apm_usi1_uart_rstnsync",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:493:	     "zumapro_dout_apm_usi1_uart", 0x2148, 21, CLK_IGNORE_UNUSED, 0),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:494:	GATE(CLK_GOUT_APM_SYSREG, "zumapro_gout_apm_sysreg", "zumapro_dout_apm_noc",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:515:PNAME(mout_hsi1_noc_user_parents) = { "oscclk", "zumapro_dout_hsi1_noc" };
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:516:PNAME(mout_hsi1_alt_user_parents) = { "oscclk", "zumapro_dout_hsi1_alt" };
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:517:PNAME(mout_hsi1_noc_local_parents) = { "zumapro_mout_hsi1_noc_user",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:518:				       "zumapro_mout_hsi1_alt_user" };
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:521:	MUX_F(CLK_MOUT_HSI1_NOC_USER, "zumapro_mout_hsi1_noc_user",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:523:	MUX_F(CLK_MOUT_HSI1_ALT_USER, "zumapro_mout_hsi1_alt_user",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:525:	MUX_F(CLK_MOUT_HSI1_NOC_LOCAL, "zumapro_mout_hsi1_noc_local",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:530:	DIV_F(CLK_DOUT_HSI1_ALT, "zumapro_dout_hsi1_alt", "zumapro_gout_hsi1_alt",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:535:	GATE(CLK_GOUT_HSI1_ALT, "zumapro_gout_hsi1_alt", "hsi1-alt",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:537:	GATE(CLK_GOUT_GPIO_HSI1, "zumapro_gout_gpio_hsi1", "zumapro_mout_hsi1_noc_local",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:539:	GATE(CLK_GOUT_HSI1_CMU, "zumapro_gout_hsi1_cmu", "zumapro_mout_hsi1_noc_local",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:559:PNAME(mout_peric1_noc_user_parents) = { "oscclk", "zumapro_dout_peric1_noc" };
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:560:PNAME(mout_peric1_usi9_user_parents) = { "oscclk", "zumapro_dout_peric1_ip" };
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:561:PNAME(mout_peric1_usi10_user_parents) = { "oscclk", "zumapro_dout_peric1_ip" };
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:564:	MUX_F(CLK_MOUT_PERIC1_NOC_USER, "zumapro_mout_peric1_noc_user",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:566:	MUX_F(CLK_MOUT_PERIC1_USI9_USER, "zumapro_mout_peric1_usi9_user",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:568:	MUX_F(CLK_MOUT_PERIC1_USI10_USER, "zumapro_mout_peric1_usi10_user",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:573:	DIV_F(CLK_DOUT_PERIC1_USI9, "zumapro_dout_peric1_usi9",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:574:	      "zumapro_mout_peric1_usi9_user", 0x1824, 0, 4, 0, CLK_DIVIDER_READ_ONLY),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:575:	DIV_F(CLK_DOUT_PERIC1_USI10, "zumapro_dout_peric1_usi10",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:576:	      "zumapro_mout_peric1_usi10_user", 0x180c, 0, 4, 0, CLK_DIVIDER_READ_ONLY),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:580:	GATE(CLK_GOUT_GPIO_PERIC1, "zumapro_gout_gpio_peric1",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:581:	     "zumapro_mout_peric1_noc_user", 0x2080, 21, CLK_IGNORE_UNUSED, 0),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:582:	GATE(CLK_GOUT_PERIC1_SYSREG, "zumapro_gout_peric1_sysreg",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:583:	     "zumapro_mout_peric1_noc_user", 0x20a4, 21, CLK_IGNORE_UNUSED, 0),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:584:	GATE(CLK_GOUT_PERIC1_USI9_IPCLK, "zumapro_gout_peric1_usi9_ipclk",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:585:	     "zumapro_dout_peric1_usi9", 0x2070, 21, CLK_IGNORE_UNUSED, 0),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:586:	GATE(CLK_GOUT_PERIC1_USI9_PCLK, "zumapro_gout_peric1_usi9_pclk",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:587:	     "zumapro_mout_peric1_noc_user", 0x2074, 21, CLK_IGNORE_UNUSED, 0),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:588:	GATE(CLK_GOUT_PERIC1_USI9_RSTNSYNC, "zumapro_gout_peric1_usi9_rstnsync",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:589:	     "zumapro_dout_peric1_usi9", 0x20a0, 21, CLK_IGNORE_UNUSED, 0),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:594:	GATE(CLK_GOUT_PERIC1_USI10_IPCLK, "zumapro_gout_peric1_usi10_ipclk",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:595:	     "zumapro_dout_peric1_usi10", 0x2040, 21, 0, 0),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:596:	GATE(CLK_GOUT_PERIC1_USI10_PCLK, "zumapro_gout_peric1_usi10_pclk",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:597:	     "zumapro_mout_peric1_noc_user", 0x2044, 21, 0, 0),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:598:	GATE(CLK_GOUT_PERIC1_USI10_RSTNSYNC, "zumapro_gout_peric1_usi10_rstnsync",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:599:	     "zumapro_dout_peric1_usi10", 0x2090, 21, 0, 0),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:617:PNAME(mout_hsi0_usb20_ref_parents) = { "zumapro_dout_hsi0_usb", "zumapro_mout_hsi0_tcxo_user" };
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:618:PNAME(mout_hsi0_noc_user_parents) = { "oscclk", "zumapro_dout_hsi0_noc" };
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:619:PNAME(mout_hsi0_alt_user_parents) = { "oscclk", "zumapro_gout_hsi0_alt" };
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:620:PNAME(mout_hsi0_noc_local_parents) = { "zumapro_mout_hsi0_noc_user", "zumapro_mout_hsi0_alt_user" };
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:621:PNAME(mout_hsi0_peri_user_parents) = { "oscclk", "zumapro_dout_hsi0_peri" };
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:622:PNAME(mout_hsi0_usi2_local_parents) = { "zumapro_mout_hsi0_peri_user", "oscclk" };
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:623:PNAME(mout_hsi0_usi3_local_parents) = { "zumapro_mout_hsi0_peri_user", "oscclk" };
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:624:PNAME(mout_hsi0_usi4_local_parents) = { "zumapro_mout_hsi0_peri_user", "oscclk" };
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:627:	PLL(pll_0822x, CLK_FOUT_HSI0_USB, "zumapro_fout_hsi0_usb", "oscclk",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:632:	MUX_F(CLK_MOUT_HSI0_TCXO_USER, "zumapro_mout_hsi0_tcxo_user", mout_hsi0_tcxo_user_parents,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:634:	MUX_F(CLK_MOUT_HSI0_USB20_REF, "zumapro_mout_hsi0_usb20_ref", mout_hsi0_usb20_ref_parents,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:636:	MUX_F(CLK_MOUT_HSI0_NOC_USER, "zumapro_mout_hsi0_noc_user", mout_hsi0_noc_user_parents,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:638:	MUX_F(CLK_MOUT_HSI0_ALT_USER, "zumapro_mout_hsi0_alt_user", mout_hsi0_alt_user_parents,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:640:	MUX_F(CLK_MOUT_HSI0_NOC_LOCAL, "zumapro_mout_hsi0_noc_local", mout_hsi0_noc_local_parents,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:642:	MUX_F(CLK_MOUT_HSI0_PERI_USER, "zumapro_mout_hsi0_peri_user", mout_hsi0_peri_user_parents,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:644:	MUX_F(CLK_MOUT_HSI0_USI2_LOCAL, "zumapro_mout_hsi0_usi2_local",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:647:	nMUX(CLK_MOUT_HSI0_USI3_LOCAL, "zumapro_mout_hsi0_usi3_local",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:649:	MUX_F(CLK_MOUT_HSI0_USI4_LOCAL, "zumapro_mout_hsi0_usi4_local",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:655:	DIV_F(CLK_DOUT_HSI0_USB, "zumapro_dout_hsi0_usb", "zumapro_fout_hsi0_usb",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:657:	DIV_F(CLK_DOUT_HSI0_EUSB, "zumapro_dout_hsi0_eusb", "zumapro_mout_hsi0_noc_local",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:659:	DIV_F(CLK_DOUT_HSI0_USI2, "zumapro_dout_hsi0_usi2", "zumapro_gout_hsi0_usi2_source",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:661:	DIV_F(CLK_DOUT_HSI0_USI3, "zumapro_dout_hsi0_usi3", "zumapro_gout_hsi0_usi3_source",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:663:	DIV_F(CLK_DOUT_HSI0_USI4, "zumapro_dout_hsi0_usi4", "zumapro_gout_hsi0_usi4_source",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:675:	GATE(CLK_GOUT_HSI0_USI2_SOURCE, "zumapro_gout_hsi0_usi2_source",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:676:	     "zumapro_mout_hsi0_usi2_local",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:678:	GATE(CLK_GOUT_HSI0_USI2_IP, "zumapro_gout_hsi0_usi2_ip", "zumapro_dout_hsi0_usi2",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:680:	GATE(CLK_GOUT_HSI0_USI2_PCLK, "zumapro_gout_hsi0_usi2_pclk", "zumapro_mout_hsi0_noc_local",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:682:	GATE(CLK_GOUT_HSI0_USI3_SOURCE, "zumapro_gout_hsi0_usi3_source",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:683:	     "zumapro_mout_hsi0_usi3_local",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:685:	GATE(CLK_GOUT_HSI0_USI3_IP, "zumapro_gout_hsi0_usi3_ip", "zumapro_dout_hsi0_usi3",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:687:	GATE(CLK_GOUT_HSI0_USI3_PCLK, "zumapro_gout_hsi0_usi3_pclk", "zumapro_mout_hsi0_noc_local",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:697:	GATE(CLK_GOUT_HSI0_USI4_SOURCE, "zumapro_gout_hsi0_usi4_source",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:698:	     "zumapro_mout_hsi0_usi4_local",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:700:	GATE(CLK_GOUT_HSI0_USI4_IP, "zumapro_gout_hsi0_usi4_ip", "zumapro_dout_hsi0_usi4",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:702:	GATE(CLK_GOUT_HSI0_USI4_PCLK, "zumapro_gout_hsi0_usi4_pclk",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:703:	     "zumapro_mout_hsi0_noc_local",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:705:	GATE(CLK_GOUT_HSI0_ALT, "zumapro_gout_hsi0_alt", "hsi0-alt",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:707:	GATE(CLK_GOUT_HSI0_EUSB_REF, "zumapro_gout_hsi0_eusb_ref", "zumapro_mout_hsi0_usb20_ref",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:709:	GATE(CLK_GOUT_HSI0_EUSB_BUS, "zumapro_gout_hsi0_eusb_bus", "zumapro_dout_hsi0_eusb",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:711:	GATE(CLK_GOUT_HSI0_EUSB_CTRL, "zumapro_gout_hsi0_eusb_ctrl", "zumapro_mout_hsi0_noc_local",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:713:	GATE(CLK_GOUT_HSI0_SYSREG, "zumapro_gout_hsi0_sysreg", "zumapro_mout_hsi0_noc_local",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:715:	GATE(CLK_GOUT_HSI0_USB_SUBCTL, "zumapro_gout_hsi0_usb_subctl",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:716:	     "zumapro_mout_hsi0_noc_local",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:718:	GATE(CLK_GOUT_HSI0_USB_LINK, "zumapro_gout_hsi0_usb_link", "zumapro_mout_hsi0_noc_local",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:720:	GATE(CLK_GOUT_HSI0_USB_SUSPEND, "zumapro_gout_hsi0_usb_suspend",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:721:	     "zumapro_mout_hsi0_usb20_ref",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:753:PNAME(peric0_noc_user_parents) = { "oscclk", "zumapro_dout_peric0_noc" };
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:754:PNAME(mout_peric0_usi_user_parents) = { "oscclk", "zumapro_dout_peric0_ip" };
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:757:	MUX_F(CLK_MOUT_PERIC0_NOC_USER, "zumapro_peric0_noc_user",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:759:	MUX_F(CLK_MOUT_PERIC0_USI2_USER, "zumapro_mout_peric0_usi2_user",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:761:	MUX_F(CLK_MOUT_PERIC0_USI3_USER, "zumapro_mout_peric0_usi3_user",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:763:	MUX_F(CLK_MOUT_PERIC0_USI4_USER, "zumapro_mout_peric0_usi4_user",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:765:	MUX_F(CLK_MOUT_PERIC0_USI5_USER, "zumapro_mout_peric0_usi5_user",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:767:	MUX_F(CLK_MOUT_PERIC0_USI6_USER, "zumapro_mout_peric0_usi6_user",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:772:	DIV_F(CLK_DOUT_PERIC0_USI2, "zumapro_dout_peric0_usi2",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:773:	      "zumapro_mout_peric0_usi2_user", 0x1814, 0, 4, 0, CLK_DIVIDER_READ_ONLY),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:774:	DIV_F(CLK_DOUT_PERIC0_USI3, "zumapro_dout_peric0_usi3",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:775:	      "zumapro_mout_peric0_usi3_user", 0x1818, 0, 4, 0, CLK_DIVIDER_READ_ONLY),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:776:	DIV_F(CLK_DOUT_PERIC0_USI4, "zumapro_dout_peric0_usi4",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:777:	      "zumapro_mout_peric0_usi4_user", 0x181c, 0, 4, 0, CLK_DIVIDER_READ_ONLY),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:778:	DIV_F(CLK_DOUT_PERIC0_USI5, "zumapro_dout_peric0_usi5",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:779:	      "zumapro_mout_peric0_usi5_user", 0x1820, 0, 4, 0, CLK_DIVIDER_READ_ONLY),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:780:	DIV_F(CLK_DOUT_PERIC0_USI6, "zumapro_dout_peric0_usi6",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:781:	      "zumapro_mout_peric0_usi6_user", 0x1824, 0, 4, 0, CLK_DIVIDER_READ_ONLY),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:791:	GATE(CLK_GOUT_GPIO_PERIC0, "zumapro_gpio_peric0", "zumapro_peric0_noc_user",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:796:	GATE(CLK_GOUT_PERIC0_USI2_IPCLK, "zumapro_gout_peric0_usi2_ipclk",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:797:	     "zumapro_dout_peric0_usi2", 0x2078, 21, CLK_IGNORE_UNUSED, 0),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:798:	GATE(CLK_GOUT_PERIC0_USI2_PCLK, "zumapro_gout_peric0_usi2_pclk",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:799:	     "zumapro_peric0_noc_user", 0x207c, 21, CLK_IGNORE_UNUSED, 0),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:800:	GATE(CLK_GOUT_PERIC0_USI2_RSTNSYNC, "zumapro_gout_peric0_usi2_rstnsync",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:801:	     "zumapro_dout_peric0_usi2", 0x20d4, 21, CLK_IGNORE_UNUSED, 0),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:802:	GATE(CLK_GOUT_PERIC0_USI3_IPCLK, "zumapro_gout_peric0_usi3_ipclk",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:803:	     "zumapro_dout_peric0_usi3", 0x2080, 21, CLK_IGNORE_UNUSED, 0),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:804:	GATE(CLK_GOUT_PERIC0_USI3_PCLK, "zumapro_gout_peric0_usi3_pclk",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:805:	     "zumapro_peric0_noc_user", 0x2084, 21, CLK_IGNORE_UNUSED, 0),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:806:	GATE(CLK_GOUT_PERIC0_USI3_RSTNSYNC, "zumapro_gout_peric0_usi3_rstnsync",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:807:	     "zumapro_dout_peric0_usi3", 0x20d8, 21, CLK_IGNORE_UNUSED, 0),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:808:	GATE(CLK_GOUT_PERIC0_USI4_IPCLK, "zumapro_gout_peric0_usi4_ipclk",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:809:	     "zumapro_dout_peric0_usi4", 0x2088, 21, CLK_IGNORE_UNUSED, 0),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:810:	GATE(CLK_GOUT_PERIC0_USI4_PCLK, "zumapro_gout_peric0_usi4_pclk",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:811:	     "zumapro_peric0_noc_user", 0x208c, 21, CLK_IGNORE_UNUSED, 0),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:812:	GATE(CLK_GOUT_PERIC0_USI4_RSTNSYNC, "zumapro_gout_peric0_usi4_rstnsync",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:813:	     "zumapro_dout_peric0_usi4", 0x20dc, 21, CLK_IGNORE_UNUSED, 0),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:814:	GATE(CLK_GOUT_PERIC0_USI5_IPCLK, "zumapro_gout_peric0_usi5_ipclk",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:815:	     "zumapro_dout_peric0_usi5", 0x2090, 21, CLK_IGNORE_UNUSED, 0),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:816:	GATE(CLK_GOUT_PERIC0_USI5_PCLK, "zumapro_gout_peric0_usi5_pclk",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:817:	     "zumapro_peric0_noc_user", 0x2094, 21, CLK_IGNORE_UNUSED, 0),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:818:	GATE(CLK_GOUT_PERIC0_USI5_RSTNSYNC, "zumapro_gout_peric0_usi5_rstnsync",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:819:	     "zumapro_dout_peric0_usi5", 0x20e0, 21, CLK_IGNORE_UNUSED, 0),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:820:	GATE(CLK_GOUT_PERIC0_USI6_IPCLK, "zumapro_gout_peric0_usi6_ipclk",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:821:	     "zumapro_dout_peric0_usi6", 0x2098, 21, CLK_IGNORE_UNUSED, 0),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:822:	GATE(CLK_GOUT_PERIC0_USI6_PCLK, "zumapro_gout_peric0_usi6_pclk",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:823:	     "zumapro_peric0_noc_user", 0x209c, 21, CLK_IGNORE_UNUSED, 0),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:824:	GATE(CLK_GOUT_PERIC0_USI6_RSTNSYNC, "zumapro_gout_peric0_usi6_rstnsync",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:825:	     "zumapro_dout_peric0_usi6", 0x20e4, 21, CLK_IGNORE_UNUSED, 0),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:826:	GATE(CLK_GOUT_PERIC0_SYSREG, "zumapro_gout_peric0_sysreg",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:827:	     "zumapro_peric0_noc_user", 0x20f0, 21, CLK_IGNORE_UNUSED, 0),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:848:PNAME(misc_noc_user_parents) = { "oscclk", "zumapro_dout_misc_noc" };
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:851:	MUX_F(CLK_MOUT_MISC_NOC_USER, "zumapro_misc_noc_user", misc_noc_user_parents,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:856:	DIV_F(CLK_DOUT_MISC_NOCP, "zumapro_misc_nocp", "zumapro_misc_noc_user",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:861:	GATE(CLK_GOUT_WDT_CLUSTER0, "zumapro_wdt_cluster0", "zumapro_misc_nocp",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:863:	GATE(CLK_GOUT_WDT_CLUSTER1, "zumapro_wdt_cluster1", "zumapro_misc_nocp",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:877:static int __init zumapro_cmu_probe(struct platform_device *pdev)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:885:static const struct of_device_id zumapro_cmu_match[] = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:886:	{ .compatible = "google,zumapro-cmu-apm", .data = &apm_cmu },
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:887:	{ .compatible = "google,zumapro-cmu-g3d", .data = &g3d_cmu },
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:888:	{ .compatible = "google,zumapro-cmu-hsi0", .data = &hsi0_cmu },
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:889:	{ .compatible = "google,zumapro-cmu-hsi1", .data = &hsi1_cmu },
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:890:	{ .compatible = "google,zumapro-cmu-hsi2", .data = &hsi2_cmu },
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:891:	{ .compatible = "google,zumapro-cmu-peric0", .data = &peric0_cmu },
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:892:	{ .compatible = "google,zumapro-cmu-peric1", .data = &peric1_cmu },
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:896:static struct platform_driver zumapro_cmu_driver __refdata = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:898:		.name = "zumapro-cmu",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:899:		.of_match_table = zumapro_cmu_match,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:902:	.probe = zumapro_cmu_probe,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:905:static int __init zumapro_cmu_init(void)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:907:	return platform_driver_register(&zumapro_cmu_driver);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:909:core_initcall(zumapro_cmu_init);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:911:static int __init zumapro_misc_probe(struct platform_device *pdev)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:928:static const struct of_device_id zumapro_misc_match[] = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:929:	{ .compatible = "google,zumapro-cmu-misc" },
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:933:static struct platform_driver zumapro_misc_driver = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:935:		.name = "zumapro-cmu-misc",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:936:		.of_match_table = zumapro_misc_match,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:941:static int __init zumapro_misc_init(void)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:944:	return platform_driver_probe(&zumapro_misc_driver, zumapro_misc_probe);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-zumapro.c:946:subsys_initcall(zumapro_misc_init);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynos8895.c:66:#define CLK_CON_MUX_MUX_CLKCMU_FSYS0_UFS_EMBD		0x1064
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynos8895.c:132:#define CLK_CON_DIV_CLKCMU_FSYS0_UFS_EMBD		0x1860
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynos8895.c:210:#define CLK_CON_GAT_GATE_CLKCMU_FSYS0_UFS_EMBD		0x2068
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynos8895.c:291:	CLK_CON_MUX_MUX_CLKCMU_FSYS0_UFS_EMBD,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynos8895.c:357:	CLK_CON_DIV_CLKCMU_FSYS0_UFS_EMBD,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynos8895.c:435:	CLK_CON_GAT_GATE_CLKCMU_FSYS0_UFS_EMBD,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynos8895.c:480:	PLL_35XX_RATE(26 * MHZ, 2132000000U, 328, 4, 0),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynos8895.c:836:	MUX(CLK_MOUT_CMU_FSYS0_UFS_EMBD, "mout_fsys0_ufs_embd",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynos8895.c:837:	    mout_fsys0_ufs_embd_p, CLK_CON_MUX_MUX_CLKCMU_FSYS0_UFS_EMBD,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynos8895.c:992:	DIV(CLK_DOUT_CMU_FSYS0_UFS_EMBD, "dout_cmu_fsys0_ufs_embd",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynos8895.c:993:	    "gout_cmu_fsys0_ufs_embd", CLK_CON_DIV_CLKCMU_FSYS0_UFS_EMBD,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynos8895.c:1168:	GATE(CLK_GOUT_CMU_FSYS0_UFS_EMBD, "gout_cmu_fsys0_ufs_embd",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynos8895.c:1169:	     "mout_fsys0_ufs_embd", CLK_CON_GAT_GATE_CLKCMU_FSYS0_UFS_EMBD,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynos8895.c:1556:#define PLL_CON0_MUX_CLKCMU_FSYS0_UFS_EMBD_USER					0x0160
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynos8895.c:1557:#define PLL_CON2_MUX_CLKCMU_FSYS0_UFS_EMBD_USER					0x0168
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynos8895.c:1583:#define CLK_CON_GAT_GOUT_BLK_FSYS0_UID_UFS_EMBD_IPCLKPORT_I_ACLK		0x206c
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynos8895.c:1584:#define CLK_CON_GAT_GOUT_BLK_FSYS0_UID_UFS_EMBD_IPCLKPORT_I_CLK_UNIPRO		0x2070
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynos8895.c:1585:#define CLK_CON_GAT_GOUT_BLK_FSYS0_UID_UFS_EMBD_IPCLKPORT_I_FMP_CLK		0x2074
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynos8895.c:1604:	PLL_CON0_MUX_CLKCMU_FSYS0_UFS_EMBD_USER,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynos8895.c:1605:	PLL_CON2_MUX_CLKCMU_FSYS0_UFS_EMBD_USER,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynos8895.c:1631:	CLK_CON_GAT_GOUT_BLK_FSYS0_UID_UFS_EMBD_IPCLKPORT_I_ACLK,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynos8895.c:1632:	CLK_CON_GAT_GOUT_BLK_FSYS0_UID_UFS_EMBD_IPCLKPORT_I_CLK_UNIPRO,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynos8895.c:1633:	CLK_CON_GAT_GOUT_BLK_FSYS0_UID_UFS_EMBD_IPCLKPORT_I_FMP_CLK,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynos8895.c:1665:	MUX(CLK_MOUT_FSYS0_UFS_EMBD_USER, "mout_fsys0_ufs_embd_user",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynos8895.c:1666:	    mout_fsys0_ufs_embd_user_p, PLL_CON0_MUX_CLKCMU_FSYS0_UFS_EMBD_USER,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynos8895.c:1762:	GATE(CLK_GOUT_FSYS0_UFS_EMBD_I_ACLK, "gout_fsys0_ufs_embd_i_aclk",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynos8895.c:1764:	     CLK_CON_GAT_GOUT_BLK_FSYS0_UID_UFS_EMBD_IPCLKPORT_I_ACLK,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynos8895.c:1766:	GATE(CLK_GOUT_FSYS0_UFS_EMBD_I_CLK_UNIPRO,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynos8895.c:1768:	     CLK_CON_GAT_GOUT_BLK_FSYS0_UID_UFS_EMBD_IPCLKPORT_I_CLK_UNIPRO,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynos8895.c:1770:	GATE(CLK_GOUT_FSYS0_UFS_EMBD_I_FMP_CLK,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynos8895.c:1772:	     CLK_CON_GAT_GOUT_BLK_FSYS0_UID_UFS_EMBD_IPCLKPORT_I_FMP_CLK,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-gs101.c:137:#define CLK_CON_MUX_MUX_CLKCMU_HSI2_UFS_EMBD		0x10ac
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-gs101.c:202:#define CLK_CON_DIV_CLKCMU_HSI2_UFS_EMBD		0x18a4
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-gs101.c:285:#define CLK_CON_GAT_GATE_CLKCMU_HSI2_UFS_EMBD		0x20cc
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-gs101.c:435:	CLK_CON_MUX_MUX_CLKCMU_HSI2_UFS_EMBD,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-gs101.c:500:	CLK_CON_DIV_CLKCMU_HSI2_UFS_EMBD,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-gs101.c:583:	CLK_CON_GAT_GATE_CLKCMU_HSI2_UFS_EMBD,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-gs101.c:1058:	MUX(CLK_MOUT_CMU_HSI2_UFS_EMBD, "mout_cmu_hsi2_ufs_embd",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-gs101.c:1059:	    mout_cmu_hsi2_ufs_embd_p, CLK_CON_MUX_MUX_CLKCMU_HSI2_UFS_EMBD,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-gs101.c:1191:	DIV(CLK_DOUT_CMU_HSI2_UFS_EMBD, "dout_cmu_hsi2_ufs_embd",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-gs101.c:1192:	    "gout_cmu_hsi2_ufs_embd", CLK_CON_DIV_CLKCMU_HSI2_UFS_EMBD, 0, 4),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-gs101.c:1377:	GATE(CLK_GOUT_CMU_HSI2_UFS_EMBD, "gout_cmu_hsi2_ufs_embd",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-gs101.c:1378:	     "mout_cmu_hsi2_ufs_embd", CLK_CON_GAT_GATE_CLKCMU_HSI2_UFS_EMBD,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-gs101.c:2698:#define PLL_CON0_MUX_CLKCMU_HSI2_UFS_EMBD_USER												0x0630
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-gs101.c:2699:#define PLL_CON1_MUX_CLKCMU_HSI2_UFS_EMBD_USER												0x0634
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-gs101.c:2737:#define CLK_CON_GAT_GOUT_BLK_HSI2_UID_QE_UFS_EMBD_HSI2_IPCLKPORT_ACLK									0x2090
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-gs101.c:2738:#define CLK_CON_GAT_GOUT_BLK_HSI2_UID_QE_UFS_EMBD_HSI2_IPCLKPORT_PCLK									0x2094
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-gs101.c:2753:#define CLK_CON_GAT_GOUT_BLK_HSI2_UID_UFS_EMBD_IPCLKPORT_I_ACLK										0x20d0
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-gs101.c:2754:#define CLK_CON_GAT_GOUT_BLK_HSI2_UID_UFS_EMBD_IPCLKPORT_I_CLK_UNIPRO									0x20d4
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-gs101.c:2755:#define CLK_CON_GAT_GOUT_BLK_HSI2_UID_UFS_EMBD_IPCLKPORT_I_FMP_CLK									0x20d8
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-gs101.c:2783:#define QCH_CON_QE_UFS_EMBD_HSI2_QCH													0x3068
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-gs101.c:2793:#define QCH_CON_UFS_EMBD_QCH														0x3090
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-gs101.c:2794:#define QCH_CON_UFS_EMBD_QCH_FMP													0x3094
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-gs101.c:2804:	PLL_CON0_MUX_CLKCMU_HSI2_UFS_EMBD_USER,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-gs101.c:2805:	PLL_CON1_MUX_CLKCMU_HSI2_UFS_EMBD_USER,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-gs101.c:2843:	CLK_CON_GAT_GOUT_BLK_HSI2_UID_QE_UFS_EMBD_HSI2_IPCLKPORT_ACLK,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-gs101.c:2844:	CLK_CON_GAT_GOUT_BLK_HSI2_UID_QE_UFS_EMBD_HSI2_IPCLKPORT_PCLK,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-gs101.c:2859:	CLK_CON_GAT_GOUT_BLK_HSI2_UID_UFS_EMBD_IPCLKPORT_I_ACLK,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-gs101.c:2860:	CLK_CON_GAT_GOUT_BLK_HSI2_UID_UFS_EMBD_IPCLKPORT_I_CLK_UNIPRO,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-gs101.c:2861:	CLK_CON_GAT_GOUT_BLK_HSI2_UID_UFS_EMBD_IPCLKPORT_I_FMP_CLK,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-gs101.c:2889:	QCH_CON_QE_UFS_EMBD_HSI2_QCH,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-gs101.c:2899:	QCH_CON_UFS_EMBD_QCH,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-gs101.c:2900:	QCH_CON_UFS_EMBD_QCH_FMP,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-gs101.c:2918:	MUX(CLK_MOUT_HSI2_UFS_EMBD_USER, "mout_hsi2_ufs_embd_user",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-gs101.c:2919:	    mout_hsi2_ufs_embd_user_p, PLL_CON0_MUX_CLKCMU_HSI2_UFS_EMBD_USER,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-gs101.c:3075:	GATE(CLK_GOUT_HSI2_QE_UFS_EMBD_HSI2_ACLK,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-gs101.c:3077:	     CLK_CON_GAT_GOUT_BLK_HSI2_UID_QE_UFS_EMBD_HSI2_IPCLKPORT_ACLK,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-gs101.c:3079:	GATE(CLK_GOUT_HSI2_QE_UFS_EMBD_HSI2_PCLK,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-gs101.c:3081:	     CLK_CON_GAT_GOUT_BLK_HSI2_UID_QE_UFS_EMBD_HSI2_IPCLKPORT_PCLK,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-gs101.c:3142:	GATE(CLK_GOUT_HSI2_UFS_EMBD_I_ACLK,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-gs101.c:3144:	     CLK_CON_GAT_GOUT_BLK_HSI2_UID_UFS_EMBD_IPCLKPORT_I_ACLK,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-gs101.c:3146:	GATE(CLK_GOUT_HSI2_UFS_EMBD_I_CLK_UNIPRO,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-gs101.c:3148:	     CLK_CON_GAT_GOUT_BLK_HSI2_UID_UFS_EMBD_IPCLKPORT_I_CLK_UNIPRO,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-gs101.c:3150:	GATE(CLK_GOUT_HSI2_UFS_EMBD_I_FMP_CLK,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-gs101.c:3152:	     CLK_CON_GAT_GOUT_BLK_HSI2_UID_UFS_EMBD_IPCLKPORT_I_FMP_CLK,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynos990.c:87:#define CLK_CON_MUX_MUX_CLKCMU_HSI1_UFS_EMBD		0x1098
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynos990.c:146:#define CLK_CON_DIV_CLKCMU_HSI1_UFS_EMBD		0x1890
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynos990.c:219:#define CLK_CON_GAT_GATE_CLKCMU_HSI1_UFS_EMBD		0x209c
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynos990.c:299:	CLK_CON_MUX_MUX_CLKCMU_HSI1_UFS_EMBD,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynos990.c:358:	CLK_CON_DIV_CLKCMU_HSI1_UFS_EMBD,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynos990.c:431:	CLK_CON_GAT_GATE_CLKCMU_HSI1_UFS_EMBD,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynos990.c:815:	MUX(CLK_MOUT_CMU_HSI1_UFS_EMBD, "mout_cmu_hsi1_ufs_embd",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynos990.c:816:	    mout_cmu_hsi1_ufs_embd_p, CLK_CON_MUX_MUX_CLKCMU_HSI1_UFS_EMBD,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynos990.c:965:	DIV(CLK_DOUT_CMU_HSI1_UFS_EMBD, "dout_cmu_hsi1_ufs_embd",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynos990.c:966:	    "gout_cmu_hsi1_ufs_embd", CLK_CON_DIV_CLKCMU_HSI1_UFS_EMBD,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynos990.c:1111:	GATE(CLK_GOUT_CMU_HSI1_UFS_EMBD, "gout_cmu_hsi1_ufs_embd",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynos990.c:1112:	     "mout_cmu_hsi1_ufs_embd", CLK_CON_GAT_GATE_CLKCMU_HSI1_UFS_EMBD,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynos-clkout.c:44: * Tensor G3 (zuma) and G4 (zumapro) feed the NFC controller's reference
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynos-clkout.c:146:static const struct exynos_clkout_pad_desc exynos_clkout_zumapro_pads[] = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynos-clkout.c:153:static_assert(ARRAY_SIZE(exynos_clkout_zumapro_pads) <= EXYNOS_CLKOUT_MAX_PADS);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynos-clkout.c:155:static const struct exynos_clkout_variant exynos_clkout_zumapro = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynos-clkout.c:156:	.pads		= exynos_clkout_zumapro_pads,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynos-clkout.c:157:	.nr_pads	= ARRAY_SIZE(exynos_clkout_zumapro_pads),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynos-clkout.c:169:		.data = &exynos_clkout_zumapro,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynos-clkout.c:171:		.compatible = "google,zumapro-pmu",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynos-clkout.c:172:		.data = &exynos_clkout_zumapro,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-acpm.c:200: * Tensor G4 (zumapro) DVFS domains, in the ACPM firmware's order: there are
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-acpm.c:203:static const struct acpm_clk_variant zumapro_acpm_clks[] = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-acpm.c:224: * zumapro GPU operating points: shader (G3D) rate and the top/L2 (G3DL2)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-acpm.c:227: * Google's zumapro-gpu.dtsi).
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-acpm.c:229:static const struct acpm_clk_pair zumapro_gpu_pairs[] = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-acpm.c:248:static unsigned int zumapro_gpu_max_khz;
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-acpm.c:249:module_param(zumapro_gpu_max_khz, uint, 0644);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-acpm.c:250:MODULE_PARM_DESC(zumapro_gpu_max_khz,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-acpm.c:251:		 "zumapro: highest GPU shader rate in kHz, 0 = read-only (default)");
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-acpm.c:253:static const struct acpm_clk_paired zumapro_acpm_paired[] = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-acpm.c:258:		.pairs = zumapro_gpu_pairs,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-acpm.c:259:		.nr_pairs = ARRAY_SIZE(zumapro_gpu_pairs),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-acpm.c:260:		.max_khz = &zumapro_gpu_max_khz,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-acpm.c:264:static const struct acpm_clk_driver_data acpm_clk_zumapro = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-acpm.c:265:	.clks = zumapro_acpm_clks,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-acpm.c:266:	.nr_clks = ARRAY_SIZE(zumapro_acpm_clks),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-acpm.c:267:	.paired = zumapro_acpm_paired,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-acpm.c:268:	.nr_paired = ARRAY_SIZE(zumapro_acpm_paired),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-acpm.c:275: * Tensor G3 (zuma): the same 17 DVFS domains as zumapro (Google's
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-acpm.c:291:		.pairs = zumapro_gpu_pairs,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-acpm.c:292:		.nr_pairs = ARRAY_SIZE(zumapro_gpu_pairs) - 1, /* not 940 MHz */
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-acpm.c:298:	.clks = zumapro_acpm_clks,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-acpm.c:299:	.nr_clks = ARRAY_SIZE(zumapro_acpm_clks),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-acpm.c:550:		.name = "zumapro-acpm-clk",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-acpm.c:551:		.driver_data = (kernel_ulong_t)&acpm_clk_zumapro,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/Makefile:34:obj-$(CONFIG_EXYNOS_ARM64_COMMON_CLK)	+= clk-zumapro.o
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynosautov9.c:25:#define CLKS_NR_FSYS2			(CLK_GOUT_FSYS2_UFS_EMBD1_UNIPRO + 1)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynosautov9.c:74:#define CLK_CON_MUX_MUX_CLKCMU_FSYS2_UFS_EMBD	0x1070
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynosautov9.c:117:#define CLK_CON_DIV_CLKCMU_FSYS2_UFS_EMBD	0x1868
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynosautov9.c:178:#define CLK_CON_GAT_GATE_CLKCMU_FSYS2_UFS_EMBD	0x2098
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynosautov9.c:234:	CLK_CON_MUX_MUX_CLKCMU_FSYS2_UFS_EMBD,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynosautov9.c:275:	CLK_CON_DIV_CLKCMU_FSYS2_UFS_EMBD,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynosautov9.c:333:	CLK_CON_GAT_GATE_CLKCMU_FSYS2_UFS_EMBD,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynosautov9.c:536:	MUX(MOUT_CLKCMU_FSYS2_UFS_EMBD, "mout_clkcmu_fsys2_ufs_embd",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynosautov9.c:537:	    mout_clkcmu_fsys1_usbdrd_p, CLK_CON_MUX_MUX_CLKCMU_FSYS2_UFS_EMBD,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynosautov9.c:700:	DIV(DOUT_CLKCMU_FSYS2_UFS_EMBD, "dout_clkcmu_fsys2_ufs_embd",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynosautov9.c:701:	    "gout_clkcmu_fsys2_ufs_embd", CLK_CON_DIV_CLKCMU_FSYS2_UFS_EMBD,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynosautov9.c:872:	GATE(GOUT_CLKCMU_FSYS2_UFS_EMBD, "gout_clkcmu_fsys2_ufs_embd",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynosautov9.c:874:	     CLK_CON_GAT_GATE_CLKCMU_FSYS2_UFS_EMBD, 21, 0, 0),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynosautov9.c:1529:#define PLL_CON0_MUX_CLKCMU_FSYS2_UFS_EMBD_USER	0x0620
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynosautov9.c:1531:#define CLK_CON_GAT_GOUT_BLK_FSYS2_UID_UFS_EMBD0_IPCLKPORT_I_ACLK	0x2098
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynosautov9.c:1532:#define CLK_CON_GAT_GOUT_BLK_FSYS2_UID_UFS_EMBD0_IPCLKPORT_I_CLK_UNIPRO	0x209c
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynosautov9.c:1533:#define CLK_CON_GAT_GOUT_BLK_FSYS2_UID_UFS_EMBD1_IPCLKPORT_I_ACLK	0x20a4
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynosautov9.c:1534:#define CLK_CON_GAT_GOUT_BLK_FSYS2_UID_UFS_EMBD1_IPCLKPORT_I_CLK_UNIPRO	0x20a8
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynosautov9.c:1538:	PLL_CON0_MUX_CLKCMU_FSYS2_UFS_EMBD_USER,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynosautov9.c:1540:	CLK_CON_GAT_GOUT_BLK_FSYS2_UID_UFS_EMBD0_IPCLKPORT_I_ACLK,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynosautov9.c:1541:	CLK_CON_GAT_GOUT_BLK_FSYS2_UID_UFS_EMBD0_IPCLKPORT_I_CLK_UNIPRO,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynosautov9.c:1542:	CLK_CON_GAT_GOUT_BLK_FSYS2_UID_UFS_EMBD1_IPCLKPORT_I_ACLK,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynosautov9.c:1543:	CLK_CON_GAT_GOUT_BLK_FSYS2_UID_UFS_EMBD1_IPCLKPORT_I_CLK_UNIPRO,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynosautov9.c:1554:	MUX(CLK_MOUT_FSYS2_UFS_EMBD_USER, "mout_fsys2_ufs_embd_user",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynosautov9.c:1556:	    PLL_CON0_MUX_CLKCMU_FSYS2_UFS_EMBD_USER, 4, 1),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynosautov9.c:1563:	GATE(CLK_GOUT_FSYS2_UFS_EMBD0_ACLK, "gout_fsys2_ufs_embd0_aclk",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynosautov9.c:1565:	     CLK_CON_GAT_GOUT_BLK_FSYS2_UID_UFS_EMBD0_IPCLKPORT_I_ACLK, 21,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynosautov9.c:1567:	GATE(CLK_GOUT_FSYS2_UFS_EMBD0_UNIPRO, "gout_fsys2_ufs_embd0_unipro",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynosautov9.c:1569:	     CLK_CON_GAT_GOUT_BLK_FSYS2_UID_UFS_EMBD0_IPCLKPORT_I_CLK_UNIPRO,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynosautov9.c:1571:	GATE(CLK_GOUT_FSYS2_UFS_EMBD1_ACLK, "gout_fsys2_ufs_embd1_aclk",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynosautov9.c:1573:	     CLK_CON_GAT_GOUT_BLK_FSYS2_UID_UFS_EMBD1_IPCLKPORT_I_ACLK, 21,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynosautov9.c:1575:	GATE(CLK_GOUT_FSYS2_UFS_EMBD1_UNIPRO, "gout_fsys2_ufs_embd1_unipro",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynosautov9.c:1577:	     CLK_CON_GAT_GOUT_BLK_FSYS2_UID_UFS_EMBD1_IPCLKPORT_I_CLK_UNIPRO,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynos2200.c:27:#define CLKS_NR_UFS			(CLK_MOUT_UFS_UFS_EMBD_USER + 1)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynos2200.c:127:#define CLK_CON_MUX_MUX_CLKCMU_UFS_UFS_EMBD		0x1130
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynos2200.c:189:#define CLK_CON_DIV_CLKCMU_UFS_UFS_EMBD			0x1858
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynos2200.c:334:#define CLK_CON_GAT_GATE_CLKCMU_UFS_UFS_EMBD		0x210c
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynos2200.c:478:	CLK_CON_MUX_MUX_CLKCMU_UFS_UFS_EMBD,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynos2200.c:540:	CLK_CON_DIV_CLKCMU_UFS_UFS_EMBD,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynos2200.c:685:	CLK_CON_GAT_GATE_CLKCMU_UFS_UFS_EMBD,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynos2200.c:1518:	MUX(CLK_MOUT_CMU_MUX_UFS_UFS_EMBD, "mout_cmu_mux_ufs_ufs_embd",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynos2200.c:1519:	    mout_cmu_mux_ufs_ufs_embd_p, CLK_CON_MUX_MUX_CLKCMU_UFS_UFS_EMBD,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynos2200.c:1669:	DIV(CLK_DOUT_CMU_UFS_UFS_EMBD, "dout_cmu_ufs_ufs_embd",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynos2200.c:1670:	    "mout_cmu_mux_ufs_ufs_embd", CLK_CON_DIV_CLKCMU_UFS_UFS_EMBD,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynos2200.c:3561:#define PLL_CON0_MUX_CLKCMU_UFS_UFS_EMBD_USER						0x620
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynos2200.c:3562:#define PLL_CON1_MUX_CLKCMU_UFS_UFS_EMBD_USER						0x624
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynos2200.c:3570:#define CLK_CON_GAT_CLK_BLK_UFS_UID_OTP_DESERIAL_UFS_EMBD_FMP_IPCLKPORT_I_CLK		0x201c
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynos2200.c:3576:#define CLK_CON_GAT_CLK_BLK_UFS_UID_RSTNSYNC_CLK_UFS_UFS_EMBD_IPCLKPORT_CLK		0x2038
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynos2200.c:3585:#define CLK_CON_GAT_CLK_BLK_UFS_UID_UFS_EMBD_IPCLKPORT_I_ACLK				0x205c
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynos2200.c:3586:#define CLK_CON_GAT_CLK_BLK_UFS_UID_UFS_EMBD_IPCLKPORT_I_CLK_UNIPRO			0x2060
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynos2200.c:3587:#define CLK_CON_GAT_CLK_BLK_UFS_UID_UFS_EMBD_IPCLKPORT_I_FMP_CLK			0x2064
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynos2200.c:3597:	PLL_CON0_MUX_CLKCMU_UFS_UFS_EMBD_USER,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynos2200.c:3598:	PLL_CON1_MUX_CLKCMU_UFS_UFS_EMBD_USER,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynos2200.c:3606:	CLK_CON_GAT_CLK_BLK_UFS_UID_OTP_DESERIAL_UFS_EMBD_FMP_IPCLKPORT_I_CLK,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynos2200.c:3612:	CLK_CON_GAT_CLK_BLK_UFS_UID_RSTNSYNC_CLK_UFS_UFS_EMBD_IPCLKPORT_CLK,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynos2200.c:3621:	CLK_CON_GAT_CLK_BLK_UFS_UID_UFS_EMBD_IPCLKPORT_I_ACLK,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynos2200.c:3622:	CLK_CON_GAT_CLK_BLK_UFS_UID_UFS_EMBD_IPCLKPORT_I_CLK_UNIPRO,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynos2200.c:3623:	CLK_CON_GAT_CLK_BLK_UFS_UID_UFS_EMBD_IPCLKPORT_I_FMP_CLK,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynos2200.c:3642:	MUX(CLK_MOUT_UFS_UFS_EMBD_USER, "mout_ufs_ufs_embd_user",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynos2200.c:3644:	    PLL_CON0_MUX_CLKCMU_UFS_UFS_EMBD_USER, 4, 1),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynosautov920.c:98:#define CLK_CON_MUX_MUX_CLKCMU_HSI2_UFS_EMBD	0x1098
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynosautov920.c:161:#define CLK_CON_DIV_CLKCMU_HSI2_UFS_EMBD	0x1894
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynosautov920.c:246:	CLK_CON_MUX_MUX_CLKCMU_HSI2_UFS_EMBD,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynosautov920.c:307:	CLK_CON_DIV_CLKCMU_HSI2_UFS_EMBD,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynosautov920.c:680:	MUX(MOUT_CLKCMU_HSI2_UFS_EMBD, "mout_clkcmu_hsi2_ufs_embd",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynosautov920.c:681:	    mout_clkcmu_hsi2_ufs_embd_p, CLK_CON_MUX_MUX_CLKCMU_HSI2_UFS_EMBD,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynosautov920.c:865:	DIV(DOUT_CLKCMU_HSI2_UFS_EMBD, "dout_clkcmu_hsi2_ufs_embd",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynosautov920.c:866:	    "mout_clkcmu_hsi2_ufs_embd", CLK_CON_DIV_CLKCMU_HSI2_UFS_EMBD, 0, 3),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynosautov920.c:1766:#define PLL_CON0_MUX_CLKCMU_HSI2_UFS_EMBD_USER  0x630
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynosautov920.c:1776:	PLL_CON0_MUX_CLKCMU_HSI2_UFS_EMBD_USER,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynosautov920.c:1797:	MUX(CLK_MOUT_HSI2_UFS_EMBD_USER, "mout_clkcmu_hsi2_ufs_embd_user",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-exynosautov920.c:1798:	    mout_clkcmu_hsi2_ufs_embd_user_p, PLL_CON0_MUX_CLKCMU_HSI2_UFS_EMBD_USER, 4, 1),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-gs201.c:141:#define CLK_CON_MUX_MUX_CLKCMU_HSI2_UFS_EMBD						0x10a8
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-gs201.c:209:#define CLK_CON_DIV_CLKCMU_HSI2_UFS_EMBD						0x18a4
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-gs201.c:295:#define CLK_CON_GAT_GATE_CLKCMU_HSI2_UFS_EMBD						0x20cc
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-gs201.c:411:	CLK_CON_MUX_MUX_CLKCMU_HSI2_UFS_EMBD,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-gs201.c:479:	CLK_CON_DIV_CLKCMU_HSI2_UFS_EMBD,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-gs201.c:565:	CLK_CON_GAT_GATE_CLKCMU_HSI2_UFS_EMBD,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-gs201.c:1129:	MUX(CLK_MOUT_CMU_HSI2_UFS_EMBD, "mout_cmu_hsi2_ufs_embd",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-gs201.c:1130:	    mout_cmu_hsi2_ufs_embd_p, CLK_CON_MUX_MUX_CLKCMU_HSI2_UFS_EMBD, 0, 2),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-gs201.c:1280:	DIV(CLK_DOUT_CMU_HSI2_UFS_EMBD, "dout_cmu_hsi2_ufs_embd",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-gs201.c:1281:	    "gout_cmu_hsi2_ufs_embd", CLK_CON_DIV_CLKCMU_HSI2_UFS_EMBD, 0, 4),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-gs201.c:1510:	GATE(CLK_GOUT_CMU_HSI2_UFS_EMBD, "gout_cmu_hsi2_ufs_embd",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-gs201.c:1512:	     CLK_CON_GAT_GATE_CLKCMU_HSI2_UFS_EMBD, 21, 0, 0),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-gs201.c:3116:#define PLL_CON0_MUX_CLKCMU_HSI2_UFS_EMBD_USER						0x0630
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-gs201.c:3117:#define PLL_CON1_MUX_CLKCMU_HSI2_UFS_EMBD_USER						0x0634
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-gs201.c:3162:#define CLK_CON_GAT_GOUT_BLK_HSI2_UID_QE_UFS_EMBD_HSI2_IPCLKPORT_ACLK			0x20a4
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-gs201.c:3163:#define CLK_CON_GAT_GOUT_BLK_HSI2_UID_QE_UFS_EMBD_HSI2_IPCLKPORT_PCLK			0x20a8
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-gs201.c:3179:#define CLK_CON_GAT_GOUT_BLK_HSI2_UID_UFS_EMBD_IPCLKPORT_I_ACLK				0x20e8
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-gs201.c:3180:#define CLK_CON_GAT_GOUT_BLK_HSI2_UID_UFS_EMBD_IPCLKPORT_I_CLK_UNIPRO			0x20ec
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-gs201.c:3181:#define CLK_CON_GAT_GOUT_BLK_HSI2_UID_UFS_EMBD_IPCLKPORT_I_FMP_CLK			0x20f0
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-gs201.c:3210:#define QCH_CON_QE_UFS_EMBD_HSI2_QCH							0x307c
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-gs201.c:3222:#define QCH_CON_UFS_EMBD_QCH								0x30ac
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-gs201.c:3223:#define QCH_CON_UFS_EMBD_QCH_FMP							0x30b0
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-gs201.c:3232:	PLL_CON0_MUX_CLKCMU_HSI2_UFS_EMBD_USER,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-gs201.c:3233:	PLL_CON1_MUX_CLKCMU_HSI2_UFS_EMBD_USER,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-gs201.c:3278:	CLK_CON_GAT_GOUT_BLK_HSI2_UID_QE_UFS_EMBD_HSI2_IPCLKPORT_ACLK,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-gs201.c:3279:	CLK_CON_GAT_GOUT_BLK_HSI2_UID_QE_UFS_EMBD_HSI2_IPCLKPORT_PCLK,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-gs201.c:3295:	CLK_CON_GAT_GOUT_BLK_HSI2_UID_UFS_EMBD_IPCLKPORT_I_ACLK,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-gs201.c:3296:	CLK_CON_GAT_GOUT_BLK_HSI2_UID_UFS_EMBD_IPCLKPORT_I_CLK_UNIPRO,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-gs201.c:3297:	CLK_CON_GAT_GOUT_BLK_HSI2_UID_UFS_EMBD_IPCLKPORT_I_FMP_CLK,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-gs201.c:3326:	QCH_CON_QE_UFS_EMBD_HSI2_QCH,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-gs201.c:3338:	QCH_CON_UFS_EMBD_QCH,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-gs201.c:3339:	QCH_CON_UFS_EMBD_QCH_FMP,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-gs201.c:3357:	MUX(CLK_MOUT_HSI2_UFS_EMBD_USER, "mout_hsi2_ufs_embd_user",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-gs201.c:3358:	    mout_hsi2_ufs_embd_user_p, PLL_CON0_MUX_CLKCMU_HSI2_UFS_EMBD_USER, 4, 1),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-gs201.c:3492:	GATE(CLK_GOUT_HSI2_QE_UFS_EMBD_HSI2_ACLK, "gout_hsi2_qe_ufs_embd_hsi2_aclk",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-gs201.c:3494:	     CLK_CON_GAT_GOUT_BLK_HSI2_UID_QE_UFS_EMBD_HSI2_IPCLKPORT_ACLK, 21, 0, 0),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-gs201.c:3495:	GATE(CLK_GOUT_HSI2_QE_UFS_EMBD_HSI2_PCLK, "gout_hsi2_qe_ufs_embd_hsi2_pclk",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-gs201.c:3497:	     CLK_CON_GAT_GOUT_BLK_HSI2_UID_QE_UFS_EMBD_HSI2_IPCLKPORT_PCLK, 21, 0, 0),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-gs201.c:3543:	GATE(CLK_GOUT_HSI2_UFS_EMBD_I_ACLK, "gout_hsi2_ufs_embd_i_aclk",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-gs201.c:3545:	     CLK_CON_GAT_GOUT_BLK_HSI2_UID_UFS_EMBD_IPCLKPORT_I_ACLK, 21, 0, 0),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-gs201.c:3546:	GATE(CLK_GOUT_HSI2_UFS_EMBD_I_CLK_UNIPRO, "gout_hsi2_ufs_embd_i_clk_unipro",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-gs201.c:3548:	     CLK_CON_GAT_GOUT_BLK_HSI2_UID_UFS_EMBD_IPCLKPORT_I_CLK_UNIPRO, 21, 0, 0),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-gs201.c:3549:	GATE(CLK_GOUT_HSI2_UFS_EMBD_I_FMP_CLK, "gout_hsi2_ufs_embd_i_fmp_clk",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/samsung/clk-gs201.c:3551:	     CLK_CON_GAT_GOUT_BLK_HSI2_UID_UFS_EMBD_IPCLKPORT_I_FMP_CLK, 21, 0, 0),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/rockchip/clk-rk3588.c:75:	RK3588_PLL_RATE(1320000000, 2, 220, 1, 0),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/rockchip/clk-rk3588.c:277:	RK3588_CPUB01CLK_RATE(1320000000, 0),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/rockchip/clk-rk3588.c:334:	RK3588_CPUB23CLK_RATE(1320000000, 0),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/rockchip/clk-rk3588.c:388:	RK3588_CPULCLK_RATE(1320000000, 0, 2, 1),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/rockchip/clk-rk3368.c:56:	RK3066_PLL_RATE(1320000000, 1, 55, 1),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/rockchip/clk-rk3288.c:63:	RK3066_PLL_RATE(1320000000, 1, 55, 1),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/rockchip/clk-rv1126.c:47:	RK3036_PLL_RATE(1320000000, 1, 110, 2, 1, 1, 0),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/rockchip/clk-rv1126.c:116:	RV1126_CPUCLK_RATE(1320000000, 1, 5),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/rockchip/clk-rk3576.c:75:	RK3588_PLL_RATE(1320000000, 2, 220, 1, 0),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/rockchip/clk-rk3576.c:194:	RK3576_CPUBCLK_RATE(1320000000, 2),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/rockchip/clk-rk3576.c:247:	RK3576_CPULCLK_RATE(1320000000, 2, 6, 3),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/rockchip/clk-rk3328.c:38:	RK3036_PLL_RATE(1320000000, 1, 55, 1, 1, 1, 0),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/rockchip/clk-rv1106.c:111:	RK3036_PLL_RATE(1320000000, 1, 110, 2, 1, 1, 0),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/rockchip/clk-rv1106.c:202:	RV1106_CPUCLK_RATE(1320000000, 2, 5, 1),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/rockchip/clk-rk3036.c:38:	RK3036_PLL_RATE(1320000000, 1, 55, 1, 1, 1, 0),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/rockchip/clk-rk3188.c:58:	RK3066_PLL_RATE(1320000000, 1, 55, 1),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/rockchip/clk-rk3228.c:36:	RK3036_PLL_RATE(1320000000, 1, 55, 1, 1, 1, 0),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/rockchip/clk-rv1108.c:36:	RK3036_PLL_RATE(1320000000, 1, 55, 1, 1, 1, 0),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/rockchip/clk-rk3562.c:53:	RK3036_PLL_RATE(1320000000, 1, 110, 2, 1, 1, 0),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/rockchip/clk-rk3308.c:35:	RK3036_PLL_RATE(1320000000, 1, 55, 1, 1, 1, 0),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/rockchip/clk-rk3128.c:35:	RK3036_PLL_RATE(1320000000, 1, 55, 1, 1, 1, 0),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/rockchip/clk-rk3568.c:54:	RK3036_PLL_RATE(1320000000, 1, 110, 2, 1, 1, 0),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/rockchip/clk-rk3568.c:82:	RK3036_PLL_RATE(132000000, 1, 66, 6, 2, 1, 0),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/rockchip/clk-rk3568.c:181:	RK3568_CPUCLK_RATE(1320000000, 0, 1, 5, 5, 5, 5),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/rockchip/clk-rk3399.c:66:	RK3036_PLL_RATE(1320000000, 1, 55, 1, 1, 1, 0),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/rockchip/clk-px30.c:39:	RK3036_PLL_RATE(1320000000, 1, 55, 1, 1, 1, 0),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/clk/rockchip/clk-px30.c:108:	PX30_CPUCLK_RATE(1320000000, 1, 5),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/media/platform/renesas/rcar-vin/rcar-dma.c:333:			  0x3ec06884, 0x000fbff2, 0x03031c9e },
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/media/platform/renesas/rcar-vin/rcar-dma.c:339:			  0x3ec00051, 0x3f6fac0f, 0x06b2b4bb,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/media/platform/renesas/rcar-vin/rcar-dma.c:340:			  0x3ec0185f, 0x3f8fac07, 0x05e2ccb4,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/media/platform/renesas/rcar-vin/rcar-dma.c:341:			  0x3ec0386b, 0x3fafac00, 0x0502e8ac,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/media/dvb-frontends/tda18271c2dd_maps.h:121:	{  132000000,  0x78 },
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/media/pci/cx25821/cx25821-medusa-video.c:179:		value |= 0x13020000;
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/media/usb/cx231xx/cx231xx-dif.h:2469:/*case 13200000:*/
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/media/usb/cx231xx/cx231xx-dif.h:2471:{13200000, DIF_BPF_COEFF01,    0xffff0000},
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/media/usb/cx231xx/cx231xx-dif.h:2472:{13200000, DIF_BPF_COEFF23,    0x0008fffc},
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/media/usb/cx231xx/cx231xx-dif.h:2473:{13200000, DIF_BPF_COEFF45,    0xffe00017},
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/media/usb/cx231xx/cx231xx-dif.h:2474:{13200000, DIF_BPF_COEFF67,    0x004cffb9},
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/media/usb/cx231xx/cx231xx-dif.h:2475:{13200000, DIF_BPF_COEFF89,    0xff7500a8},
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/media/usb/cx231xx/cx231xx-dif.h:2476:{13200000, DIF_BPF_COEFF1011,  0x00d1feb6},
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/media/usb/cx231xx/cx231xx-dif.h:2477:{13200000, DIF_BPF_COEFF1213,  0xfef90238},
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/media/usb/cx231xx/cx231xx-dif.h:2478:{13200000, DIF_BPF_COEFF1415,  0x0111fc91},
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/media/usb/cx231xx/cx231xx-dif.h:2479:{13200000, DIF_BPF_COEFF1617,  0xff3604df},
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/media/usb/cx231xx/cx231xx-dif.h:2480:{13200000, DIF_BPF_COEFF1819,  0x0012f99b},
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/media/usb/cx231xx/cx231xx-dif.h:2481:{13200000, DIF_BPF_COEFF2021,  0x012d07d2},
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/media/usb/cx231xx/cx231xx-dif.h:2482:{13200000, DIF_BPF_COEFF2223,  0xfd07f714},
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/media/usb/cx231xx/cx231xx-dif.h:2483:{13200000, DIF_BPF_COEFF2425,  0x0542097e},
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/media/usb/cx231xx/cx231xx-dif.h:2484:{13200000, DIF_BPF_COEFF2627,  0xf81ff6a4},
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/media/usb/cx231xx/cx231xx-dif.h:2485:{13200000, DIF_BPF_COEFF2829,  0x0a9a086e},
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/media/usb/cx231xx/cx231xx-dif.h:2486:{13200000, DIF_BPF_COEFF3031,  0xf2dbf94b},
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/media/usb/cx231xx/cx231xx-dif.h:2487:{13200000, DIF_BPF_COEFF3233,  0x0f380453},
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/media/usb/cx231xx/cx231xx-dif.h:2488:{13200000, DIF_BPF_COEFF3435,  0xef6cfe82},
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/media/usb/cx231xx/cx231xx-dif.h:2489:{13200000, DIF_BPF_COEFF36,    0x110d0000},
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/qcom/sm8650.dtsi:825:		opp-1132800000 {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/qcom/sm8650.dtsi:826:			opp-hz = /bits/ 64 <1132800000>;
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/qcom/sm8650.dtsi:1455:		opp-1132800000 {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/qcom/sm8650.dtsi:1456:			opp-hz = /bits/ 64 <1132800000>;
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/qcom/sdm845.dtsi:430:		cpu0_opp11: opp-1132800000 {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/qcom/sdm845.dtsi:431:			opp-hz = /bits/ 64 <1132800000>;
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/qcom/sdm845.dtsi:525:		cpu4_opp11: opp-1132800000 {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/qcom/sdm845.dtsi:526:			opp-hz = /bits/ 64 <1132800000>;
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/qcom/sm8450.dtsi:714:			reg = <0x0 0x8bc00000 0x0 0x13200000>;
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/qcom/sdm670.dtsi:390:		cpu6_opp5: opp-1132800000 {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/qcom/sdm670.dtsi:391:			opp-hz = /bits/ 64 <1132800000>;
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/qcom/msm8996pro.dtsi:89:		opp-1132800000 {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/qcom/msm8996pro.dtsi:90:			opp-hz = /bits/ 64 <1132800000>;
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/qcom/msm8996pro.dtsi:216:		opp-1132800000 {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/qcom/msm8996pro.dtsi:217:			opp-hz = /bits/ 64 <1132800000>;
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/qcom/ipq6018.dtsi:125:		opp-1320000000 {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/qcom/ipq6018.dtsi:126:			opp-hz = /bits/ 64 <1320000000>;
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/qcom/sm8550.dtsi:672:		opp-1132800000 {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/qcom/sm8550.dtsi:673:			opp-hz = /bits/ 64 <1132800000>;
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/exynos2200.dtsi:794:				 <&cmu_top CLK_DOUT_CMU_UFS_UFS_EMBD>;
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/exynosautov920.dtsi:1488:				 <&cmu_top DOUT_CLKCMU_HSI2_UFS_EMBD>,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/exynosautov920.dtsi:1523:			clocks = <&cmu_hsi2 CLK_MOUT_HSI2_UFS_EMBD_USER>,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/exynos8895.dtsi:1436:				 <&cmu_top CLK_DOUT_CMU_FSYS0_UFS_EMBD>,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/exynosautov9.dtsi:253:				 <&cmu_top DOUT_CLKCMU_FSYS2_UFS_EMBD>,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/exynosautov9.dtsi:1641:			clocks = <&cmu_fsys2 CLK_GOUT_FSYS2_UFS_EMBD0_ACLK>,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/exynosautov9.dtsi:1642:				 <&cmu_fsys2 CLK_GOUT_FSYS2_UFS_EMBD0_UNIPRO>;
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/exynosautov9.dtsi:1675:			clocks = <&cmu_fsys2 CLK_GOUT_FSYS2_UFS_EMBD1_ACLK>,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/exynosautov9.dtsi:1676:				 <&cmu_fsys2 CLK_GOUT_FSYS2_UFS_EMBD1_UNIPRO>;
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zumapro-tegu.dts:5: * Bootloader selector values from Google's GPL zumapro device tree.
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zumapro-tegu.dts:11:#include <dt-bindings/clock/google,zumapro-acpm.h>
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zumapro-tegu.dts:17:#include "zumapro.dtsi"
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zumapro-tegu.dts:18:#include "zumapro-reserved-memory.dtsi"
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zumapro-tegu.dts:22:	compatible = "google,zumapro-tegu", "google,zumapro";
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zumapro-tegu.dts:72:	 * zumapro-tegu-udfps.dtsi. Its 3.3 V, S2MPG15 LDO15S, is always on, so
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zumapro-tegu.dts:270:			 * (Google's GPL zumapro-tegu-udfps.dtsi). Off at hand-off:
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zumapro-tegu.dts:616: * cpif node (Google's GPL zumapro-board-cp-s5300-sit.dtsi and the 9a's
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zumapro-tegu.dts:676:			brcm,board-type = "google,zumapro-tegu";
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zumapro-tegu.dts:846: * keeps zumapro's port configuration: a 64-byte block then moves in one
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zumapro-tegu.dts:892: * on gpn9-0 and host wake on gpa5-6, as Google's GPL zumapro Bluetooth DT.
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/gs201.dtsi:247:		opp-1328000000 {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/gs201.dtsi:248:			opp-hz = /bits/ 64 <1328000000>;
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/gs201.dtsi:326:		opp-1328000000 {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/gs201.dtsi:327:			opp-hz = /bits/ 64 <1328000000>;
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/gs201.dtsi:1345:				 <&cmu_top CLK_DOUT_CMU_HSI2_UFS_EMBD>,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/gs201.dtsi:1601:			samsung,pmu-syscon = <&pmu_system_controller 0x3ec0>;
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/gs201.dtsi:1615:			samsung,pmu-syscon = <&pmu_system_controller 0x3ec0>;
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/gs201.dtsi:1729:			clocks = <&cmu_hsi2 CLK_GOUT_HSI2_UFS_EMBD_I_ACLK>,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/gs201.dtsi:1730:				 <&cmu_hsi2 CLK_GOUT_HSI2_UFS_EMBD_I_CLK_UNIPRO>,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/gs201.dtsi:1731:				 <&cmu_hsi2 CLK_GOUT_HSI2_UFS_EMBD_I_FMP_CLK>,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/gs201.dtsi:1732:				 <&cmu_hsi2 CLK_GOUT_HSI2_QE_UFS_EMBD_HSI2_ACLK>,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/gs201.dtsi:1733:				 <&cmu_hsi2 CLK_GOUT_HSI2_QE_UFS_EMBD_HSI2_PCLK>,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/gs101.dtsi:310:		opp-1328000000 {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/gs101.dtsi:311:			opp-hz = /bits/ 64 <1328000000>;
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/gs101.dtsi:387:		opp-1328000000 {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/gs101.dtsi:388:			opp-hz = /bits/ 64 <1328000000>;
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/gs101.dtsi:1799:				 <&cmu_top CLK_DOUT_CMU_HSI2_UFS_EMBD>,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/gs101.dtsi:1827:			clocks = <&cmu_hsi2 CLK_GOUT_HSI2_UFS_EMBD_I_ACLK>,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/gs101.dtsi:1828:				 <&cmu_hsi2 CLK_GOUT_HSI2_UFS_EMBD_I_CLK_UNIPRO>,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/gs101.dtsi:1829:				 <&cmu_hsi2 CLK_GOUT_HSI2_UFS_EMBD_I_FMP_CLK>,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/gs101.dtsi:1830:				 <&cmu_hsi2 CLK_GOUT_HSI2_QE_UFS_EMBD_HSI2_ACLK>,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/gs101.dtsi:1831:				 <&cmu_hsi2 CLK_GOUT_HSI2_QE_UFS_EMBD_HSI2_PCLK>,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zumapro.dtsi:9:#include <dt-bindings/clock/google,zumapro.h>
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zumapro.dtsi:10:#include <dt-bindings/clock/google,zumapro-acpm.h>
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zumapro.dtsi:16:	compatible = "google,zumapro";
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zumapro.dtsi:254:			compatible = "google,zumapro-acpm-ipc";
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zumapro.dtsi:261:				compatible = "google,zumapro-acpm-tmu";
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zumapro.dtsi:303:		opp-1328000000 {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zumapro.dtsi:304:			opp-hz = /bits/ 64 <1328000000>;
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zumapro.dtsi:361:		opp-1328000000 {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zumapro.dtsi:362:			opp-hz = /bits/ 64 <1328000000>;
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zumapro.dtsi:625:			compatible = "google,zumapro-cmu-misc";
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zumapro.dtsi:634:			compatible = "google,zumapro-wdt", "google,zuma-wdt";
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zumapro.dtsi:646:			compatible = "google,zumapro-wdt", "google,zuma-wdt";
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zumapro.dtsi:668:			compatible = "google,zumapro-cmu-peric0";
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zumapro.dtsi:678:			compatible = "google,zumapro-peric0-sysreg", "syscon";
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zumapro.dtsi:685:			compatible = "google,zumapro-pinctrl";
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zumapro.dtsi:783:			compatible = "google,zumapro-usi", "samsung,exynos850-usi";
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zumapro.dtsi:796:				compatible = "google,zumapro-hsi2c",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zumapro.dtsi:810:			compatible = "google,zumapro-usi", "samsung,exynos850-usi";
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zumapro.dtsi:823:				compatible = "google,zumapro-hsi2c",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zumapro.dtsi:837:			compatible = "google,zumapro-usi", "samsung,exynos850-usi";
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zumapro.dtsi:850:				compatible = "google,zumapro-hsi2c",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zumapro.dtsi:864:			compatible = "google,zumapro-usi", "samsung,exynos850-usi";
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zumapro.dtsi:877:				compatible = "google,zumapro-hsi2c",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zumapro.dtsi:891:			compatible = "google,zumapro-usi", "samsung,exynos850-usi";
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zumapro.dtsi:904:				compatible = "google,zumapro-hsi2c",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zumapro.dtsi:918:			compatible = "google,zumapro-cmu-peric1";
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zumapro.dtsi:928:			compatible = "google,zumapro-peric1-sysreg", "syscon";
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zumapro.dtsi:935:			compatible = "google,zumapro-pinctrl";
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zumapro.dtsi:973:			compatible = "google,zumapro-usi", "samsung,exynos850-usi";
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zumapro.dtsi:986:				compatible = "google,zumapro-hsi2c",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zumapro.dtsi:1000:			compatible = "google,zumapro-usi", "samsung,exynos850-usi";
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zumapro.dtsi:1013:				compatible = "google,zumapro-hsi2c",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zumapro.dtsi:1027:			compatible = "google,zumapro-cmu-hsi0";
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zumapro.dtsi:1038:			compatible = "google,zumapro-hsi0-sysreg", "syscon";
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zumapro.dtsi:1045:			compatible = "google,zumapro-usb32drd-phy",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zumapro.dtsi:1058:			compatible = "google,zumapro-eusb2-phy",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zumapro.dtsi:1070:			compatible = "google,zumapro-usi", "samsung,exynos850-usi";
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zumapro.dtsi:1083:				compatible = "google,zumapro-spi", "google,gs101-spi";
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zumapro.dtsi:1097:			compatible = "google,zumapro-usi", "samsung,exynos850-usi";
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zumapro.dtsi:1110:				compatible = "google,zumapro-spi", "google,gs101-spi";
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zumapro.dtsi:1124:			compatible = "google,zumapro-usi", "samsung,exynos850-usi";
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zumapro.dtsi:1137:				compatible = "google,zumapro-hsi2c",
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zumapro.dtsi:1166:			compatible = "google,zumapro-cmu-hsi1";
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zumapro.dtsi:1176:			compatible = "google,zumapro-pinctrl";
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zumapro.dtsi:1219:		 * zumapro. No clocks: stock's node names none.
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zumapro.dtsi:1222:			compatible = "google,zumapro-pcie-cp";
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zumapro.dtsi:1252:			compatible = "google,zumapro-pcie-gen3x2-phy";
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zumapro.dtsi:1265:			compatible = "google,zumapro-cmu-hsi2";
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zumapro.dtsi:1275:		sysreg_ufs: syscon@13020000 {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zumapro.dtsi:1276:			compatible = "google,zumapro-ufs-sysreg", "syscon";
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zumapro.dtsi:1277:			reg = <0x0 0x13020000 0x1000>;
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zumapro.dtsi:1283:			compatible = "google,zumapro-pinctrl";
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zumapro.dtsi:1318:		pinctrl_hsi2ufs: pinctrl@13060000 {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zumapro.dtsi:1319:			compatible = "google,zumapro-pinctrl";
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zumapro.dtsi:1320:			reg = <0x0 0x13060000 0x1000>;
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zumapro.dtsi:1355:			compatible = "google,zumapro-pcie", "google,zuma-pcie";
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zumapro.dtsi:1396:			compatible = "google,zumapro-pcie-phy", "google,zuma-pcie-phy";
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zumapro.dtsi:1408:		ufs: ufs@13200000 {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zumapro.dtsi:1409:			compatible = "google,zumapro-ufs";
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zumapro.dtsi:1410:			reg = <0x0 0x13200000 0x200>,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zumapro.dtsi:1411:			      <0x0 0x13201100 0x2000>,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zumapro.dtsi:1412:			      <0x0 0x13280000 0x8000>,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zumapro.dtsi:1413:			      <0x0 0x132a0000 0xa014>;
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zumapro.dtsi:1436:		ufs_phy: phy@13204000 {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zumapro.dtsi:1437:			compatible = "google,zumapro-ufs-phy";
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zumapro.dtsi:1438:			reg = <0x0 0x13204000 0x4000>;
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zumapro.dtsi:1448:			compatible = "google,zumapro-pinctrl";
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zumapro.dtsi:1455:				compatible = "google,zumapro-wakeup-eint";
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zumapro.dtsi:1510:			compatible = "google,zumapro-mbox", "google,gs101-mbox";
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zumapro.dtsi:1520:			compatible = "google,zumapro-aoc-mbox";
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zumapro.dtsi:1528:			compatible = "google,zumapro-aoc-mbox";
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zumapro.dtsi:1536:			compatible = "google,zumapro-aoc-mbox";
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zumapro.dtsi:1544:			compatible = "google,zumapro-cmu-apm";
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zumapro.dtsi:1554:			compatible = "google,zumapro-vgpio2ap-sysreg", "syscon";
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zumapro.dtsi:1559:			compatible = "google,zumapro-apm-sysreg", "syscon";
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zumapro.dtsi:1567:			compatible = "google,zumapro-pmu", "google,zuma-pmu";
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zumapro.dtsi:1587:			compatible = "google,zumapro-aoc";
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zumapro.dtsi:1638:			compatible = "google,zumapro-pinctrl";
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zumapro.dtsi:1645:				compatible = "google,zumapro-wakeup-eint";
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zumapro.dtsi:1710:			compatible = "google,zumapro-pinctrl";
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zumapro.dtsi:1717:				compatible = "google,zumapro-wakeup-eint";
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zumapro.dtsi:1727:			compatible = "google,zumapro-usi", "samsung,exynos850-usi";
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zumapro.dtsi:1741:				compatible = "google,zumapro-uart", "google,gs101-uart";
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zumapro.dtsi:1769:			compatible = "google,zumapro-gsa";
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zumapro.dtsi:1777:			compatible = "google,zumapro-dsim", "google,gs201-dsim";
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zumapro.dtsi:1790:			compatible = "google,zumapro-decon";
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zumapro.dtsi:1802:			compatible = "google,zumapro-cmu-g3d";
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zumapro.dtsi:1813:			compatible = "google,zumapro-mali", "arm,mali-valhall-csf";
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zumapro.dtsi:1828:			compatible = "google,zumapro-cmu-top";
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zuma-husky.dts:708:	 * nxp-nci's transport, as on the 9a and the zumapro-tegu node. Pins
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/Makefile:13:	zumapro-tegu.dtb
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/Makefile:25:DTC_FLAGS_zumapro-tegu += -@
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zuma.dtsi:234:		opp-1328000000 {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zuma.dtsi:235:			opp-hz = /bits/ 64 <1328000000>;
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zuma.dtsi:296:		opp-1328000000 {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zuma.dtsi:297:			opp-hz = /bits/ 64 <1328000000>;
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zuma.dtsi:1144:		sysreg_ufs: syscon@13020000 {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zuma.dtsi:1146:			reg = <0x13020000 0x1000>;
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zuma.dtsi:1157:		pinctrl_hsi2ufs: pinctrl@13060000 {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zuma.dtsi:1159:			reg = <0x13060000 0x1000>;
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zuma.dtsi:1217:		ufs_0: ufs@13200000 {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zuma.dtsi:1218:			compatible = "google,zuma-ufs", "google,zumapro-ufs";
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zuma.dtsi:1219:			reg = <0x13200000 0x200>,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zuma.dtsi:1220:			      <0x13201100 0x2000>,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zuma.dtsi:1221:			      <0x13280000 0x8000>,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zuma.dtsi:1222:			      <0x132a0000 0xa014>;
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zuma.dtsi:1241:		ufs_0_phy: phy@13204000 {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zuma.dtsi:1242:			compatible = "google,zuma-ufs-phy", "google,zumapro-ufs-phy";
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zuma.dtsi:1243:			reg = <0x13204000 0x4000>;
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zuma.dtsi:1260:					     "google,zumapro-wakeup-eint";
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zuma.dtsi:1350:					     "google,zumapro-wakeup-eint";
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zuma.dtsi:1362:					     "google,zumapro-wakeup-eint";
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zumapro-reserved-memory.dtsi:7: * Fixed ranges from Google's GPL zumapro tree, plus two gaps next to them
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/exynos/google/zumapro-reserved-memory.dtsi:180:		 * Stock's ramoops region. zumapro's bootloader keeps it across
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/allwinner/sun50i-h6-cpu-opp.dtsi:56:		opp-1320000000 {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/allwinner/sun50i-h6-cpu-opp.dtsi:58:			opp-hz = /bits/ 64 <1320000000>;
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/allwinner/sun50i-a100-cpu-opp.dtsi:56:		opp-1320000000 {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/allwinner/sun50i-a100-cpu-opp.dtsi:58:			opp-hz = /bits/ 64 <1320000000>;
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/allwinner/sun50i-h616-cpu-opp.dtsi:87:		opp-1320000000 {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/allwinner/sun50i-h616-cpu-opp.dtsi:88:			opp-hz = /bits/ 64 <1320000000>;
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/freescale/imx8-ss-cm41.dtsi:13:	clock-frequency = <132000000>;
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/freescale/imx8-ss-cm40.dtsi:12:	clock-frequency = <132000000>;
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/mediatek/mt8186.dtsi:116:		cci_opp_13: opp-1320000000 {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/mediatek/mt8186.dtsi:117:			opp-hz = /bits/ 64 <1320000000>;
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/apple/t602x-common.dtsi:361:			opp-hz = /bits/ 64 <3132000000>;
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/apple/t600x-common.dtsi:320:			opp-hz = /bits/ 64 <3132000000>;
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/nvidia/tegra234.dtsi:3484:		p2u_nvhs_3: phy@3ec0000 {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/nvidia/tegra234.dtsi:3486:			reg = <0x0 0x03ec0000 0x0 0x10000>;
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/nvidia/tegra194.dtsi:1465:		p2u_nvhs_1: phy@3ec0000 {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/nvidia/tegra194.dtsi:1467:			reg = <0x0 0x03ec0000 0x0 0x10000>;
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/arch/arm64/boot/dts/rockchip/rk3568-evb1-v10.dts:731:	assigned-clock-rates = <0>, <132000000>, <132000000>;
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/include/linux/soc/samsung/exynos-regs-pmu.h:1007:#define GS101_PHY_CTRL_PCIE_GEN4_0              0x3ec0
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/include/dt-bindings/clock/google,zumapro-acpm.h:4: * (zumapro) ACPM firmware.
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/include/dt-bindings/clock/google,gs201.h:67:#define CLK_MOUT_CMU_HSI2_UFS_EMBD				55
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/include/dt-bindings/clock/google,gs201.h:134:#define CLK_DOUT_CMU_HSI2_UFS_EMBD				122
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/include/dt-bindings/clock/google,gs201.h:221:#define CLK_GOUT_CMU_HSI2_UFS_EMBD				209
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/include/dt-bindings/clock/google,gs201.h:407:#define CLK_MOUT_HSI2_UFS_EMBD_USER				4
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/include/dt-bindings/clock/google,gs201.h:451:#define CLK_GOUT_HSI2_QE_UFS_EMBD_HSI2_ACLK			48
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/include/dt-bindings/clock/google,gs201.h:452:#define CLK_GOUT_HSI2_QE_UFS_EMBD_HSI2_PCLK			49
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/include/dt-bindings/clock/google,gs201.h:468:#define CLK_GOUT_HSI2_UFS_EMBD_I_ACLK				65
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/include/dt-bindings/clock/google,gs201.h:469:#define CLK_GOUT_HSI2_UFS_EMBD_I_CLK_UNIPRO			66
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/include/dt-bindings/clock/google,gs201.h:470:#define CLK_GOUT_HSI2_UFS_EMBD_I_FMP_CLK			67
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/include/dt-bindings/clock/google,gs101.h:68:#define CLK_MOUT_CMU_HSI2_UFS_EMBD	54
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/include/dt-bindings/clock/google,gs101.h:135:#define CLK_DOUT_CMU_HSI2_UFS_EMBD	119
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/include/dt-bindings/clock/google,gs101.h:220:#define CLK_GOUT_CMU_HSI2_UFS_EMBD	202
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/include/dt-bindings/clock/google,gs101.h:410:#define CLK_MOUT_HSI2_UFS_EMBD_USER					4
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/include/dt-bindings/clock/google,gs101.h:446:#define CLK_GOUT_HSI2_QE_UFS_EMBD_HSI2_ACLK				40
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/include/dt-bindings/clock/google,gs101.h:447:#define CLK_GOUT_HSI2_QE_UFS_EMBD_HSI2_PCLK				41
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/include/dt-bindings/clock/google,gs101.h:462:#define CLK_GOUT_HSI2_UFS_EMBD_I_ACLK					56
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/include/dt-bindings/clock/google,gs101.h:463:#define CLK_GOUT_HSI2_UFS_EMBD_I_CLK_UNIPRO				57
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/include/dt-bindings/clock/google,gs101.h:464:#define CLK_GOUT_HSI2_UFS_EMBD_I_FMP_CLK				58
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/include/dt-bindings/clock/samsung,exynos8895.h:49:#define CLK_MOUT_CMU_FSYS0_UFS_EMBD		37
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/include/dt-bindings/clock/samsung,exynos8895.h:113:#define CLK_DOUT_CMU_FSYS0_UFS_EMBD		101
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/include/dt-bindings/clock/samsung,exynos8895.h:190:#define CLK_GOUT_CMU_FSYS0_UFS_EMBD		178
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/include/dt-bindings/clock/samsung,exynos8895.h:275:#define CLK_MOUT_FSYS0_UFS_EMBD_USER			4
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/include/dt-bindings/clock/samsung,exynos8895.h:300:#define CLK_GOUT_FSYS0_UFS_EMBD_I_ACLK			29
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/include/dt-bindings/clock/samsung,exynos8895.h:301:#define CLK_GOUT_FSYS0_UFS_EMBD_I_CLK_UNIPRO		30
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/include/dt-bindings/clock/samsung,exynos8895.h:302:#define CLK_GOUT_FSYS0_UFS_EMBD_I_FMP_CLK		31
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/include/dt-bindings/clock/samsung,exynosautov920.h:62:#define MOUT_CLKCMU_HSI2_UFS_EMBD	48
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/include/dt-bindings/clock/samsung,exynosautov920.h:142:#define DOUT_CLKCMU_HSI2_UFS_EMBD	126
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/include/dt-bindings/clock/samsung,exynosautov920.h:292:#define CLK_MOUT_HSI2_UFS_EMBD_USER     3
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/include/dt-bindings/clock/samsung,exynos990.h:63:#define CLK_MOUT_CMU_HSI1_UFS_EMBD	52
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/include/dt-bindings/clock/samsung,exynos990.h:120:#define CLK_DOUT_CMU_HSI1_UFS_EMBD	109
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/include/dt-bindings/clock/samsung,exynos990.h:192:#define CLK_GOUT_CMU_HSI1_UFS_EMBD	181
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/include/dt-bindings/clock/samsung,exynos2200-cmu.h:92:#define CLK_MOUT_CMU_MUX_UFS_UFS_EMBD		79
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/include/dt-bindings/clock/samsung,exynos2200-cmu.h:155:#define CLK_DOUT_CMU_UFS_UFS_EMBD		141
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/include/dt-bindings/clock/samsung,exynos2200-cmu.h:412:#define CLK_MOUT_UFS_UFS_EMBD_USER		3
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/include/dt-bindings/clock/samsung,exynosautov9.h:49:#define MOUT_CLKCMU_FSYS2_UFS_EMBD	37
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/include/dt-bindings/clock/samsung,exynosautov9.h:101:#define DOUT_CLKCMU_FSYS2_UFS_EMBD	135
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/include/dt-bindings/clock/samsung,exynosautov9.h:150:#define GOUT_CLKCMU_FSYS2_UFS_EMBD	232
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/include/dt-bindings/clock/samsung,exynosautov9.h:259:#define CLK_MOUT_FSYS2_UFS_EMBD_USER	2
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/include/dt-bindings/clock/samsung,exynosautov9.h:261:#define CLK_GOUT_FSYS2_UFS_EMBD0_ACLK	4
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/include/dt-bindings/clock/samsung,exynosautov9.h:262:#define CLK_GOUT_FSYS2_UFS_EMBD0_UNIPRO	5
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/include/dt-bindings/clock/samsung,exynosautov9.h:263:#define CLK_GOUT_FSYS2_UFS_EMBD1_ACLK	6
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/include/dt-bindings/clock/samsung,exynosautov9.h:264:#define CLK_GOUT_FSYS2_UFS_EMBD1_UNIPRO	7

@@ -1,0 +1,497 @@
+UPSTREAM U-BOOT HEAD:
+ddb50d58ee013903c11cb9a8f066cfe0b845b842
+
+UFS TREE:
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/Kconfig
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/Makefile
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/cdns-platform.c
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ti-j721e-ufs.c
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-amd-versal2.c
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-mediatek-sip.h
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-mediatek.c
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-mediatek.h
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-pci.c
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-qcom.c
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-qcom.h
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-renesas-rcar-gen5.c
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-renesas.c
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-rockchip.c
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-rockchip.h
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-rpmb.c
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-uclass.c
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs.h
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufshcd-dwc.c
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufshcd-dwc.h
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufshci-dwc.h
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufshci.h
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/unipro.h
+
+UFS KCONFIG:
+menu "UFS Host Controller Support"
+
+config UFS
+	bool "Support UFS controllers"
+	depends on SCSI
+	select CHARSET
+	help
+	  This selects support for Universal Flash Subsystem (UFS).
+	  Say Y here if you want UFS Support.
+
+config UFS_AMD_VERSAL2
+	bool "AMD Versal Gen 2 UFS controller platform driver"
+	depends on UFS && ARCH_VERSAL2
+	help
+	  This selects the AMD specific additions to UFSHCD platform driver.
+	  UFS host on AMD needs some vendor specific configuration before accessing
+	  the hardware.
+
+config UFS_CADENCE
+	bool "Cadence platform driver for UFS"
+	depends on UFS
+	help
+	  This selects the platform driver for the Cadence UFS host
+	  controller present on present TI's J721e devices.
+
+config UFS_MEDIATEK
+	bool "MediaTek UFS Host Controller Driver"
+	depends on UFS && ARCH_MEDIATEK
+	select PHY_MTK_UFS
+	help
+	  This selects the MediaTek specific additions to UFSHCD platform driver.
+	  UFS host on Mediatek needs some vendor specific configuration before
+	  accessing the hardware which includes PHY configuration and vendor
+	  specific registers.
+
+	  Select this if you have UFS controller on MediaTek chipset.
+
+	  If unsure, say N.
+
+config UFS_PCI
+	bool "PCI bus based UFS Controller support"
+	depends on PCI && UFS
+	help
+	  This selects the PCI UFS Host Controller Interface. Select this if
+	  you have UFS Host Controller with PCI Interface.
+
+	  If you have a controller with this interface, say Y here.
+
+	  If unsure, say N.
+
+config UFS_QCOM
+	bool "Qualcomm Host Controller driver for UFS"
+	depends on UFS && ARCH_SNAPDRAGON
+	help
+	  This selects the platform driver for the UFS host
+	  controller present on Qualcomm Snapdragon SoCs.
+
+config UFS_RENESAS
+	bool "Renesas R-Car S4 UFS Controller support"
+	depends on UFS
+	select BOUNCE_BUFFER
+	help
+	  This selects the Renesas S4 specific additions to UFSHCD
+	  platform driver. UFS host on Renesas needs some vendor
+	  specific configuration before accessing the hardware.
+
+config UFS_RENESAS_GEN5
+	bool "Renesas R-Car X5H UFS Controller support"
+	depends on UFS
+	select BOUNCE_BUFFER
+	help
+	  This selects the Renesas X5H specific additions to UFSHCD
+	  platform driver. UFS host on Renesas needs some vendor
+	  specific configuration before accessing the hardware.
+
+config UFS_ROCKCHIP
+	bool "Rockchip specific hooks to UFS controller platform driver"
+	depends on UFS
+	depends on DM_GPIO
+	depends on RESET_ROCKCHIP
+	depends on SPL_DM_GPIO || !SPL_UFS_SUPPORT
+	depends on SPL_RESET_ROCKCHIP || !SPL_UFS_SUPPORT
+	help
+	  This selects the Rockchip specific additions to UFSHCD platform driver.
+
+	  Select this if you have UFS controller on Rockchip chipset.
+	  If unsure, say N.
+
+config UFS_TI_J721E
+	bool "Glue Layer driver for UFS on TI J721E devices"
+	help
+	  This selects the glue layer driver for Cadence controller
+	  present on TI's J721E devices.
+
+config SUPPORT_UFS_RPMB
+	bool "Enable UFS RPMB (Replay Protected Memory Block) support"
+	depends on UFS && OPTEE && !SUPPORT_EMMC_RPMB
+	select BLAKE2
+	help
+	  Route OP-TEE RPMB requests to the UFS RPMB Well-Known LUN using
+	  SCSI SECURITY PROTOCOL IN/OUT commands. Required for OP-TEE secure
+	  storage (CFG_RPMB_FS) on UFS-based platforms that have no eMMC.
+	  BLAKE2 is used to derive the fixed-length RPMB CID that matches the
+	  Linux kernel UFS device_id ABI. The OP-TEE supplicant handles a
+	  single RPMB transport, so this is mutually exclusive with the eMMC
+	  RPMB supplicant (SUPPORT_EMMC_RPMB).
+
+config UFS_RPMB_CONTROLLER
+	int "UFS controller index used for RPMB"
+	depends on SUPPORT_UFS_RPMB
+	default 0
+	help
+	  Index of the RPMB-owning UFS controller in the UCLASS_UFS device
+	  list. Leave at 0 unless the board has more than one UFS controller.
+
+endmenu
+
+UFS MAKEFILE:
+# SPDX-License-Identifier: GPL-2.0
+#
+# Copyright (C) 2019 Texas Instruments Incorporated - https://www.ti.com
+#
+
+obj-$(CONFIG_UFS) += ufs-uclass.o
+obj-$(CONFIG_UFS_AMD_VERSAL2) += ufs-amd-versal2.o ufshcd-dwc.o
+obj-$(CONFIG_UFS_CADENCE) += cdns-platform.o
+obj-$(CONFIG_UFS_MEDIATEK) += ufs-mediatek.o
+obj-$(CONFIG_UFS_PCI) += ufs-pci.o
+obj-$(CONFIG_UFS_QCOM) += ufs-qcom.o
+obj-$(CONFIG_UFS_RENESAS) += ufs-renesas.o
+obj-$(CONFIG_UFS_RENESAS_GEN5) += ufs-renesas-rcar-gen5.o
+obj-$(CONFIG_UFS_ROCKCHIP) += ufs-rockchip.o
+obj-$(CONFIG_UFS_TI_J721E) += ti-j721e-ufs.o
+obj-$(CONFIG_SUPPORT_UFS_RPMB) += ufs-rpmb.o
+
+HOST API:
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufshcd-dwc.c:21:int ufshcd_dwc_dme_set_attrs(struct ufs_hba *hba,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufshcd-dwc.c:43:static void ufshcd_dwc_program_clk_div(struct ufs_hba *hba, u32 divider_val)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufshcd-dwc.c:54:static int ufshcd_dwc_link_is_up(struct ufs_hba *hba)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufshcd-dwc.c:79:static int ufshcd_dwc_connection_setup(struct ufs_hba *hba)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufshcd-dwc.c:111:int ufshcd_dwc_link_startup_notify(struct ufs_hba *hba,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ti-j721e-ufs.c:66:U_BOOT_DRIVER(ti_j721e_ufs) = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs.h:402:struct ufs_hba;
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs.h:446:int ufshcd_dme_configure_adapt(struct ufs_hba *hba,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs.h:449:int ufshcd_dme_set_attr(struct ufs_hba *hba, u32 attr_sel,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs.h:451:int ufshcd_dme_get_attr(struct ufs_hba *hba, u32 attr_sel,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs.h:453:int ufshcd_dme_enable(struct ufs_hba *hba);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs.h:454:int ufshcd_dme_reset(struct ufs_hba *hba);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs.h:456:static inline int ufshcd_dme_set(struct ufs_hba *hba, u32 attr_sel,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs.h:463:static inline int ufshcd_dme_get(struct ufs_hba *hba,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs.h:469:static inline int ufshcd_dme_peer_get(struct ufs_hba *hba,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs.h:475:static inline int ufshcd_dme_peer_set(struct ufs_hba *hba, u32 attr_sel,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs.h:524:struct ufs_hba_ops {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs.h:525:	int (*init)(struct ufs_hba *hba);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs.h:526:	int (*get_max_pwr_mode)(struct ufs_hba *hba,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs.h:528:	int (*hce_enable_notify)(struct ufs_hba *hba,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs.h:530:	int (*link_startup_notify)(struct ufs_hba *hba,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs.h:532:	int (*phy_initialization)(struct ufs_hba *hba);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs.h:533:	int (*device_reset)(struct ufs_hba *hba);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs.h:671:	 * ufs_hba_variant_ops::init() must do it instead.
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs.h:699:struct ufs_hba {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs.h:702:	struct ufs_hba_ops	*ops;
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs.h:727:static inline int ufshcd_ops_init(struct ufs_hba *hba)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs.h:735:static inline int ufshcd_ops_get_max_pwr_mode(struct ufs_hba *hba,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs.h:744:static inline int ufshcd_ops_hce_enable_notify(struct ufs_hba *hba,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs.h:753:static inline int ufshcd_ops_link_startup_notify(struct ufs_hba *hba,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs.h:762:static inline int ufshcd_ops_phy_initialization(struct ufs_hba *hba)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs.h:770:static inline int ufshcd_vops_device_reset(struct ufs_hba *hba)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs.h:803:static inline void ufshcd_rmwl(struct ufs_hba *hba, u32 mask, u32 val, u32 reg)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs.h:813:int ufshcd_probe(struct udevice *dev, struct ufs_hba_ops *hba_ops);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs.h:815:int ufshcd_read_desc_param(struct ufs_hba *hba, enum desc_idn desc_id,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-rpmb.c:204:	struct ufs_hba *hba = dev_get_uclass_priv(scsi_dev->parent);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-rpmb.c:218:static int ufs_rpmb_read_region_sizes(struct ufs_hba *hba, u16 spec_ver,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-rpmb.c:272:static int ufs_rpmb_build_cid(struct ufs_hba *hba, const u8 *dev_desc,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-rpmb.c:330:	struct ufs_hba *hba = dev_get_uclass_priv(scsi_dev->parent);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufshcd-dwc.h:68:int ufshcd_dwc_link_startup_notify(struct ufs_hba *hba,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufshcd-dwc.h:70:int ufshcd_dwc_dme_set_attrs(struct ufs_hba *hba,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-qcom.c:33:static void ufs_qcom_dev_ref_clk_ctrl(struct ufs_hba *hba, bool enable);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-qcom.c:34:static u32 ufs_qcom_get_core_clk_unipro_max_freq(struct ufs_hba *hba);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-qcom.c:53:static int ufs_qcom_check_hibern8(struct ufs_hba *hba)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-qcom.c:100:static int ufs_qcom_reset(struct ufs_hba *hba)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-qcom.c:138:static void ufs_qcom_advertise_quirks(struct ufs_hba *hba)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-qcom.c:157:static int ufs_qcom_setup_clocks(struct ufs_hba *hba, bool on,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-qcom.c:176:static u32 ufs_qcom_get_hs_gear(struct ufs_hba *hba)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-qcom.c:192:static int ufs_get_max_pwr_mode(struct ufs_hba *hba,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-qcom.c:212:static int ufs_qcom_power_up_sequence(struct ufs_hba *hba)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-qcom.c:266:static void ufs_qcom_enable_hw_clk_gating(struct ufs_hba *hba)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-qcom.c:275:static int ufs_qcom_hce_enable_notify(struct ufs_hba *hba,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-qcom.c:306:static u32 ufs_qcom_get_core_clk_unipro_max_freq(struct ufs_hba *hba)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-qcom.c:356:static int ufs_qcom_set_clk_40ns_cycles(struct ufs_hba *hba,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-qcom.c:418:static int ufs_qcom_set_core_clk_ctrl(struct ufs_hba *hba)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-qcom.c:455:static u32 ufs_qcom_get_local_unipro_ver(struct ufs_hba *hba)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-qcom.c:470:static int ufs_qcom_link_startup_notify(struct ufs_hba *hba,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-qcom.c:498:static void ufs_qcom_dev_ref_clk_ctrl(struct ufs_hba *hba, bool enable)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-qcom.c:548:static int ufs_qcom_init(struct ufs_hba *hba)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-qcom.c:632:static int ufs_qcom_device_reset(struct ufs_hba *hba)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-qcom.c:652:static struct ufs_hba_ops ufs_qcom_hba_ops = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-qcom.c:697:	ret = ufshcd_probe(dev, &ufs_qcom_hba_ops);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-qcom.c:699:		dev_err(dev, "ufshcd_probe() failed, ret:%d\n", ret);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-qcom.c:711:U_BOOT_DRIVER(qcom_ufshcd) = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-qcom.c:713:	.id		= UCLASS_UFS,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/Kconfig:113:	  Index of the RPMB-owning UFS controller in the UCLASS_UFS device
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-uclass.c:65:static inline bool ufshcd_is_hba_active(struct ufs_hba *hba);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-uclass.c:66:static inline void ufshcd_hba_stop(struct ufs_hba *hba);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-uclass.c:67:static int ufshcd_hba_enable(struct ufs_hba *hba);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-uclass.c:72:static int ufshcd_wait_for_register(struct ufs_hba *hba, u32 reg, u32 mask,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-uclass.c:96:static void ufshcd_init_pwr_info(struct ufs_hba *hba)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-uclass.c:111:static void ufshcd_print_pwr_info(struct ufs_hba *hba)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-uclass.c:135:static inline bool ufshcd_ready_for_uic_cmd(struct ufs_hba *hba)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-uclass.c:146:static inline int ufshcd_get_uic_cmd_result(struct ufs_hba *hba)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-uclass.c:155:static inline u32 ufshcd_get_dme_attr_val(struct ufs_hba *hba)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-uclass.c:164:static inline bool ufshcd_is_device_present(struct ufs_hba *hba)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-uclass.c:174:static int ufshcd_send_uic_cmd(struct ufs_hba *hba, struct uic_command *uic_cmd)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-uclass.c:226:int ufshcd_dme_configure_adapt(struct ufs_hba *hba,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-uclass.c:245:int ufshcd_dme_set_attr(struct ufs_hba *hba, u32 attr_sel, u8 attr_set,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-uclass.c:283:int ufshcd_dme_get_attr(struct ufs_hba *hba, u32 attr_sel,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-uclass.c:318:static int ufshcd_disable_tx_lcc(struct ufs_hba *hba, bool peer)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-uclass.c:345:static inline int ufshcd_disable_device_tx_lcc(struct ufs_hba *hba)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-uclass.c:354:static int ufshcd_dme_link_startup(struct ufs_hba *hba)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-uclass.c:368:int ufshcd_dme_enable(struct ufs_hba *hba)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-uclass.c:383:int ufshcd_dme_reset(struct ufs_hba *hba)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-uclass.c:402:static inline void ufshcd_disable_intr_aggr(struct ufs_hba *hba)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-uclass.c:420:static void ufshcd_enable_run_stop_reg(struct ufs_hba *hba)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-uclass.c:431:static void ufshcd_enable_intr(struct ufs_hba *hba, u32 intrs)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-uclass.c:458:static int ufshcd_make_hba_operational(struct ufs_hba *hba)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-uclass.c:505:static int ufshcd_link_startup(struct ufs_hba *hba)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-uclass.c:564:static inline void ufshcd_hba_stop(struct ufs_hba *hba)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-uclass.c:579:static inline bool ufshcd_is_hba_active(struct ufs_hba *hba)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-uclass.c:588:static inline void ufshcd_hba_start(struct ufs_hba *hba)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-uclass.c:596:static int ufshcd_hba_enable(struct ufs_hba *hba)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-uclass.c:656:static void ufshcd_host_memory_configure(struct ufs_hba *hba)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-uclass.c:688:static int ufshcd_memory_alloc(struct ufs_hba *hba)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-uclass.c:718:static inline u32 ufshcd_get_intr_mask(struct ufs_hba *hba)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-uclass.c:742:static inline u32 ufshcd_get_ufs_version(struct ufs_hba *hba)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-uclass.c:750:static inline u8 ufshcd_get_upmcrs(struct ufs_hba *hba)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-uclass.c:785:static void ufshcd_prepare_req_desc_hdr(struct ufs_hba *hba,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-uclass.c:829:static void ufshcd_prepare_utp_query_req_upiu(struct ufs_hba *hba,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-uclass.c:866:static inline void ufshcd_prepare_utp_nop_upiu(struct ufs_hba *hba)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-uclass.c:889:static int ufshcd_comp_devman_upiu(struct ufs_hba *hba,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-uclass.c:912:static int ufshcd_send_command(struct ufs_hba *hba, unsigned int task_tag)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-uclass.c:963:static inline int ufshcd_get_tr_ocs(struct ufs_hba *hba)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-uclass.c:977:static int ufshcd_check_query_response(struct ufs_hba *hba)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-uclass.c:991:static int ufshcd_copy_query_response(struct ufs_hba *hba)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-uclass.c:1027:static int ufshcd_exec_dev_cmd(struct ufs_hba *hba, enum dev_cmd_type cmd_type,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-uclass.c:1074:static inline void ufshcd_init_query(struct ufs_hba *hba,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-uclass.c:1093:static int ufshcd_query_flag(struct ufs_hba *hba, enum query_opcode opcode,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-uclass.c:1145:static int ufshcd_query_flag_retry(struct ufs_hba *hba,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-uclass.c:1180:int ufshcd_query_attr(struct ufs_hba *hba, enum query_opcode opcode,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-uclass.c:1240:int ufshcd_query_attr_retry(struct ufs_hba *hba, enum query_opcode opcode,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-uclass.c:1264:static int __ufshcd_query_descriptor(struct ufs_hba *hba,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-uclass.c:1324:static int ufshcd_query_descriptor_retry(struct ufs_hba *hba, enum query_opcode opcode,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-uclass.c:1344:static int ufshcd_read_desc_length(struct ufs_hba *hba, enum desc_idn desc_id,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-uclass.c:1374:static void ufshcd_init_desc_sizes(struct ufs_hba *hba)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-uclass.c:1418:static int ufshcd_map_desc_id_to_length(struct ufs_hba *hba, enum desc_idn desc_id,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-uclass.c:1461:int ufshcd_read_desc_param(struct ufs_hba *hba, enum desc_idn desc_id,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-uclass.c:1542:static int ufshcd_uic_pwr_ctrl(struct ufs_hba *hba, struct uic_command *cmd)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-uclass.c:1576:static int ufshcd_uic_change_pwr_mode(struct ufs_hba *hba, u8 mode)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-uclass.c:1590:void ufshcd_prepare_utp_scsi_cmd_upiu(struct ufs_hba *hba,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-uclass.c:1617:static inline void prepare_prdt_desc(struct ufs_hba *hba,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-uclass.c:1628:static void prepare_prdt_table(struct ufs_hba *hba, struct scsi_cmd *pccb)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-uclass.c:1665:static void ufs_scsi_copy_sense(struct ufs_hba *hba, struct scsi_cmd *pccb)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-uclass.c:1678:	struct ufs_hba *hba = dev_get_uclass_priv(scsi_dev->parent);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-uclass.c:1733:static inline int ufshcd_read_desc(struct ufs_hba *hba, enum desc_idn desc_id,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-uclass.c:1739:static int ufshcd_read_device_desc(struct ufs_hba *hba, u8 *buf, u32 size)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-uclass.c:1748:static int ufshcd_read_string_desc(struct ufs_hba *hba, int desc_index,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-uclass.c:1814:static int ufs_get_device_desc(struct ufs_hba *hba,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-uclass.c:1895:enum ufs_ref_clk_freq ufshcd_parse_dev_ref_clk_freq(struct ufs_hba *hba, struct clk *refclk)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-uclass.c:1903:static int ufshcd_set_dev_ref_clk(struct ufs_hba *hba)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-uclass.c:1955:static int ufshcd_get_max_pwr_mode(struct ufs_hba *hba)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-uclass.c:2017:static int ufshcd_change_power_mode(struct ufs_hba *hba,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-uclass.c:2083:static int ufshcd_verify_dev_init(struct ufs_hba *hba)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-uclass.c:2106:static int ufshcd_complete_dev_init(struct ufs_hba *hba)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-uclass.c:2140:static void ufshcd_def_desc_sizes(struct ufs_hba *hba)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-uclass.c:2151:static int ufs_start(struct ufs_hba *hba)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-uclass.c:2201:int ufshcd_probe(struct udevice *ufs_dev, struct ufs_hba_ops *hba_ops)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-uclass.c:2203:	struct ufs_hba *hba = dev_get_uclass_priv(ufs_dev);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-uclass.c:2303:	struct ufs_hba *hba = dev_get_uclass_priv(scsi_dev->parent);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-uclass.c:2330:	return uclass_get_device(UCLASS_UFS, index, &dev);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-uclass.c:2339:		ret = uclass_get_device(UCLASS_UFS, i, &dev);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-uclass.c:2347:U_BOOT_DRIVER(ufs_scsi) = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-uclass.c:2359:	.id			= UCLASS_UFS,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-uclass.c:2362:	.per_device_auto	= sizeof(struct ufs_hba),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-qcom.h:111:ufs_qcom_get_controller_revision(struct ufs_hba *hba,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-qcom.h:132:	struct ufs_hba *hba;
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-renesas.c:25:static void ufs_renesas_poll(struct ufs_hba *hba, u32 reg, u32 expected, u32 mask)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-renesas.c:38:static u32 ufs_renesas_read(struct ufs_hba *hba, u32 reg)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-renesas.c:43:static void ufs_renesas_write(struct ufs_hba *hba, u32 reg, u32 value)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-renesas.c:48:static void ufs_renesas_write_d0_d4(struct ufs_hba *hba, u32 data_d0, u32 data_d4)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-renesas.c:54:static void ufs_renesas_write_800_80c_poll(struct ufs_hba *hba, u32 addr,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-renesas.c:63:static void ufs_renesas_write_804_80c_poll(struct ufs_hba *hba, u32 addr, u32 data_804)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-renesas.c:71:static void ufs_renesas_write_828_82c_poll(struct ufs_hba *hba, u32 data_828)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-renesas.c:79:static void ufs_renesas_write_phy(struct ufs_hba *hba, u32 addr16, u32 data16)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-renesas.c:91:static void ufs_renesas_set_phy(struct ufs_hba *hba, u32 addr16, u32 data16)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-renesas.c:113:static void ufs_renesas_indirect_write(struct ufs_hba *hba, u32 gpio, u32 addr,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-renesas.c:122:static void ufs_renesas_indirect_poll(struct ufs_hba *hba, u32 gpio, u32 addr,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-renesas.c:132:static void ufs_renesas_init_step1_to_3(struct ufs_hba *hba)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-renesas.c:149:static void ufs_renesas_init_step4_to_6(struct ufs_hba *hba)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-renesas.c:162:static u32 ufs_renesas_init_disable_timer(struct ufs_hba *hba)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-renesas.c:179:static void ufs_renesas_init_enable_timer(struct ufs_hba *hba, u32 timer_val)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-renesas.c:186:static void ufs_renesas_write_phy_10ad_10af(struct ufs_hba *hba,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-renesas.c:196:static void ufs_renesas_init_compensation_and_slicers(struct ufs_hba *hba)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-renesas.c:204:static void ufs_renesas_pre_init(struct ufs_hba *hba)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-renesas.c:280:static int ufs_renesas_hce_enable_notify(struct ufs_hba *hba,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-renesas.c:296:static int ufs_renesas_init(struct ufs_hba *hba)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-renesas.c:303:static struct ufs_hba_ops ufs_renesas_vops = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-renesas.c:321:	err = ufshcd_probe(dev, &ufs_renesas_vops);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-renesas.c:323:		dev_err(dev, "ufshcd_probe() failed %d\n", err);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-renesas.c:324:		goto err_ufshcd_probe;
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-renesas.c:329:err_ufshcd_probe:
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-renesas.c:351:U_BOOT_DRIVER(ufs_renesas) = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-renesas.c:353:	.id		= UCLASS_UFS,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-rockchip.h:70:	struct ufs_hba *hba;
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-mediatek.c:27:static void ufs_mtk_advertise_quirks(struct ufs_hba *hba)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-mediatek.c:34:static int ufs_mtk_hce_enable_notify(struct ufs_hba *hba,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-mediatek.c:64:static int ufs_mtk_unipro_set_lpm(struct ufs_hba *hba, bool lpm)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-mediatek.c:84:static int ufs_mtk_pre_link(struct ufs_hba *hba)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-mediatek.c:118:static void ufs_mtk_cfg_unipro_cg(struct ufs_hba *hba, bool enable)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-mediatek.c:154:static void ufs_mtk_post_link(struct ufs_hba *hba)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-mediatek.c:160:static int ufs_mtk_link_startup_notify(struct ufs_hba *hba,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-mediatek.c:180:static int ufs_mtk_bind_mphy(struct ufs_hba *hba)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-mediatek.c:197:static void ufs_mtk_init_reset_control(struct ufs_hba *hba,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-mediatek.c:209:static void ufs_mtk_init_reset(struct ufs_hba *hba)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-mediatek.c:221:static void ufs_mtk_get_hw_ip_version(struct ufs_hba *hba)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-mediatek.c:239:static int ufs_mtk_setup_ref_clk(struct ufs_hba *hba, bool on)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-mediatek.c:305:static int ufs_mtk_init(struct ufs_hba *hba)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-mediatek.c:351:static int ufs_mtk_device_reset(struct ufs_hba *hba)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-mediatek.c:376:static struct ufs_hba_ops ufs_mtk_hba_ops = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-mediatek.c:387:	ret = ufshcd_probe(dev, &ufs_mtk_hba_ops);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-mediatek.c:389:		dev_err(dev, "ufshcd_probe() failed, ret:%d\n", ret);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-mediatek.c:403:U_BOOT_DRIVER(mediatek_ufshci) = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-mediatek.c:405:	.id		= UCLASS_UFS,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-pci.c:17:	err = ufshcd_probe(dev, NULL);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-pci.c:24:U_BOOT_DRIVER(ufs_pci) = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-pci.c:26:	.id	= UCLASS_UFS,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/cdns-platform.c:21:static int cdns_ufs_link_startup_notify(struct ufs_hba *hba,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/cdns-platform.c:37:static int cdns_ufs_set_hclkdiv(struct ufs_hba *hba)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/cdns-platform.c:63:static int cdns_ufs_hce_enable_notify(struct ufs_hba *hba,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/cdns-platform.c:76:static int cdns_ufs_init(struct ufs_hba *hba)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/cdns-platform.c:88:static struct ufs_hba_ops cdns_pltfm_hba_ops = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/cdns-platform.c:96:	int err = ufshcd_probe(dev, &cdns_pltfm_hba_ops);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/cdns-platform.c:98:		dev_err(dev, "ufshcd_probe() failed %d\n", err);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/cdns-platform.c:110:U_BOOT_DRIVER(cdns_ufs_pltfm) = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/cdns-platform.c:112:	.id		= UCLASS_UFS,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-amd-versal2.c:33:	struct ufs_hba *hba;
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-amd-versal2.c:44:static int ufs_versal2_phy_reg_write(struct ufs_hba *hba, u32 addr, u32 val)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-amd-versal2.c:63:static int ufs_versal2_phy_reg_read(struct ufs_hba *hba, u32 addr, u32 *val)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-amd-versal2.c:95:static int ufs_versal2_enable_phy(struct ufs_hba *hba)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-amd-versal2.c:156:static int ufs_versal2_setup_phy(struct ufs_hba *hba)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-amd-versal2.c:223:static int ufs_versal2_phy_init(struct ufs_hba *hba)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-amd-versal2.c:270:static int ufs_versal2_init(struct ufs_hba *hba)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-amd-versal2.c:342:static int ufs_versal2_hce_enable_notify(struct ufs_hba *hba,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-amd-versal2.c:356:static int ufs_versal2_link_startup_notify(struct ufs_hba *hba,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-amd-versal2.c:381:static int ufs_versal2_phy_ratesel(struct ufs_hba *hba, u32 activelanes, u32 rx_req)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-amd-versal2.c:424:static int ufs_get_max_pwr_mode(struct ufs_hba *hba,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-amd-versal2.c:488:static struct ufs_hba_ops ufs_versal2_hba_ops = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-amd-versal2.c:500:	ret = ufshcd_probe(dev, &ufs_versal2_hba_ops);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-amd-versal2.c:502:		dev_err(dev, "ufshcd_probe() failed %d\n", ret);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-amd-versal2.c:514:U_BOOT_DRIVER(ufs_versal2_pltfm) = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-amd-versal2.c:516:	.id		= UCLASS_UFS,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-renesas-rcar-gen5.c:27:static void ufs_dme_command(struct ufs_hba *hba, u32 cmd,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-renesas-rcar-gen5.c:36:static int ufs_renesas_pre_init(struct ufs_hba *hba)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-renesas-rcar-gen5.c:148:static int ufs_renesas_init(struct ufs_hba *hba)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-renesas-rcar-gen5.c:155:static int ufs_renesas_hce_enable_notify(struct ufs_hba *hba,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-renesas-rcar-gen5.c:175:static int ufs_renesas_link_startup_notify(struct ufs_hba *hba,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-renesas-rcar-gen5.c:184:static int ufs_renesas_get_max_pwr_mode(struct ufs_hba *hba,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-renesas-rcar-gen5.c:201:static struct ufs_hba_ops ufs_renesas_vops = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-renesas-rcar-gen5.c:232:	ret = ufshcd_probe(dev, &ufs_renesas_vops);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-renesas-rcar-gen5.c:234:		dev_err(dev, "ufshcd_probe() failed %d\n", ret);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-renesas-rcar-gen5.c:235:		goto err_ufshcd_probe;
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-renesas-rcar-gen5.c:240:err_ufshcd_probe:
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-renesas-rcar-gen5.c:266:U_BOOT_DRIVER(ufs_renesas_gen5) = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-renesas-rcar-gen5.c:268:	.id		= UCLASS_UFS,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-mediatek.h:151:	struct ufs_hba *hba;
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-mediatek.h:161:	struct ufs_hba *hba;
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-rockchip.c:29:static int ufs_rockchip_hce_enable_notify(struct ufs_hba *hba,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-rockchip.c:49:static void ufs_rockchip_rk3576_phy_parameter_init(struct ufs_hba *hba)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-rockchip.c:81:static int ufs_rockchip_rk3576_phy_init(struct ufs_hba *hba)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-rockchip.c:123:static int ufs_rockchip_common_init(struct ufs_hba *hba)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-rockchip.c:176:static int ufs_rockchip_device_reset(struct ufs_hba *hba)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-rockchip.c:189:static int ufs_rockchip_rk3576_init(struct ufs_hba *hba)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-rockchip.c:202:static struct ufs_hba_ops ufs_hba_rk3576_vops = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-rockchip.c:210:	{ .compatible = "rockchip,rk3576-ufshc", .data = (ulong)&ufs_hba_rk3576_vops},
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-rockchip.c:216:	struct ufs_hba_ops *ops = (struct ufs_hba_ops *)dev_get_driver_data(dev);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-rockchip.c:219:	err = ufshcd_probe(dev, ops);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-rockchip.c:226:U_BOOT_DRIVER(rockchip_ufs) = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-rockchip.c:228:	.id		= UCLASS_UFS,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/include/extension_board.h:84:	U_BOOT_DRIVER(_name) = { \
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/include/dm/device.h:85: * nothing if set on a U_BOOT_DRIVER() definition. Apply it with
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/include/dm/device.h:396: * U_BOOT_DRIVER() - Declare a new U-Boot driver
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/include/dm/device.h:399:#define U_BOOT_DRIVER(__name)						\
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/include/dm/device.h:406: * Before this is used, an extern U_BOOT_DRIVER() must have been
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/include/dm/device.h:420: * build time. Before this is used, an extern U_BOOT_DRIVER() must have been
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/include/dm/device.h:427: *   extern U_BOOT_DRIVER(sandbox_fixed_clock);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/include/dm/device.h:454: * macro can be only be used once in a driver. Put it within the U_BOOT_DRIVER()
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/include/dm/device.h:457: *   U_BOOT_DRIVER(cpu) = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/include/dm/device.h:476: * Put it within the U_BOOT_DRIVER() declaration, e.g.::
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/include/dm/device.h:478: *   U_BOOT_DRIVER(cpu) = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/include/dm/uclass.h:324: * the driver name - as used in U_BOOT_DRIVER(name).
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/include/dm/device-internal.h:38: * extern U_BOOT_DRIVER(sandbox_fixed_clock);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/include/dm/uclass-id.h:154:	UCLASS_UFS,		/* Universal Flash Storage */
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/include/dwmmc.h:294: * Inside U_BOOT_DRIVER():
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/include/sdhci.h:472: * Inside U_BOOT_DRIVER():
+
+SCSI KCONFIG:
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/scsi/Kconfig:1:config SCSI
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/scsi/Makefile:7:obj-$(CONFIG_SCSI) += scsi.o scsi-uclass.o
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/scsi/Makefile:8:ifdef CONFIG_SCSI
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/scsi/Makefile:17:obj-$(CONFIG_SCSI) += scsi.o scsi-uclass.o
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/scsi/Makefile:20:obj-$(CONFIG_SCSI) += scsi.o scsi-uclass.o
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ata/Kconfig:30:config SCSI_AHCI
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ata/Makefile:9:obj-$(CONFIG_SCSI_AHCI) += ahci.o
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/scsi/Kconfig:1:config SCSI
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/scsi/Makefile:7:obj-$(CONFIG_SCSI) += scsi.o scsi-uclass.o
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/scsi/Makefile:8:ifdef CONFIG_SCSI
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/scsi/Makefile:17:obj-$(CONFIG_SCSI) += scsi.o scsi-uclass.o
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/scsi/Makefile:20:obj-$(CONFIG_SCSI) += scsi.o scsi-uclass.o
+
+EXISTING PLATFORM DRIVERS:
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ti-j721e-ufs.c:17:static int ti_j721e_ufs_probe(struct udevice *dev)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ti-j721e-ufs.c:70:	.probe			= ti_j721e_ufs_probe,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs.h:524:struct ufs_hba_ops {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs.h:702:	struct ufs_hba_ops	*ops;
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs.h:813:int ufshcd_probe(struct udevice *dev, struct ufs_hba_ops *hba_ops);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-qcom.c:652:static struct ufs_hba_ops ufs_qcom_hba_ops = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-qcom.c:660:static int ufs_qcom_probe(struct udevice *dev)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-qcom.c:697:	ret = ufshcd_probe(dev, &ufs_qcom_hba_ops);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-qcom.c:699:		dev_err(dev, "ufshcd_probe() failed, ret:%d\n", ret);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-qcom.c:715:	.probe		= ufs_qcom_probe,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-uclass.c:2201:int ufshcd_probe(struct udevice *ufs_dev, struct ufs_hba_ops *hba_ops)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-uclass.c:2326:int ufs_probe_dev(int index)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-uclass.c:2333:int ufs_probe(void)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-renesas.c:303:static struct ufs_hba_ops ufs_renesas_vops = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-renesas.c:308:static int ufs_renesas_pltfm_probe(struct udevice *dev)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-renesas.c:321:	err = ufshcd_probe(dev, &ufs_renesas_vops);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-renesas.c:323:		dev_err(dev, "ufshcd_probe() failed %d\n", err);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-renesas.c:324:		goto err_ufshcd_probe;
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-renesas.c:329:err_ufshcd_probe:
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-renesas.c:355:	.probe		= ufs_renesas_pltfm_probe,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-mediatek.c:376:static struct ufs_hba_ops ufs_mtk_hba_ops = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-mediatek.c:383:static int ufs_mtk_probe(struct udevice *dev)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-mediatek.c:387:	ret = ufshcd_probe(dev, &ufs_mtk_hba_ops);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-mediatek.c:389:		dev_err(dev, "ufshcd_probe() failed, ret:%d\n", ret);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-mediatek.c:407:	.probe		= ufs_mtk_probe,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-pci.c:13:static int ufs_pci_probe(struct udevice *dev)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-pci.c:17:	err = ufshcd_probe(dev, NULL);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-pci.c:27:	.probe	= ufs_pci_probe,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/cdns-platform.c:88:static struct ufs_hba_ops cdns_pltfm_hba_ops = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/cdns-platform.c:94:static int cdns_ufs_pltfm_probe(struct udevice *dev)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/cdns-platform.c:96:	int err = ufshcd_probe(dev, &cdns_pltfm_hba_ops);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/cdns-platform.c:98:		dev_err(dev, "ufshcd_probe() failed %d\n", err);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/cdns-platform.c:114:	.probe		= cdns_ufs_pltfm_probe,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-amd-versal2.c:488:static struct ufs_hba_ops ufs_versal2_hba_ops = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-amd-versal2.c:495:static int ufs_versal2_probe(struct udevice *dev)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-amd-versal2.c:500:	ret = ufshcd_probe(dev, &ufs_versal2_hba_ops);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-amd-versal2.c:502:		dev_err(dev, "ufshcd_probe() failed %d\n", ret);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-amd-versal2.c:518:	.probe		= ufs_versal2_probe,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-renesas-rcar-gen5.c:201:static struct ufs_hba_ops ufs_renesas_vops = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-renesas-rcar-gen5.c:208:static int ufs_renesas_pltfm_probe(struct udevice *dev)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-renesas-rcar-gen5.c:232:	ret = ufshcd_probe(dev, &ufs_renesas_vops);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-renesas-rcar-gen5.c:234:		dev_err(dev, "ufshcd_probe() failed %d\n", ret);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-renesas-rcar-gen5.c:235:		goto err_ufshcd_probe;
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-renesas-rcar-gen5.c:240:err_ufshcd_probe:
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-renesas-rcar-gen5.c:270:	.probe		= ufs_renesas_pltfm_probe,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-rockchip.c:202:static struct ufs_hba_ops ufs_hba_rk3576_vops = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-rockchip.c:214:static int ufs_rockchip_probe(struct udevice *dev)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-rockchip.c:216:	struct ufs_hba_ops *ops = (struct ufs_hba_ops *)dev_get_driver_data(dev);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-rockchip.c:219:	err = ufshcd_probe(dev, ops);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/drivers/ufs/ufs-rockchip.c:230:	.probe		= ufs_rockchip_probe,

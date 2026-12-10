@@ -1,0 +1,56 @@
+++ resume-husky-ufs-integration-v2.sh:277: [[ /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/tools/husky-ufs-workbench/resume-husky-ufs-integration-v2.sh == /home/builder/husky\-ufs\-online\-20261210T081133Z/sources/uboot/tools/husky\-ufs\-workbench/menu\.sh ]]
++ menu.sh:70: log 'Central menu starting.'
+++ resume-husky-ufs-integration-v2.sh:57: date -u +%FT%TZ
++ resume-husky-ufs-integration-v2.sh:57: printf '[%s] %s\n' 2026-12-10T10:00:25Z 'Central menu starting.'
+[2026-12-10T10:00:25Z] Central menu starting.
++ menu.sh:71: log 'V2 action library: /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/tools/husky-ufs-workbench/resume-husky-ufs-integration-v2.sh'
+++ resume-husky-ufs-integration-v2.sh:57: date -u +%FT%TZ
++ resume-husky-ufs-integration-v2.sh:57: printf '[%s] %s\n' 2026-12-10T10:00:25Z 'V2 action library: /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/tools/husky-ufs-workbench/resume-husky-ufs-integration-v2.sh'
+[2026-12-10T10:00:25Z] V2 action library: /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/tools/husky-ufs-workbench/resume-husky-ufs-integration-v2.sh
++ menu.sh:72: log 'V3 UFS test action: /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/tools/husky-ufs-workbench/resume-husky-ufs-integration-v3.sh'
+++ resume-husky-ufs-integration-v2.sh:57: date -u +%FT%TZ
++ resume-husky-ufs-integration-v2.sh:57: printf '[%s] %s\n' 2026-12-10T10:00:25Z 'V3 UFS test action: /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/tools/husky-ufs-workbench/resume-husky-ufs-integration-v3.sh'
+[2026-12-10T10:00:25Z] V3 UFS test action: /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/tools/husky-ufs-workbench/resume-husky-ufs-integration-v3.sh
++ menu.sh:73: menu
++ menu.sh:18: true
++ menu.sh:19: cat
+
+HUSKY UFS / U-BOOT WORKBENCH
+Central menu - menu.sh
+
+VERSIONED SCRIPTS
+  [0] Original - Initial U-Boot sandbox build workflow
+  [1] V1       - Preserved copy of the original build script
+  [2] V2       - Integration audit and action library checks
+
+INTEGRATION ACTIONS
+  [3] Source audit       - U-Boot / Husky / Zuma UFS implementation
+  [4] Hardware audit     - GS301 clocks, reset, PHY, power and pinctrl
+  [5] UFS audit          - Read-only discovery and LU enumeration
+  [6] Boot audit         - Boot-LU semantics and boot-flow readiness
+  [7] Build validation   - Run the original sandbox build workflow
+  [8] Reports            - View timestamped reports and session logs
+  [9] Version checks     - Syntax, hashes and V1 identity check
+  [10] UFS repository tests - V3 test discovery and safe execution
+
+  [11] Omarchy boot tests - inspect local Omarchy boot test runner
+  [Q] Quit
+
+V2 contains reusable actions; it no longer owns the menu.
+V3 is a standalone UFS test action.
+No physical-device writes, flashing or rebooting are performed.
++ menu.sh:47: printf '\nSelect an action (0-10, Q): '
+
+Select an action (0-10, Q): + menu.sh:48: IFS=
++ menu.sh:48: read -r choice
++ menu.sh:49: choice=q
++ menu.sh:51: case "$choice" in
++ menu.sh:64: log 'User selected Quit.'
+++ resume-husky-ufs-integration-v2.sh:57: date -u +%FT%TZ
++ resume-husky-ufs-integration-v2.sh:57: printf '[%s] %s\n' 2026-12-10T10:00:25Z 'User selected Quit.'
+[2026-12-10T10:00:25Z] User selected Quit.
++ menu.sh:64: break
++ menu.sh:74: log 'Central menu exited.'
+++ resume-husky-ufs-integration-v2.sh:57: date -u +%FT%TZ
++ resume-husky-ufs-integration-v2.sh:57: printf '[%s] %s\n' 2026-12-10T10:00:25Z 'Central menu exited.'
+[2026-12-10T10:00:25Z] Central menu exited.

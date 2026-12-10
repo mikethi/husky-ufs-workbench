@@ -1,0 +1,242 @@
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/ufs/host/ufs-qcom.c:1302:static u32 ufs_qcom_get_ufs_hci_version(struct ufs_hba *hba)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/ufs/host/ufs-qcom.c:2923:	.get_ufs_hci_version	= ufs_qcom_get_ufs_hci_version,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/ufs/host/ufs-rockchip.h:69:	void __iomem *ufs_phy_ctrl;
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/ufs/host/ufs-mediatek.c:954:static u32 ufs_mtk_get_ufs_hci_version(struct ufs_hba *hba)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/ufs/host/ufs-mediatek.c:2334:	.get_ufs_hci_version = ufs_mtk_get_ufs_hci_version,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/ufs/host/ufs-amd-versal2.c:349:	ret = zynqmp_pm_get_ufs_calibration_values(&cal);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/ufs/host/ufs-exynos.c:431:			TX_LINERESET_N(exynos_ufs_calc_time_cntr(ufs, 200000)));
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/ufs/host/ufs-exynos.c:665:static void exynos_ufs_calc_pwm_clk_div(struct exynos_ufs *ufs)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/ufs/host/ufs-exynos.c:696:long exynos_ufs_calc_time_cntr(struct exynos_ufs *ufs, long period)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/ufs/host/ufs-exynos.c:711:	struct ufs_phy_time_cfg *t_cfg = &ufs->t_cfg;
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/ufs/host/ufs-exynos.c:717:		exynos_ufs_calc_time_cntr(ufs, attr->tx_dif_p_nsec);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/ufs/host/ufs-exynos.c:719:		exynos_ufs_calc_time_cntr(ufs, attr->tx_dif_n_nsec);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/ufs/host/ufs-exynos.c:721:		exynos_ufs_calc_time_cntr(ufs, attr->tx_high_z_cnt_nsec);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/ufs/host/ufs-exynos.c:723:		exynos_ufs_calc_time_cntr(ufs, attr->tx_base_unit_nsec);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/ufs/host/ufs-exynos.c:725:		exynos_ufs_calc_time_cntr(ufs, attr->tx_gran_unit_nsec);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/ufs/host/ufs-exynos.c:727:		exynos_ufs_calc_time_cntr(ufs, attr->tx_sleep_cnt);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/ufs/host/ufs-exynos.c:730:		exynos_ufs_calc_time_cntr(ufs, attr->rx_dif_p_nsec);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/ufs/host/ufs-exynos.c:732:		exynos_ufs_calc_time_cntr(ufs, attr->rx_hibern8_wait_nsec);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/ufs/host/ufs-exynos.c:734:		exynos_ufs_calc_time_cntr(ufs, attr->rx_base_unit_nsec);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/ufs/host/ufs-exynos.c:736:		exynos_ufs_calc_time_cntr(ufs, attr->rx_gran_unit_nsec);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/ufs/host/ufs-exynos.c:738:		exynos_ufs_calc_time_cntr(ufs, attr->rx_sleep_cnt);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/ufs/host/ufs-exynos.c:740:		exynos_ufs_calc_time_cntr(ufs, attr->rx_stall_cnt);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/ufs/host/ufs-exynos.c:746:	struct ufs_phy_time_cfg *t_cfg = &ufs->t_cfg;
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/ufs/host/ufs-exynos.c:932:	mask = exynos_ufs_calc_time_cntr(ufs, sync_len);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/ufs/host/ufs-exynos.c:1076:static int exynos_ufs_phy_init(struct exynos_ufs *ufs)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/ufs/host/ufs-exynos.c:1218:	ret = exynos_ufs_phy_init(ufs);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/ufs/host/ufs-exynos.c:1240:	val = exynos_ufs_calc_time_cntr(ufs, IATOVAL_NSEC / CNTR_DIV_VAL);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/ufs/host/ufs-exynos.c:1796:		exynos_ufs_calc_pwm_clk_div(ufs);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/ufs/host/ufs-exynos.h:198:struct ufs_phy_time_cfg {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/ufs/host/ufs-exynos.h:231:	struct ufs_phy_time_cfg t_cfg;
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/ufs/host/ufs-exynos.h:274:long exynos_ufs_calc_time_cntr(struct exynos_ufs *, long);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/ufs/host/ufs-rockchip.c:155:	host->ufs_phy_ctrl = devm_platform_ioremap_resource_byname(pdev, "mphy_grf");
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/ufs/host/ufs-rockchip.c:156:	if (IS_ERR(host->ufs_phy_ctrl))
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/ufs/host/ufs-rockchip.c:157:		return dev_err_probe(dev, PTR_ERR(host->ufs_phy_ctrl),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/ufs/core/ufshcd.c:825:		ufshci_ver = ufshcd_vops_get_ufs_hci_version(hba);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/ufs/core/ufshcd-priv.h:138:static inline u32 ufshcd_vops_get_ufs_hci_version(struct ufs_hba *hba)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/ufs/core/ufshcd-priv.h:140:	if (hba->vops && hba->vops->get_ufs_hci_version)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/ufs/core/ufshcd-priv.h:141:		return hba->vops->get_ufs_hci_version(hba);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/qualcomm/phy-qcom-qmp-ufs.c:2086:static int qmp_ufs_phy_calibrate(struct phy *phy)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/qualcomm/phy-qcom-qmp-ufs.c:2155:static int qmp_ufs_phy_init(struct phy *phy)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/qualcomm/phy-qcom-qmp-ufs.c:2184:static const struct phy_ops qcom_qmp_ufs_phy_ops = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/qualcomm/phy-qcom-qmp-ufs.c:2185:	.init		= qmp_ufs_phy_init,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/qualcomm/phy-qcom-qmp-ufs.c:2188:	.calibrate	= qmp_ufs_phy_calibrate,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/qualcomm/phy-qcom-qmp-ufs.c:2376:	qmp->phy = devm_phy_create(dev, np, &qcom_qmp_ufs_phy_ops);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-gs101-ufs.c:30:static const struct samsung_ufs_phy_cfg tensor_gs101_pre_init_cfg[] = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-gs101-ufs.c:102:static const struct samsung_ufs_phy_cfg tensor_gs201_pre_init_cfg[] = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-gs101-ufs.c:172:static const struct samsung_ufs_phy_cfg tensor_gs101_pre_pwr_hs_config[] = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-gs101-ufs.c:179:static const struct samsung_ufs_phy_cfg tensor_gs101_post_pwr_hs_config[] = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-gs101-ufs.c:186:static const struct samsung_ufs_phy_cfg tensor_gs101_post_h8_enter[] = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-gs101-ufs.c:197:static const struct samsung_ufs_phy_cfg tensor_gs101_pre_h8_exit[] = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-gs101-ufs.c:208:static const struct samsung_ufs_phy_cfg *tensor_gs101_ufs_phy_cfgs[CFG_TAG_MAX] = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-gs101-ufs.c:214:static const struct samsung_ufs_phy_cfg *tensor_gs101_hibern8_cfgs[] = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-gs101-ufs.c:219:static const char * const tensor_gs101_ufs_phy_clks[] = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-gs101-ufs.c:225:	struct samsung_ufs_phy *ufs_phy = get_samsung_ufs_phy(phy);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-gs101-ufs.c:234:	err = readl_poll_timeout(ufs_phy->reg_pma + off,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-gs101-ufs.c:239:		dev_err(ufs_phy->dev,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-gs101-ufs.c:250:	struct samsung_ufs_phy *ufs_phy = get_samsung_ufs_phy(phy);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-gs101-ufs.c:256:		val = readl(ufs_phy->reg_pma +
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-gs101-ufs.c:264:		writel(LN0_OVRD_RX_CDR_EN, ufs_phy->reg_pma +
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-gs101-ufs.c:267:		       ufs_phy->reg_pma + PHY_PMA_TRSV_ADDR(TRSV_REG222, lane));
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-gs101-ufs.c:269:	dev_err(ufs_phy->dev, "failed to get cdr lock\n");
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-gs101-ufs.c:273:const struct samsung_ufs_phy_drvdata tensor_gs101_ufs_phy = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-gs101-ufs.c:274:	.cfgs = tensor_gs101_ufs_phy_cfgs,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-gs101-ufs.c:281:	.clk_list = tensor_gs101_ufs_phy_clks,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-gs101-ufs.c:282:	.num_clks = ARRAY_SIZE(tensor_gs101_ufs_phy_clks),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-gs101-ufs.c:287:static const struct samsung_ufs_phy_cfg *tensor_gs201_ufs_phy_cfgs[CFG_TAG_MAX] = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-gs101-ufs.c:293:const struct samsung_ufs_phy_drvdata tensor_gs201_ufs_phy = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-gs101-ufs.c:294:	.cfgs = tensor_gs201_ufs_phy_cfgs,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-gs101-ufs.c:301:	.clk_list = tensor_gs101_ufs_phy_clks,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-gs101-ufs.c:302:	.num_clks = ARRAY_SIZE(tensor_gs101_ufs_phy_clks),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.h:107:struct samsung_ufs_phy_cfg {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.h:115:struct samsung_ufs_phy_pmu_isol {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.h:121:struct samsung_ufs_phy_drvdata {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.h:122:	const struct samsung_ufs_phy_cfg **cfgs;
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.h:123:	const struct samsung_ufs_phy_cfg **cfgs_hibern8;
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.h:124:	struct samsung_ufs_phy_pmu_isol isol;
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.h:133:struct samsung_ufs_phy {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.h:138:	const struct samsung_ufs_phy_drvdata *drvdata;
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.h:139:	const struct samsung_ufs_phy_cfg * const *cfgs;
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.h:140:	const struct samsung_ufs_phy_cfg * const *cfgs_hibern8;
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.h:141:	struct samsung_ufs_phy_pmu_isol isol;
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.h:143:	int ufs_phy_state;
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.h:147:static inline struct samsung_ufs_phy *get_samsung_ufs_phy(struct phy *phy)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.h:149:	return (struct samsung_ufs_phy *)phy_get_drvdata(phy);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.h:152:static inline int samsung_ufs_phy_ctrl_isol(struct samsung_ufs_phy *phy, u32 isol)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.h:158:int samsung_ufs_phy_wait_for_lock_acq(struct phy *phy, u8 lane);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.h:159:int exynosautov920_ufs_phy_wait_cdr_lock(struct phy *phy, u8 lane);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.h:160:void samsung_ufs_phy_config(struct samsung_ufs_phy *phy,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.h:161:			    const struct samsung_ufs_phy_cfg *cfg, u8 lane);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.h:163:extern const struct samsung_ufs_phy_drvdata exynos7_ufs_phy;
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.h:164:extern const struct samsung_ufs_phy_drvdata exynosautov9_ufs_phy;
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.h:165:extern const struct samsung_ufs_phy_drvdata exynosautov920_ufs_phy;
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.h:166:extern const struct samsung_ufs_phy_drvdata fsd_ufs_phy;
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.h:167:extern const struct samsung_ufs_phy_drvdata tensor_gs101_ufs_phy;
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.h:168:extern const struct samsung_ufs_phy_drvdata tensor_gs201_ufs_phy;
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.h:169:extern const struct samsung_ufs_phy_drvdata tensor_zumapro_ufs_phy;
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-zumapro-ufs.c:19:static const struct samsung_ufs_phy_cfg zumapro_pre_init[] = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-zumapro-ufs.c:60:static const struct samsung_ufs_phy_cfg zumapro_post_h8_enter[] = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-zumapro-ufs.c:70:static const struct samsung_ufs_phy_cfg zumapro_pre_h8_exit[] = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-zumapro-ufs.c:80:static const struct samsung_ufs_phy_cfg *zumapro_cfgs[CFG_TAG_MAX] = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-zumapro-ufs.c:84:static const struct samsung_ufs_phy_cfg *zumapro_hibern8_cfgs[] = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-zumapro-ufs.c:93:	struct samsung_ufs_phy *ufs_phy = get_samsung_ufs_phy(phy);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-zumapro-ufs.c:98:	ret = readl_poll_timeout(ufs_phy->reg_pma + offset, val, val & BIT(0),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-zumapro-ufs.c:101:		dev_err(ufs_phy->dev, "lane %u calibration timed out\n", lane);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-zumapro-ufs.c:106:const struct samsung_ufs_phy_drvdata tensor_zumapro_ufs_phy = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.c:31:void samsung_ufs_phy_config(struct samsung_ufs_phy *phy,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.c:32:			    const struct samsung_ufs_phy_cfg *cfg,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.c:54:int samsung_ufs_phy_wait_for_lock_acq(struct phy *phy, u8 lane)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.c:56:	struct samsung_ufs_phy *ufs_phy = get_samsung_ufs_phy(phy);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.c:63:			ufs_phy->reg_pma + PHY_APB_ADDR(PHY_PLL_LOCK_STATUS),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.c:66:		dev_err(ufs_phy->dev,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.c:72:			ufs_phy->reg_pma +
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.c:73:			PHY_APB_ADDR(ufs_phy->drvdata->cdr_lock_status_offset),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.c:76:		dev_err(ufs_phy->dev,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.c:82:static int samsung_ufs_phy_calibrate(struct phy *phy)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.c:84:	struct samsung_ufs_phy *ufs_phy = get_samsung_ufs_phy(phy);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.c:85:	const struct samsung_ufs_phy_cfg * const *cfgs = ufs_phy->cfgs;
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.c:86:	const struct samsung_ufs_phy_cfg *cfg;
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.c:90:	if (unlikely(ufs_phy->ufs_phy_state < CFG_PRE_INIT ||
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.c:91:		     ufs_phy->ufs_phy_state >= CFG_TAG_MAX)) {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.c:92:		dev_err(ufs_phy->dev, "invalid phy config index %d\n", ufs_phy->ufs_phy_state);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.c:96:	cfg = cfgs[ufs_phy->ufs_phy_state];
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.c:101:		for_each_phy_lane(ufs_phy, i) {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.c:102:			samsung_ufs_phy_config(ufs_phy, cfg, i);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.c:106:	for_each_phy_lane(ufs_phy, i) {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.c:107:		if (ufs_phy->ufs_phy_state == CFG_PRE_INIT &&
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.c:108:		    ufs_phy->drvdata->wait_for_cal) {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.c:109:			err = ufs_phy->drvdata->wait_for_cal(phy, i);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.c:114:		if (ufs_phy->ufs_phy_state == CFG_POST_PWR_HS &&
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.c:115:		    ufs_phy->drvdata->wait_for_cdr) {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.c:116:			err = ufs_phy->drvdata->wait_for_cdr(phy, i);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.c:132:	switch (ufs_phy->ufs_phy_state) {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.c:134:		ufs_phy->ufs_phy_state = CFG_POST_INIT;
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.c:137:		ufs_phy->ufs_phy_state = CFG_PRE_PWR_HS;
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.c:140:		ufs_phy->ufs_phy_state = CFG_POST_PWR_HS;
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.c:144:		ufs_phy->ufs_phy_state = CFG_PRE_INIT;
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.c:147:		dev_err(ufs_phy->dev, "wrong state for phy calibration\n");
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.c:153:static int samsung_ufs_phy_clks_init(struct samsung_ufs_phy *phy)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.c:156:	const struct samsung_ufs_phy_drvdata *drvdata = phy->drvdata;
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.c:170:static int samsung_ufs_phy_init(struct phy *phy)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.c:172:	struct samsung_ufs_phy *ss_phy = get_samsung_ufs_phy(phy);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.c:175:	ss_phy->ufs_phy_state = CFG_PRE_INIT;
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.c:180:static int samsung_ufs_phy_power_on(struct phy *phy)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.c:182:	struct samsung_ufs_phy *ss_phy = get_samsung_ufs_phy(phy);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.c:185:	ret = samsung_ufs_phy_ctrl_isol(ss_phy, false);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.c:195:	if (ss_phy->ufs_phy_state == CFG_PRE_INIT) {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.c:196:		ret = samsung_ufs_phy_calibrate(phy);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.c:208:	samsung_ufs_phy_ctrl_isol(ss_phy, true);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.c:212:static int samsung_ufs_phy_power_off(struct phy *phy)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.c:214:	struct samsung_ufs_phy *ss_phy = get_samsung_ufs_phy(phy);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.c:218:	return samsung_ufs_phy_ctrl_isol(ss_phy, true);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.c:221:static int samsung_ufs_phy_set_mode(struct phy *generic_phy,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.c:224:	struct samsung_ufs_phy *ss_phy = get_samsung_ufs_phy(generic_phy);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.c:234:static int samsung_ufs_phy_notify_state(struct phy *phy,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.c:237:	struct samsung_ufs_phy *ufs_phy = get_samsung_ufs_phy(phy);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.c:238:	const struct samsung_ufs_phy_cfg *cfg;
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.c:241:	if (!ufs_phy->cfgs_hibern8)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.c:245:		cfg = ufs_phy->cfgs_hibern8[CFG_POST_HIBERN8_ENTER];
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.c:247:		cfg = ufs_phy->cfgs_hibern8[CFG_PRE_HIBERN8_EXIT];
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.c:252:		for_each_phy_lane(ufs_phy, i) {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.c:253:			samsung_ufs_phy_config(ufs_phy, cfg, i);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.c:258:		for_each_phy_lane(ufs_phy, i) {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.c:259:			if (ufs_phy->drvdata->wait_for_cdr) {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.c:260:				err = ufs_phy->drvdata->wait_for_cdr(phy, i);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.c:272:static int samsung_ufs_phy_exit(struct phy *phy)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.c:274:	struct samsung_ufs_phy *ss_phy = get_samsung_ufs_phy(phy);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.c:276:	ss_phy->ufs_phy_state = CFG_TAG_MAX;
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.c:281:static const struct phy_ops samsung_ufs_phy_ops = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.c:282:	.init		= samsung_ufs_phy_init,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.c:283:	.exit		= samsung_ufs_phy_exit,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.c:284:	.power_on	= samsung_ufs_phy_power_on,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.c:285:	.power_off	= samsung_ufs_phy_power_off,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.c:286:	.calibrate	= samsung_ufs_phy_calibrate,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.c:287:	.set_mode	= samsung_ufs_phy_set_mode,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.c:288:	.notify_phystate = samsung_ufs_phy_notify_state,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.c:292:static const struct of_device_id samsung_ufs_phy_match[];
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.c:294:static int samsung_ufs_phy_probe(struct platform_device *pdev)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.c:298:	struct samsung_ufs_phy *phy;
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.c:301:	const struct samsung_ufs_phy_drvdata *drvdata;
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.c:305:	match = of_match_node(samsung_ufs_phy_match, dev->of_node);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.c:332:	gen_phy = devm_phy_create(dev, NULL, &samsung_ufs_phy_ops);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.c:352:	err = samsung_ufs_phy_clks_init(phy);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.c:370:static const struct of_device_id samsung_ufs_phy_match[] = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.c:373:		.data = &tensor_gs101_ufs_phy,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.c:376:		.data = &tensor_gs201_ufs_phy,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.c:379:		.data = &tensor_zumapro_ufs_phy,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.c:382:		.data = &exynos7_ufs_phy,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.c:385:		.data = &exynosautov9_ufs_phy,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.c:388:		.data = &exynosautov920_ufs_phy,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.c:391:		.data = &fsd_ufs_phy,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.c:395:MODULE_DEVICE_TABLE(of, samsung_ufs_phy_match);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.c:397:static struct platform_driver samsung_ufs_phy_driver = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.c:398:	.probe  = samsung_ufs_phy_probe,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.c:401:		.of_match_table = samsung_ufs_phy_match,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-samsung-ufs.c:404:module_platform_driver(samsung_ufs_phy_driver);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-fsd-ufs.c:15:static const struct samsung_ufs_phy_cfg fsd_pre_init_cfg[] = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-fsd-ufs.c:34:static const struct samsung_ufs_phy_cfg fsd_pre_pwr_hs_cfg[] = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-fsd-ufs.c:39:static const struct samsung_ufs_phy_cfg fsd_post_pwr_hs_cfg[] = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-fsd-ufs.c:43:static const struct samsung_ufs_phy_cfg *fsd_ufs_phy_cfgs[CFG_TAG_MAX] = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-fsd-ufs.c:49:static const char * const fsd_ufs_phy_clks[] = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-fsd-ufs.c:53:const struct samsung_ufs_phy_drvdata fsd_ufs_phy = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-fsd-ufs.c:54:	.cfgs = fsd_ufs_phy_cfgs,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-fsd-ufs.c:60:	.clk_list = fsd_ufs_phy_clks,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-fsd-ufs.c:61:	.num_clks = ARRAY_SIZE(fsd_ufs_phy_clks),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-fsd-ufs.c:63:	.wait_for_cdr = samsung_ufs_phy_wait_for_lock_acq,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-exynosautov920-ufs.c:22:static const struct samsung_ufs_phy_cfg exynosautov920_pre_init_cfg[] = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-exynosautov920-ufs.c:97:static const struct samsung_ufs_phy_cfg exynosautov920_pre_pwr_hs_cfg[] = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-exynosautov920-ufs.c:104:static const struct samsung_ufs_phy_cfg exynosautov920_post_pwr_hs_cfg[] = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-exynosautov920-ufs.c:112:int exynosautov920_ufs_phy_wait_cdr_lock(struct phy *phy, u8 lane)
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-exynosautov920-ufs.c:114:	struct samsung_ufs_phy *ufs_phy = get_samsung_ufs_phy(phy);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-exynosautov920-ufs.c:117:	struct samsung_ufs_phy_cfg cfg[4] = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-exynosautov920-ufs.c:127:		reg = readl(ufs_phy->reg_pma + EXYNOSAUTOV920_CDR_LOCK_OFFSET +
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-exynosautov920-ufs.c:132:			samsung_ufs_phy_config(ufs_phy, &cfg[2], lane);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-exynosautov920-ufs.c:139:		samsung_ufs_phy_config(ufs_phy, &cfg[0], lane);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-exynosautov920-ufs.c:140:		samsung_ufs_phy_config(ufs_phy, &cfg[1], lane);
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-exynosautov920-ufs.c:143:	dev_err(ufs_phy->dev, "failed to get phy cdr lock\n");
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-exynosautov920-ufs.c:147:static const struct samsung_ufs_phy_cfg *exynosautov920_ufs_phy_cfgs[CFG_TAG_MAX] = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-exynosautov920-ufs.c:153:static const char * const exynosautov920_ufs_phy_clks[] = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-exynosautov920-ufs.c:157:const struct samsung_ufs_phy_drvdata exynosautov920_ufs_phy = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-exynosautov920-ufs.c:158:	.cfgs = exynosautov920_ufs_phy_cfgs,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-exynosautov920-ufs.c:164:	.clk_list = exynosautov920_ufs_phy_clks,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-exynosautov920-ufs.c:165:	.num_clks = ARRAY_SIZE(exynosautov920_ufs_phy_clks),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-exynosautov920-ufs.c:167:	.wait_for_cdr = exynosautov920_ufs_phy_wait_cdr_lock,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-exynosautov9-ufs.c:19:static const struct samsung_ufs_phy_cfg exynosautov9_pre_init_cfg[] = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-exynosautov9-ufs.c:42:static const struct samsung_ufs_phy_cfg exynosautov9_pre_pwr_hs_cfg[] = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-exynosautov9-ufs.c:55:static const struct samsung_ufs_phy_cfg *exynosautov9_ufs_phy_cfgs[CFG_TAG_MAX] = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-exynosautov9-ufs.c:60:static const char * const exynosautov9_ufs_phy_clks[] = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-exynosautov9-ufs.c:64:const struct samsung_ufs_phy_drvdata exynosautov9_ufs_phy = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-exynosautov9-ufs.c:65:	.cfgs = exynosautov9_ufs_phy_cfgs,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-exynosautov9-ufs.c:71:	.clk_list = exynosautov9_ufs_phy_clks,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-exynosautov9-ufs.c:72:	.num_clks = ARRAY_SIZE(exynosautov9_ufs_phy_clks),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-exynosautov9-ufs.c:74:	.wait_for_cdr = samsung_ufs_phy_wait_for_lock_acq,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-exynos7-ufs.c:17:static const struct samsung_ufs_phy_cfg exynos7_pre_init_cfg[] = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-exynos7-ufs.c:36:static const struct samsung_ufs_phy_cfg exynos7_pre_pwr_hs_cfg[] = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-exynos7-ufs.c:59:static const struct samsung_ufs_phy_cfg exynos7_post_pwr_hs_cfg[] = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-exynos7-ufs.c:65:static const struct samsung_ufs_phy_cfg *exynos7_ufs_phy_cfgs[CFG_TAG_MAX] = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-exynos7-ufs.c:71:static const char * const exynos7_ufs_phy_clks[] = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-exynos7-ufs.c:75:const struct samsung_ufs_phy_drvdata exynos7_ufs_phy = {
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-exynos7-ufs.c:76:	.cfgs = exynos7_ufs_phy_cfgs,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-exynos7-ufs.c:82:	.clk_list = exynos7_ufs_phy_clks,
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-exynos7-ufs.c:83:	.num_clks = ARRAY_SIZE(exynos7_ufs_phy_clks),
+/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/drivers/phy/samsung/phy-exynos7-ufs.c:85:	.wait_for_cdr = samsung_ufs_phy_wait_for_lock_acq,

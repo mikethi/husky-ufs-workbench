@@ -1,0 +1,8 @@
+NAME=pixel-boot-control
+URL=https://github.com/Trijal08/pixel-boot-control.git
+BRANCH=main
+HEAD=f75cab4079b8317ebf525fa87f8caee8951eebf6
+COMMIT=f75cab4079b8317ebf525fa87f8caee8951eebf6 2026-10-04T22:01:08-04:00 prove the BSG path with a read before writing through it
+REMOTE:
+origin	https://github.com/Trijal08/pixel-boot-control.git (fetch)
+origin	https://github.com/Trijal08/pixel-boot-control.git (push)

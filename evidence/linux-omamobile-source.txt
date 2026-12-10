@@ -1,0 +1,8 @@
+NAME=linux-omamobile
+URL=https://github.com/mikethi/linux-omamobile.git
+BRANCH=omamobile
+HEAD=d51b3a8692c303d2e0f60831050d0ae3fc6fecbe
+COMMIT=d51b3a8692c303d2e0f60831050d0ae3fc6fecbe 2026-11-30T10:12:24-05:00 arm64: dts: exynos: google: zuma: Add a sleep pin state to the UFS node
+REMOTE:
+origin	https://github.com/mikethi/linux-omamobile.git (fetch)
+origin	https://github.com/mikethi/linux-omamobile.git (push)

@@ -1,0 +1,868 @@
++ audit-husky-ufs-script-paths.sh:24: SCRIPTS=("$HOME/menu.sh" "$HOME/resume-husky-ufs-online-build.sh" "$HOME/resume-husky-ufs-online-build-v1.sh" "$HOME/resume-husky-ufs-integration-v2.sh" "$HOME/resume-husky-ufs-integration-v3.sh" "$HOME/patch-resume-husky-ufs-build-deps.sh" "$HOME/migrate-husky-ufs-to-shared-menu.sh")
++ audit-husky-ufs-script-paths.sh:26: echo '=== READ-ONLY SCRIPT PATH AUDIT ==='
+=== READ-ONLY SCRIPT PATH AUDIT ===
++ audit-husky-ufs-script-paths.sh:27: echo 'Workspace: /home/builder/husky-ufs-online-20261210T081133Z'
+Workspace: /home/builder/husky-ufs-online-20261210T081133Z
++ audit-husky-ufs-script-paths.sh:28: echo 'Repository: /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot'
+Repository: /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot
++ audit-husky-ufs-script-paths.sh:29: echo 'Proposed installation: tools/husky-ufs-workbench/'
+Proposed installation: tools/husky-ufs-workbench/
++ audit-husky-ufs-script-paths.sh:30: echo 'No files modified; no staging, branch, commit or push.'
+No files modified; no staging, branch, commit or push.
++ audit-husky-ufs-script-paths.sh:32: for f in "${SCRIPTS[@]}"
++ audit-husky-ufs-script-paths.sh:33: echo
+
++ audit-husky-ufs-script-paths.sh:34: echo ==================================================
+==================================================
++ audit-husky-ufs-script-paths.sh:35: echo 'SCRIPT: /home/builder/menu.sh'
+SCRIPT: /home/builder/menu.sh
++ audit-husky-ufs-script-paths.sh:36: echo ==================================================
+==================================================
++ audit-husky-ufs-script-paths.sh:38: [[ ! -f /home/builder/menu.sh ]]
++ audit-husky-ufs-script-paths.sh:43: sha256sum /home/builder/menu.sh
+dad7f230d136b1305aa0f99f6d6f26eb58ab828873a09d0e562d8adac8c3a655  /home/builder/menu.sh
++ audit-husky-ufs-script-paths.sh:44: stat -c 'mode=%a size=%s bytes' /home/builder/menu.sh
+mode=700 size=2682 bytes
++ audit-husky-ufs-script-paths.sh:45: bash -n /home/builder/menu.sh
++ audit-husky-ufs-script-paths.sh:45: echo SYNTAX_OK
+SYNTAX_OK
++ audit-husky-ufs-script-paths.sh:47: echo '--- Path-related assignments and defaults ---'
+--- Path-related assignments and defaults ---
++ audit-husky-ufs-script-paths.sh:48: grep -nE '(^|[[:space:]])(ROOT|WORKSPACE|UBOOT|OUT|BUILD|EVIDENCE|REPORTS|LOGDIR|V[123]|ORIGINAL|SCRIPT_DIR|SELF_DIR|HERE|BASE_DIR|REPO_DIR)=|HUSKY_UFS_ROOT|BASH_SOURCE|readlink|realpath' /home/builder/menu.sh
+5:V2="$HOME/resume-husky-ufs-integration-v2.sh"
+6:V3="$HOME/resume-husky-ufs-integration-v3.sh"
+7:ORIGINAL="$HOME/resume-husky-ufs-online-build.sh"
+8:V1="$HOME/resume-husky-ufs-online-build-v1.sh"
+62:            11) HUSKY_UFS_ROOT="${ROOT:-}" bash "$HOME/omarchy-boot-tests.sh" || true; pause_menu ;;
++ audit-husky-ufs-script-paths.sh:52: echo '--- Absolute paths and home references ---'
+--- Absolute paths and home references ---
++ audit-husky-ufs-script-paths.sh:53: grep -nE '(/home/|/mnt/|/tmp/|/usr/local/|\$HOME|~/|/workspace/)' /home/builder/menu.sh
+5:V2="$HOME/resume-husky-ufs-integration-v2.sh"
+6:V3="$HOME/resume-husky-ufs-integration-v3.sh"
+7:ORIGINAL="$HOME/resume-husky-ufs-online-build.sh"
+8:V1="$HOME/resume-husky-ufs-online-build-v1.sh"
+62:            11) HUSKY_UFS_ROOT="${ROOT:-}" bash "$HOME/omarchy-boot-tests.sh" || true; pause_menu ;;
++ audit-husky-ufs-script-paths.sh:57: echo '--- Script-to-script calls and sourcing ---'
+--- Script-to-script calls and sourcing ---
++ audit-husky-ufs-script-paths.sh:58: grep -nE '(^|[;&|[:space:]])(source|\.)[[:space:]]|bash[[:space:]]+|exec[[:space:]]+.*\.sh|menu\.sh|integration-v[0-9]+\.sh|online-build' /home/builder/menu.sh
+5:V2="$HOME/resume-husky-ufs-integration-v2.sh"
+6:V3="$HOME/resume-husky-ufs-integration-v3.sh"
+7:ORIGINAL="$HOME/resume-husky-ufs-online-build.sh"
+8:V1="$HOME/resume-husky-ufs-online-build-v1.sh"
+14:source "$V2"
+21:Central menu - menu.sh
+61:            10) bash "$V3" || true; pause_menu ;;
+62:            11) HUSKY_UFS_ROOT="${ROOT:-}" bash "$HOME/omarchy-boot-tests.sh" || true; pause_menu ;;
++ audit-husky-ufs-script-paths.sh:62: echo '--- Working-directory assumptions ---'
+--- Working-directory assumptions ---
++ audit-husky-ufs-script-paths.sh:63: grep -nE '(^|[;&|[:space:]])cd[[:space:]]|pwd|find[[:space:]].*(-name|-path)|git[[:space:]]+-C' /home/builder/menu.sh
++ audit-husky-ufs-script-paths.sh:65: true
++ audit-husky-ufs-script-paths.sh:67: echo '--- Relative output and input references ---'
+--- Relative output and input references ---
++ audit-husky-ufs-script-paths.sh:68: grep -nE '(^|[[:space:]])(\./|\.\./)|tee[[:space:]]|-[[:space:]]*O[[:space:]]|--output|--outdir|REPORT=|LOG=' /home/builder/menu.sh
++ audit-husky-ufs-script-paths.sh:70: true
++ audit-husky-ufs-script-paths.sh:32: for f in "${SCRIPTS[@]}"
++ audit-husky-ufs-script-paths.sh:33: echo
+
++ audit-husky-ufs-script-paths.sh:34: echo ==================================================
+==================================================
++ audit-husky-ufs-script-paths.sh:35: echo 'SCRIPT: /home/builder/resume-husky-ufs-online-build.sh'
+SCRIPT: /home/builder/resume-husky-ufs-online-build.sh
++ audit-husky-ufs-script-paths.sh:36: echo ==================================================
+==================================================
++ audit-husky-ufs-script-paths.sh:38: [[ ! -f /home/builder/resume-husky-ufs-online-build.sh ]]
++ audit-husky-ufs-script-paths.sh:43: sha256sum /home/builder/resume-husky-ufs-online-build.sh
+80f2ca6356d7ce3e01af3aa3b260770d16c6f8ddf4f62affed6a0324cb9ff71d  /home/builder/resume-husky-ufs-online-build.sh
++ audit-husky-ufs-script-paths.sh:44: stat -c 'mode=%a size=%s bytes' /home/builder/resume-husky-ufs-online-build.sh
+mode=700 size=7296 bytes
++ audit-husky-ufs-script-paths.sh:45: bash -n /home/builder/resume-husky-ufs-online-build.sh
++ audit-husky-ufs-script-paths.sh:45: echo SYNTAX_OK
+SYNTAX_OK
++ audit-husky-ufs-script-paths.sh:47: echo '--- Path-related assignments and defaults ---'
+--- Path-related assignments and defaults ---
++ audit-husky-ufs-script-paths.sh:48: grep -nE '(^|[[:space:]])(ROOT|WORKSPACE|UBOOT|OUT|BUILD|EVIDENCE|REPORTS|LOGDIR|V[123]|ORIGINAL|SCRIPT_DIR|SELF_DIR|HERE|BASE_DIR|REPO_DIR)=|HUSKY_UFS_ROOT|BASH_SOURCE|readlink|realpath' /home/builder/resume-husky-ufs-online-build.sh
+10:PS4='+ ${BASH_SOURCE##*/}:${LINENO}: '
+20:if [[ -n "${HUSKY_UFS_ROOT:-}" ]]; then
+21:    ROOT="$HUSKY_UFS_ROOT"
+23:        echo "ERROR: HUSKY_UFS_ROOT does not exist: $ROOT" >&2
+27:    ROOT=""
+30:            ROOT="$candidate"
+36:        ROOT="$HOME/husky-ufs-online-$UTC"
+41:BUILD="$ROOT/build"
+42:EVIDENCE="$ROOT/evidence"
+43:OUT="$BUILD/sandbox"
+113:UBOOT="$SOURCES/uboot"
++ audit-husky-ufs-script-paths.sh:52: echo '--- Absolute paths and home references ---'
+--- Absolute paths and home references ---
++ audit-husky-ufs-script-paths.sh:53: grep -nE '(/home/|/mnt/|/tmp/|/usr/local/|\$HOME|~/|/workspace/)' /home/builder/resume-husky-ufs-online-build.sh
+12:SCRIPT="$HOME/resume-husky-ufs-online-build.sh"
+33:    done < <(ls -1dt "$HOME"/husky-ufs-online-* 2>/dev/null || true)
+36:        ROOT="$HOME/husky-ufs-online-$UTC"
++ audit-husky-ufs-script-paths.sh:57: echo '--- Script-to-script calls and sourcing ---'
+--- Script-to-script calls and sourcing ---
++ audit-husky-ufs-script-paths.sh:58: grep -nE '(^|[;&|[:space:]])(source|\.)[[:space:]]|bash[[:space:]]+|exec[[:space:]]+.*\.sh|menu\.sh|integration-v[0-9]+\.sh|online-build' /home/builder/resume-husky-ufs-online-build.sh
+12:SCRIPT="$HOME/resume-husky-ufs-online-build.sh"
+63:log "Policy: no source commits, pushes, uploads, flashing, or device writes."
++ audit-husky-ufs-script-paths.sh:62: echo '--- Working-directory assumptions ---'
+--- Working-directory assumptions ---
++ audit-husky-ufs-script-paths.sh:63: grep -nE '(^|[;&|[:space:]])cd[[:space:]]|pwd|find[[:space:]].*(-name|-path)|git[[:space:]]+-C' /home/builder/resume-husky-ufs-online-build.sh
+88:        actual="$(git -C "$dir" remote get-url origin)"
+99:        log "HEAD:   $(git -C "$dir" rev-parse HEAD)"
+109:        log "Cloned HEAD: $(git -C "$dir" rev-parse HEAD)"
+229:        git -C "$dir" remote get-url origin
+230:        git -C "$dir" rev-parse HEAD
+231:        git -C "$dir" status --short
++ audit-husky-ufs-script-paths.sh:67: echo '--- Relative output and input references ---'
+--- Relative output and input references ---
++ audit-husky-ufs-script-paths.sh:68: grep -nE '(^|[[:space:]])(\./|\.\./)|tee[[:space:]]|-[[:space:]]*O[[:space:]]|--output|--outdir|REPORT=|LOG=' /home/builder/resume-husky-ufs-online-build.sh
+47:LOG="$ROOT/husky-ufs-resume-$UTC.txt"
+48:BUILD_LOG="$EVIDENCE/uboot-sandbox-build-$UTC.txt"
+52:exec > >(tee -a "$LOG") 2>&1
+188:grep -E '^CONFIG_(SCSI|UFS)=' "$OUT/.config" | tee "$EVIDENCE/ufs-config-$UTC.txt"
+206:make -C "$UBOOT" O="$OUT" V=1 -j"$JOBS" 2>&1 | tee "$BUILD_LOG"
++ audit-husky-ufs-script-paths.sh:32: for f in "${SCRIPTS[@]}"
++ audit-husky-ufs-script-paths.sh:33: echo
+
++ audit-husky-ufs-script-paths.sh:34: echo ==================================================
+==================================================
++ audit-husky-ufs-script-paths.sh:35: echo 'SCRIPT: /home/builder/resume-husky-ufs-online-build-v1.sh'
+SCRIPT: /home/builder/resume-husky-ufs-online-build-v1.sh
++ audit-husky-ufs-script-paths.sh:36: echo ==================================================
+==================================================
++ audit-husky-ufs-script-paths.sh:38: [[ ! -f /home/builder/resume-husky-ufs-online-build-v1.sh ]]
++ audit-husky-ufs-script-paths.sh:43: sha256sum /home/builder/resume-husky-ufs-online-build-v1.sh
+80f2ca6356d7ce3e01af3aa3b260770d16c6f8ddf4f62affed6a0324cb9ff71d  /home/builder/resume-husky-ufs-online-build-v1.sh
++ audit-husky-ufs-script-paths.sh:44: stat -c 'mode=%a size=%s bytes' /home/builder/resume-husky-ufs-online-build-v1.sh
+mode=700 size=7296 bytes
++ audit-husky-ufs-script-paths.sh:45: bash -n /home/builder/resume-husky-ufs-online-build-v1.sh
++ audit-husky-ufs-script-paths.sh:45: echo SYNTAX_OK
+SYNTAX_OK
++ audit-husky-ufs-script-paths.sh:47: echo '--- Path-related assignments and defaults ---'
+--- Path-related assignments and defaults ---
++ audit-husky-ufs-script-paths.sh:48: grep -nE '(^|[[:space:]])(ROOT|WORKSPACE|UBOOT|OUT|BUILD|EVIDENCE|REPORTS|LOGDIR|V[123]|ORIGINAL|SCRIPT_DIR|SELF_DIR|HERE|BASE_DIR|REPO_DIR)=|HUSKY_UFS_ROOT|BASH_SOURCE|readlink|realpath' /home/builder/resume-husky-ufs-online-build-v1.sh
+10:PS4='+ ${BASH_SOURCE##*/}:${LINENO}: '
+20:if [[ -n "${HUSKY_UFS_ROOT:-}" ]]; then
+21:    ROOT="$HUSKY_UFS_ROOT"
+23:        echo "ERROR: HUSKY_UFS_ROOT does not exist: $ROOT" >&2
+27:    ROOT=""
+30:            ROOT="$candidate"
+36:        ROOT="$HOME/husky-ufs-online-$UTC"
+41:BUILD="$ROOT/build"
+42:EVIDENCE="$ROOT/evidence"
+43:OUT="$BUILD/sandbox"
+113:UBOOT="$SOURCES/uboot"
++ audit-husky-ufs-script-paths.sh:52: echo '--- Absolute paths and home references ---'
+--- Absolute paths and home references ---
++ audit-husky-ufs-script-paths.sh:53: grep -nE '(/home/|/mnt/|/tmp/|/usr/local/|\$HOME|~/|/workspace/)' /home/builder/resume-husky-ufs-online-build-v1.sh
+12:SCRIPT="$HOME/resume-husky-ufs-online-build.sh"
+33:    done < <(ls -1dt "$HOME"/husky-ufs-online-* 2>/dev/null || true)
+36:        ROOT="$HOME/husky-ufs-online-$UTC"
++ audit-husky-ufs-script-paths.sh:57: echo '--- Script-to-script calls and sourcing ---'
+--- Script-to-script calls and sourcing ---
++ audit-husky-ufs-script-paths.sh:58: grep -nE '(^|[;&|[:space:]])(source|\.)[[:space:]]|bash[[:space:]]+|exec[[:space:]]+.*\.sh|menu\.sh|integration-v[0-9]+\.sh|online-build' /home/builder/resume-husky-ufs-online-build-v1.sh
+12:SCRIPT="$HOME/resume-husky-ufs-online-build.sh"
+63:log "Policy: no source commits, pushes, uploads, flashing, or device writes."
++ audit-husky-ufs-script-paths.sh:62: echo '--- Working-directory assumptions ---'
+--- Working-directory assumptions ---
++ audit-husky-ufs-script-paths.sh:63: grep -nE '(^|[;&|[:space:]])cd[[:space:]]|pwd|find[[:space:]].*(-name|-path)|git[[:space:]]+-C' /home/builder/resume-husky-ufs-online-build-v1.sh
+88:        actual="$(git -C "$dir" remote get-url origin)"
+99:        log "HEAD:   $(git -C "$dir" rev-parse HEAD)"
+109:        log "Cloned HEAD: $(git -C "$dir" rev-parse HEAD)"
+229:        git -C "$dir" remote get-url origin
+230:        git -C "$dir" rev-parse HEAD
+231:        git -C "$dir" status --short
++ audit-husky-ufs-script-paths.sh:67: echo '--- Relative output and input references ---'
+--- Relative output and input references ---
++ audit-husky-ufs-script-paths.sh:68: grep -nE '(^|[[:space:]])(\./|\.\./)|tee[[:space:]]|-[[:space:]]*O[[:space:]]|--output|--outdir|REPORT=|LOG=' /home/builder/resume-husky-ufs-online-build-v1.sh
+47:LOG="$ROOT/husky-ufs-resume-$UTC.txt"
+48:BUILD_LOG="$EVIDENCE/uboot-sandbox-build-$UTC.txt"
+52:exec > >(tee -a "$LOG") 2>&1
+188:grep -E '^CONFIG_(SCSI|UFS)=' "$OUT/.config" | tee "$EVIDENCE/ufs-config-$UTC.txt"
+206:make -C "$UBOOT" O="$OUT" V=1 -j"$JOBS" 2>&1 | tee "$BUILD_LOG"
++ audit-husky-ufs-script-paths.sh:32: for f in "${SCRIPTS[@]}"
++ audit-husky-ufs-script-paths.sh:33: echo
+
++ audit-husky-ufs-script-paths.sh:34: echo ==================================================
+==================================================
++ audit-husky-ufs-script-paths.sh:35: echo 'SCRIPT: /home/builder/resume-husky-ufs-integration-v2.sh'
+SCRIPT: /home/builder/resume-husky-ufs-integration-v2.sh
++ audit-husky-ufs-script-paths.sh:36: echo ==================================================
+==================================================
++ audit-husky-ufs-script-paths.sh:38: [[ ! -f /home/builder/resume-husky-ufs-integration-v2.sh ]]
++ audit-husky-ufs-script-paths.sh:43: sha256sum /home/builder/resume-husky-ufs-integration-v2.sh
+bad37dc31e24c23861551e2119485174550339e35b8d284841a8fa1e4996d5a5  /home/builder/resume-husky-ufs-integration-v2.sh
++ audit-husky-ufs-script-paths.sh:44: stat -c 'mode=%a size=%s bytes' /home/builder/resume-husky-ufs-integration-v2.sh
+mode=700 size=10082 bytes
++ audit-husky-ufs-script-paths.sh:45: bash -n /home/builder/resume-husky-ufs-integration-v2.sh
++ audit-husky-ufs-script-paths.sh:45: echo SYNTAX_OK
+SYNTAX_OK
++ audit-husky-ufs-script-paths.sh:47: echo '--- Path-related assignments and defaults ---'
+--- Path-related assignments and defaults ---
++ audit-husky-ufs-script-paths.sh:48: grep -nE '(^|[[:space:]])(ROOT|WORKSPACE|UBOOT|OUT|BUILD|EVIDENCE|REPORTS|LOGDIR|V[123]|ORIGINAL|SCRIPT_DIR|SELF_DIR|HERE|BASE_DIR|REPO_DIR)=|HUSKY_UFS_ROOT|BASH_SOURCE|readlink|realpath' /home/builder/resume-husky-ufs-integration-v2.sh
+27:ORIGINAL="$HOME/resume-husky-ufs-online-build.sh"
+28:V1="$HOME/resume-husky-ufs-online-build-v1.sh"
+29:V2="$HOME/resume-husky-ufs-integration-v2.sh"
+31:ROOT="${HUSKY_UFS_ROOT:-}"
+33:    ROOT="$(find "$HOME" -maxdepth 1 -type d \
+37:[[ -n "$ROOT" ]] || ROOT="$HOME/husky-ufs-online-workbench"
+40:BUILD="$ROOT/build"
+41:EVIDENCE="$ROOT/evidence"
+42:REPORTS="$EVIDENCE/reports"
+43:LOGDIR="$EVIDENCE/logs"
+53:PS4='+ ${BASH_SOURCE##*/}:${LINENO}: '
+276:if [[ "${BASH_SOURCE[0]}" == "$0" ]]; then
++ audit-husky-ufs-script-paths.sh:52: echo '--- Absolute paths and home references ---'
+--- Absolute paths and home references ---
++ audit-husky-ufs-script-paths.sh:53: grep -nE '(/home/|/mnt/|/tmp/|/usr/local/|\$HOME|~/|/workspace/)' /home/builder/resume-husky-ufs-integration-v2.sh
+27:ORIGINAL="$HOME/resume-husky-ufs-online-build.sh"
+28:V1="$HOME/resume-husky-ufs-online-build-v1.sh"
+29:V2="$HOME/resume-husky-ufs-integration-v2.sh"
+33:    ROOT="$(find "$HOME" -maxdepth 1 -type d \
+37:[[ -n "$ROOT" ]] || ROOT="$HOME/husky-ufs-online-workbench"
+275:# Launch the shared interactive interface with: bash "$HOME/menu.sh"
+278:    echo "  bash \"$HOME/menu.sh\""
++ audit-husky-ufs-script-paths.sh:57: echo '--- Script-to-script calls and sourcing ---'
+--- Script-to-script calls and sourcing ---
++ audit-husky-ufs-script-paths.sh:58: grep -nE '(^|[;&|[:space:]])(source|\.)[[:space:]]|bash[[:space:]]+|exec[[:space:]]+.*\.sh|menu\.sh|integration-v[0-9]+\.sh|online-build' /home/builder/resume-husky-ufs-integration-v2.sh
+12:# V2:       Interactive menu, version launcher, source audits,
+27:ORIGINAL="$HOME/resume-husky-ufs-online-build.sh"
+28:V1="$HOME/resume-husky-ufs-online-build-v1.sh"
+29:V2="$HOME/resume-husky-ufs-integration-v2.sh"
+122:    log "SOURCE AUDIT: U-Boot and Husky/Zuma source references"
+133:    report_add "Interpretation: matches are source references, not proof of"
+135:    report_add "Review each match in its source context before implementation."
+209:    bash "$ORIGINAL" 2>&1 | tee -a "$REPORT"
+236:    bash -n "$ORIGINAL" && report_add "Original syntax: PASS"
+237:    bash -n "$V1" && report_add "V1 syntax: PASS"
+238:    bash -n "$V2" && report_add "V2 syntax: PASS"
+263:    bash "$ORIGINAL"
+268:    bash "$V1"
+275:# Launch the shared interactive interface with: bash "$HOME/menu.sh"
+278:    echo "  bash \"$HOME/menu.sh\""
++ audit-husky-ufs-script-paths.sh:62: echo '--- Working-directory assumptions ---'
+--- Working-directory assumptions ---
++ audit-husky-ufs-script-paths.sh:63: grep -nE '(^|[;&|[:space:]])cd[[:space:]]|pwd|find[[:space:]].*(-name|-path)|git[[:space:]]+-C' /home/builder/resume-husky-ufs-integration-v2.sh
+96:    report_add "ORIGIN: $(git -C "$dir" remote get-url origin 2>/dev/null || echo UNKNOWN)"
+97:    report_add "HEAD: $(git -C "$dir" rev-parse HEAD 2>/dev/null || echo UNKNOWN)"
+98:    report_add "BRANCH: $(git -C "$dir" branch --show-current 2>/dev/null || echo UNKNOWN)"
+100:    git -C "$dir" status --short 2>&1 | tee -a "$REPORT" || true
++ audit-husky-ufs-script-paths.sh:67: echo '--- Relative output and input references ---'
+--- Relative output and input references ---
++ audit-husky-ufs-script-paths.sh:68: grep -nE '(^|[[:space:]])(\./|\.\./)|tee[[:space:]]|-[[:space:]]*O[[:space:]]|--output|--outdir|REPORT=|LOG=' /home/builder/resume-husky-ufs-integration-v2.sh
+48:SESSION_LOG="$LOGDIR/v2-session-$UTC.txt"
+49:REPORT="$REPORTS/v2-report-$UTC.txt"
+52:exec > >(tee -a "$SESSION_LOG") 2>&1
+85:    printf '%s\n' "$*" | tee -a "$REPORT"
+100:    git -C "$dir" status --short 2>&1 | tee -a "$REPORT" || true
+116:          "$dir" 2>/dev/null | head -n 250 | tee -a "$REPORT" || true
+209:    bash "$ORIGINAL" 2>&1 | tee -a "$REPORT"
++ audit-husky-ufs-script-paths.sh:32: for f in "${SCRIPTS[@]}"
++ audit-husky-ufs-script-paths.sh:33: echo
+
++ audit-husky-ufs-script-paths.sh:34: echo ==================================================
+==================================================
++ audit-husky-ufs-script-paths.sh:35: echo 'SCRIPT: /home/builder/resume-husky-ufs-integration-v3.sh'
+SCRIPT: /home/builder/resume-husky-ufs-integration-v3.sh
++ audit-husky-ufs-script-paths.sh:36: echo ==================================================
+==================================================
++ audit-husky-ufs-script-paths.sh:38: [[ ! -f /home/builder/resume-husky-ufs-integration-v3.sh ]]
++ audit-husky-ufs-script-paths.sh:43: sha256sum /home/builder/resume-husky-ufs-integration-v3.sh
+e5af92aace7bf8795f236905d413968917e4b6279dfcdaedc042b36cb397fba4  /home/builder/resume-husky-ufs-integration-v3.sh
++ audit-husky-ufs-script-paths.sh:44: stat -c 'mode=%a size=%s bytes' /home/builder/resume-husky-ufs-integration-v3.sh
+mode=700 size=7545 bytes
++ audit-husky-ufs-script-paths.sh:45: bash -n /home/builder/resume-husky-ufs-integration-v3.sh
++ audit-husky-ufs-script-paths.sh:45: echo SYNTAX_OK
+SYNTAX_OK
++ audit-husky-ufs-script-paths.sh:47: echo '--- Path-related assignments and defaults ---'
+--- Path-related assignments and defaults ---
++ audit-husky-ufs-script-paths.sh:48: grep -nE '(^|[[:space:]])(ROOT|WORKSPACE|UBOOT|OUT|BUILD|EVIDENCE|REPORTS|LOGDIR|V[123]|ORIGINAL|SCRIPT_DIR|SELF_DIR|HERE|BASE_DIR|REPO_DIR)=|HUSKY_UFS_ROOT|BASH_SOURCE|readlink|realpath' /home/builder/resume-husky-ufs-integration-v3.sh
+5:PS4='+ ${BASH_SOURCE##*/}:${LINENO}: '
+8:ROOT="${HUSKY_UFS_ROOT:-}"
+10:    ROOT="$(
+22:EVIDENCE="$ROOT/evidence"
+23:REPORTS="$EVIDENCE/reports"
+62:UBOOT="$ROOT/sources/uboot"
+63:OUT="$ROOT/build/sandbox"
++ audit-husky-ufs-script-paths.sh:52: echo '--- Absolute paths and home references ---'
+--- Absolute paths and home references ---
++ audit-husky-ufs-script-paths.sh:53: grep -nE '(/home/|/mnt/|/tmp/|/usr/local/|\$HOME|~/|/workspace/)' /home/builder/resume-husky-ufs-integration-v3.sh
+11:        find "$HOME" -maxdepth 1 -type d \
++ audit-husky-ufs-script-paths.sh:57: echo '--- Script-to-script calls and sourcing ---'
+--- Script-to-script calls and sourcing ---
++ audit-husky-ufs-script-paths.sh:58: grep -nE '(^|[;&|[:space:]])(source|\.)[[:space:]]|bash[[:space:]]+|exec[[:space:]]+.*\.sh|menu\.sh|integration-v[0-9]+\.sh|online-build' /home/builder/resume-husky-ufs-integration-v3.sh
+48:echo "- No source repository modifications."
++ audit-husky-ufs-script-paths.sh:62: echo '--- Working-directory assumptions ---'
+--- Working-directory assumptions ---
++ audit-husky-ufs-script-paths.sh:63: grep -nE '(^|[;&|[:space:]])cd[[:space:]]|pwd|find[[:space:]].*(-name|-path)|git[[:space:]]+-C' /home/builder/resume-husky-ufs-integration-v3.sh
+74:    if git -C "$dir" rev-parse --is-inside-work-tree >/dev/null 2>&1; then
+76:        head="$(git -C "$dir" rev-parse HEAD)"
+77:        branch="$(git -C "$dir" branch --show-current)"
+78:        origin="$(git -C "$dir" remote get-url origin 2>/dev/null || true)"
+85:        if [[ -z "$(git -C "$dir" status --porcelain)" ]]; then
+204:        cd "$OUT"
++ audit-husky-ufs-script-paths.sh:67: echo '--- Relative output and input references ---'
+--- Relative output and input references ---
++ audit-husky-ufs-script-paths.sh:68: grep -nE '(^|[[:space:]])(\./|\.\./)|tee[[:space:]]|-[[:space:]]*O[[:space:]]|--output|--outdir|REPORT=|LOG=' /home/builder/resume-husky-ufs-integration-v3.sh
+27:LOG="$LOGS/v3-ufs-tests-$UTC.txt"
+28:REPORT="$REPORTS/v3-ufs-test-report-$UTC.txt"
+30:exec > >(tee -a "$LOG") 2>&1
+34:    printf '%s\n' "$*" | tee -a "$REPORT"
+206:    ) 2>&1 | tee "$DISCOVERY/uboot-ut-dm-ufs-output.txt"
++ audit-husky-ufs-script-paths.sh:32: for f in "${SCRIPTS[@]}"
++ audit-husky-ufs-script-paths.sh:33: echo
+
++ audit-husky-ufs-script-paths.sh:34: echo ==================================================
+==================================================
++ audit-husky-ufs-script-paths.sh:35: echo 'SCRIPT: /home/builder/patch-resume-husky-ufs-build-deps.sh'
+SCRIPT: /home/builder/patch-resume-husky-ufs-build-deps.sh
++ audit-husky-ufs-script-paths.sh:36: echo ==================================================
+==================================================
++ audit-husky-ufs-script-paths.sh:38: [[ ! -f /home/builder/patch-resume-husky-ufs-build-deps.sh ]]
++ audit-husky-ufs-script-paths.sh:43: sha256sum /home/builder/patch-resume-husky-ufs-build-deps.sh
+0f13937361b86392c6af379833333da2ebcc185746ccf46a1e6337396d7a0f24  /home/builder/patch-resume-husky-ufs-build-deps.sh
++ audit-husky-ufs-script-paths.sh:44: stat -c 'mode=%a size=%s bytes' /home/builder/patch-resume-husky-ufs-build-deps.sh
+mode=700 size=1196 bytes
++ audit-husky-ufs-script-paths.sh:45: bash -n /home/builder/patch-resume-husky-ufs-build-deps.sh
++ audit-husky-ufs-script-paths.sh:45: echo SYNTAX_OK
+SYNTAX_OK
++ audit-husky-ufs-script-paths.sh:47: echo '--- Path-related assignments and defaults ---'
+--- Path-related assignments and defaults ---
++ audit-husky-ufs-script-paths.sh:48: grep -nE '(^|[[:space:]])(ROOT|WORKSPACE|UBOOT|OUT|BUILD|EVIDENCE|REPORTS|LOGDIR|V[123]|ORIGINAL|SCRIPT_DIR|SELF_DIR|HERE|BASE_DIR|REPO_DIR)=|HUSKY_UFS_ROOT|BASH_SOURCE|readlink|realpath' /home/builder/patch-resume-husky-ufs-build-deps.sh
+5:PS4='+ ${BASH_SOURCE##*/}:${LINENO}: '
++ audit-husky-ufs-script-paths.sh:52: echo '--- Absolute paths and home references ---'
+--- Absolute paths and home references ---
++ audit-husky-ufs-script-paths.sh:53: grep -nE '(/home/|/mnt/|/tmp/|/usr/local/|\$HOME|~/|/workspace/)' /home/builder/patch-resume-husky-ufs-build-deps.sh
+8:SCRIPT="$HOME/resume-husky-ufs-online-build.sh"
++ audit-husky-ufs-script-paths.sh:57: echo '--- Script-to-script calls and sourcing ---'
+--- Script-to-script calls and sourcing ---
++ audit-husky-ufs-script-paths.sh:58: grep -nE '(^|[;&|[:space:]])(source|\.)[[:space:]]|bash[[:space:]]+|exec[[:space:]]+.*\.sh|menu\.sh|integration-v[0-9]+\.sh|online-build' /home/builder/patch-resume-husky-ufs-build-deps.sh
+8:SCRIPT="$HOME/resume-husky-ufs-online-build.sh"
+34:bash -n "$SCRIPT"
++ audit-husky-ufs-script-paths.sh:62: echo '--- Working-directory assumptions ---'
+--- Working-directory assumptions ---
++ audit-husky-ufs-script-paths.sh:63: grep -nE '(^|[;&|[:space:]])cd[[:space:]]|pwd|find[[:space:]].*(-name|-path)|git[[:space:]]+-C' /home/builder/patch-resume-husky-ufs-build-deps.sh
++ audit-husky-ufs-script-paths.sh:65: true
++ audit-husky-ufs-script-paths.sh:67: echo '--- Relative output and input references ---'
+--- Relative output and input references ---
++ audit-husky-ufs-script-paths.sh:68: grep -nE '(^|[[:space:]])(\./|\.\./)|tee[[:space:]]|-[[:space:]]*O[[:space:]]|--output|--outdir|REPORT=|LOG=' /home/builder/patch-resume-husky-ufs-build-deps.sh
+27:elif grep -Fq 'make -C "$UBOOT" O="$OUT" -j"$JOBS" 2>&1 | tee "$BUILD_LOG"' "$SCRIPT"; then
++ audit-husky-ufs-script-paths.sh:32: for f in "${SCRIPTS[@]}"
++ audit-husky-ufs-script-paths.sh:33: echo
+
++ audit-husky-ufs-script-paths.sh:34: echo ==================================================
+==================================================
++ audit-husky-ufs-script-paths.sh:35: echo 'SCRIPT: /home/builder/migrate-husky-ufs-to-shared-menu.sh'
+SCRIPT: /home/builder/migrate-husky-ufs-to-shared-menu.sh
++ audit-husky-ufs-script-paths.sh:36: echo ==================================================
+==================================================
++ audit-husky-ufs-script-paths.sh:38: [[ ! -f /home/builder/migrate-husky-ufs-to-shared-menu.sh ]]
++ audit-husky-ufs-script-paths.sh:43: sha256sum /home/builder/migrate-husky-ufs-to-shared-menu.sh
+5373ec279cdcad0267216edad260cdd4d04ef4453dae7f5f461c837212c280d7  /home/builder/migrate-husky-ufs-to-shared-menu.sh
++ audit-husky-ufs-script-paths.sh:44: stat -c 'mode=%a size=%s bytes' /home/builder/migrate-husky-ufs-to-shared-menu.sh
+mode=700 size=5553 bytes
++ audit-husky-ufs-script-paths.sh:45: bash -n /home/builder/migrate-husky-ufs-to-shared-menu.sh
++ audit-husky-ufs-script-paths.sh:45: echo SYNTAX_OK
+SYNTAX_OK
++ audit-husky-ufs-script-paths.sh:47: echo '--- Path-related assignments and defaults ---'
+--- Path-related assignments and defaults ---
++ audit-husky-ufs-script-paths.sh:48: grep -nE '(^|[[:space:]])(ROOT|WORKSPACE|UBOOT|OUT|BUILD|EVIDENCE|REPORTS|LOGDIR|V[123]|ORIGINAL|SCRIPT_DIR|SELF_DIR|HERE|BASE_DIR|REPO_DIR)=|HUSKY_UFS_ROOT|BASH_SOURCE|readlink|realpath' /home/builder/migrate-husky-ufs-to-shared-menu.sh
+5:PS4='+ ${BASH_SOURCE##*/}:${LINENO}: '
+8:V2="$HOME/resume-husky-ufs-integration-v2.sh"
+9:V3="$HOME/resume-husky-ufs-integration-v3.sh"
+34:V2="$HOME/resume-husky-ufs-integration-v2.sh"
+35:V3="$HOME/resume-husky-ufs-integration-v3.sh"
+36:ORIGINAL="$HOME/resume-husky-ufs-online-build.sh"
+37:V1="$HOME/resume-husky-ufs-online-build-v1.sh"
+131:if [[ "${BASH_SOURCE[0]}" == "$0" ]]; then
++ audit-husky-ufs-script-paths.sh:52: echo '--- Absolute paths and home references ---'
+--- Absolute paths and home references ---
++ audit-husky-ufs-script-paths.sh:53: grep -nE '(/home/|/mnt/|/tmp/|/usr/local/|\$HOME|~/|/workspace/)' /home/builder/migrate-husky-ufs-to-shared-menu.sh
+8:V2="$HOME/resume-husky-ufs-integration-v2.sh"
+9:V3="$HOME/resume-husky-ufs-integration-v3.sh"
+10:MENU="$HOME/menu.sh"
+34:V2="$HOME/resume-husky-ufs-integration-v2.sh"
+35:V3="$HOME/resume-husky-ufs-integration-v3.sh"
+36:ORIGINAL="$HOME/resume-husky-ufs-online-build.sh"
+37:V1="$HOME/resume-husky-ufs-online-build-v1.sh"
+130:# Launch the shared interactive interface with: bash "$HOME/menu.sh"
+133:    echo "  bash \\"$HOME/menu.sh\\""
++ audit-husky-ufs-script-paths.sh:57: echo '--- Script-to-script calls and sourcing ---'
+--- Script-to-script calls and sourcing ---
++ audit-husky-ufs-script-paths.sh:58: grep -nE '(^|[;&|[:space:]])(source|\.)[[:space:]]|bash[[:space:]]+|exec[[:space:]]+.*\.sh|menu\.sh|integration-v[0-9]+\.sh|online-build' /home/builder/migrate-husky-ufs-to-shared-menu.sh
+8:V2="$HOME/resume-husky-ufs-integration-v2.sh"
+9:V3="$HOME/resume-husky-ufs-integration-v3.sh"
+10:MENU="$HOME/menu.sh"
+16:bash -n "$V2"
+17:bash -n "$V3"
+34:V2="$HOME/resume-husky-ufs-integration-v2.sh"
+35:V3="$HOME/resume-husky-ufs-integration-v3.sh"
+36:ORIGINAL="$HOME/resume-husky-ufs-online-build.sh"
+37:V1="$HOME/resume-husky-ufs-online-build-v1.sh"
+43:source "$V2"
+51:Central menu - menu.sh
+90:            10) bash "$V3" || true; pause_menu ;;
+105:bash -n "$MENU"
+130:# Launch the shared interactive interface with: bash "$HOME/menu.sh"
+133:    echo "  bash \\"$HOME/menu.sh\\""
+160:bash -n "$V2"
+162:bash -n "$V3"
+164:bash -n "$MENU"
+174:if grep -Fq 'resume-husky-ufs-integration-v3.sh' "$V2"; then
+180:grep -Fq '10) bash "$V3"' "$MENU"
+184:echo "V3 dispatch moved to menu.sh: PASS"
+195:echo "No repository source files changed."
+199:echo "  bash \"$MENU\""
++ audit-husky-ufs-script-paths.sh:62: echo '--- Working-directory assumptions ---'
+--- Working-directory assumptions ---
++ audit-husky-ufs-script-paths.sh:63: grep -nE '(^|[;&|[:space:]])cd[[:space:]]|pwd|find[[:space:]].*(-name|-path)|git[[:space:]]+-C' /home/builder/migrate-husky-ufs-to-shared-menu.sh
++ audit-husky-ufs-script-paths.sh:65: true
++ audit-husky-ufs-script-paths.sh:67: echo '--- Relative output and input references ---'
+--- Relative output and input references ---
++ audit-husky-ufs-script-paths.sh:68: grep -nE '(^|[[:space:]])(\./|\.\./)|tee[[:space:]]|-[[:space:]]*O[[:space:]]|--output|--outdir|REPORT=|LOG=' /home/builder/migrate-husky-ufs-to-shared-menu.sh
++ audit-husky-ufs-script-paths.sh:70: true
++ audit-husky-ufs-script-paths.sh:73: echo
+
++ audit-husky-ufs-script-paths.sh:74: echo ==================================================
+==================================================
++ audit-husky-ufs-script-paths.sh:75: echo 'MENU CALL GRAPH'
+MENU CALL GRAPH
++ audit-husky-ufs-script-paths.sh:76: echo ==================================================
+==================================================
++ audit-husky-ufs-script-paths.sh:77: [[ -f /home/builder/menu.sh ]]
++ audit-husky-ufs-script-paths.sh:78: nl -ba /home/builder/menu.sh
++ audit-husky-ufs-script-paths.sh:78: sed -n 1,180p
+     1	#!/usr/bin/env bash
+     2	set -Eeuo pipefail
+     3	umask 077
+     4	
+     5	V2="$HOME/resume-husky-ufs-integration-v2.sh"
+     6	V3="$HOME/resume-husky-ufs-integration-v3.sh"
+     7	ORIGINAL="$HOME/resume-husky-ufs-online-build.sh"
+     8	V1="$HOME/resume-husky-ufs-online-build-v1.sh"
+     9	
+    10	[[ -f "$V2" ]] || { echo "Missing V2 action library: $V2"; exit 1; }
+    11	[[ -f "$V3" ]] || { echo "Missing V3 UFS test: $V3"; exit 1; }
+    12	
+    13	# Load V2 functions and its workspace/report configuration.
+    14	source "$V2"
+    15	
+    16	menu() {
+    17	    while true; do
+    18	        cat <<'EOF'
+    19	
+    20	HUSKY UFS / U-BOOT WORKBENCH
+    21	Central menu - menu.sh
+    22	
+    23	VERSIONED SCRIPTS
+    24	  [0] Original - Initial U-Boot sandbox build workflow
+    25	  [1] V1       - Preserved copy of the original build script
+    26	  [2] V2       - Integration audit and action library checks
+    27	
+    28	INTEGRATION ACTIONS
+    29	  [3] Source audit       - U-Boot / Husky / Zuma UFS implementation
+    30	  [4] Hardware audit     - GS301 clocks, reset, PHY, power and pinctrl
+    31	  [5] UFS audit          - Read-only discovery and LU enumeration
+    32	  [6] Boot audit         - Boot-LU semantics and boot-flow readiness
+    33	  [7] Build validation   - Run the original sandbox build workflow
+    34	  [8] Reports            - View timestamped reports and session logs
+    35	  [9] Version checks     - Syntax, hashes and V1 identity check
+    36	  [10] UFS repository tests - V3 test discovery and safe execution
+    37	
+    38	  [11] Omarchy boot tests - inspect local Omarchy boot test runner
+    39	  [Q] Quit
+    40	
+    41	V2 contains reusable actions; it no longer owns the menu.
+    42	V3 is a standalone UFS test action.
+    43	No physical-device writes, flashing or rebooting are performed.
+    44	EOF
+    45	
+    46	        printf '\nSelect an action (0-10, Q): '
+    47	        IFS= read -r choice || choice=q
+    48	        choice="${choice//[[:space:]]/}"
+    49	
+    50	        case "$choice" in
+    51	            0) action_run_original || true; pause_menu ;;
+    52	            1) action_run_v1 || true; pause_menu ;;
+    53	            2) action_run_v2_checks || true; pause_menu ;;
+    54	            3) action_source_audit || true; pause_menu ;;
+    55	            4) action_hardware_audit || true; pause_menu ;;
+    56	            5) action_ufs_audit || true; pause_menu ;;
+    57	            6) action_boot_audit || true; pause_menu ;;
+    58	            7) action_build_validation || true; pause_menu ;;
+    59	            8) action_reports || true; pause_menu ;;
+    60	            9) action_versions || true; pause_menu ;;
+    61	            10) bash "$V3" || true; pause_menu ;;
+    62	            11) HUSKY_UFS_ROOT="${ROOT:-}" bash "$HOME/omarchy-boot-tests.sh" || true; pause_menu ;;
+    63	            q|Q) log "User selected Quit."; break ;;
+    64	            *) echo "Invalid selection: $choice"; sleep 1 ;;
+    65	        esac
+    66	    done
+    67	}
+    68	
+    69	log "Central menu starting."
+    70	log "V2 action library: $V2"
+    71	log "V3 UFS test action: $V3"
+    72	menu
+    73	log "Central menu exited."
++ audit-husky-ufs-script-paths.sh:81: echo
+
++ audit-husky-ufs-script-paths.sh:82: echo ==================================================
+==================================================
++ audit-husky-ufs-script-paths.sh:83: echo 'V2 INITIALIZATION AND LIBRARY END'
+V2 INITIALIZATION AND LIBRARY END
++ audit-husky-ufs-script-paths.sh:84: echo ==================================================
+==================================================
++ audit-husky-ufs-script-paths.sh:85: [[ -f /home/builder/resume-husky-ufs-integration-v2.sh ]]
++ audit-husky-ufs-script-paths.sh:86: nl -ba /home/builder/resume-husky-ufs-integration-v2.sh
++ audit-husky-ufs-script-paths.sh:87: sed -n '1,110p;240,310p'
+     1	#!/usr/bin/env bash
+     2	# ============================================================
+     3	# HUSKY GS301 UFS INTEGRATION WORKBENCH - V2
+     4	#
+     5	# DESCRIPTION
+     6	# Versioned launcher and continuing integration workbench for
+     7	# Pixel 8 Pro Husky / Tensor G3 / GS301 UFS integration.
+     8	#
+     9	# VERSION HISTORY
+    10	# Original: Initial U-Boot sandbox build and dependency workflow.
+    11	# V1:       Preserved, byte-identical copy of the original script.
+    12	# V2:       Interactive menu, version launcher, source audits,
+    13	#           hardware integration audit, read-only UFS audit,
+    14	#           boot-flow audit, build validation and report viewer.
+    15	#
+    16	# SAFETY
+    17	# - Source repositories are inspected read-only by audit actions.
+    18	# - Build validation runs the original build script.
+    19	# - No phone flashing, rebooting, partition writes or UFS writes.
+    20	# - No boot-LU changes, firmware updates or signature bypass.
+    21	# - Publication is disabled unless explicitly configured.
+    22	# ============================================================
+    23	
+    24	set -Eeuo pipefail
+    25	umask 077
+    26	
+    27	ORIGINAL="$HOME/resume-husky-ufs-online-build.sh"
+    28	V1="$HOME/resume-husky-ufs-online-build-v1.sh"
+    29	V2="$HOME/resume-husky-ufs-integration-v2.sh"
+    30	
+    31	ROOT="${HUSKY_UFS_ROOT:-}"
+    32	if [[ -z "$ROOT" ]]; then
+    33	    ROOT="$(find "$HOME" -maxdepth 1 -type d \
+    34	        -name 'husky-ufs-online-*' -print 2>/dev/null |
+    35	        sort | tail -n 1)"
+    36	fi
+    37	[[ -n "$ROOT" ]] || ROOT="$HOME/husky-ufs-online-workbench"
+    38	
+    39	SOURCES="$ROOT/sources"
+    40	BUILD="$ROOT/build"
+    41	EVIDENCE="$ROOT/evidence"
+    42	REPORTS="$EVIDENCE/reports"
+    43	LOGDIR="$EVIDENCE/logs"
+    44	
+    45	mkdir -p "$REPORTS" "$LOGDIR"
+    46	
+    47	UTC="$(date -u +%Y%m%dT%H%M%SZ)"
+    48	SESSION_LOG="$LOGDIR/v2-session-$UTC.txt"
+    49	REPORT="$REPORTS/v2-report-$UTC.txt"
+    50	
+    51	# Keep a full session transcript.
+    52	exec > >(tee -a "$SESSION_LOG") 2>&1
+    53	PS4='+ ${BASH_SOURCE##*/}:${LINENO}: '
+    54	set -x
+    55	
+    56	log() { printf '[%s] %s\n' "$(date -u +%FT%TZ)" "$*"; }
+    57	pause_menu() {
+    58	    printf '\nAction complete. Press Enter to return to the menu...'
+    59	    read -r _
+    60	}
+    61	header() {
+    62	    clear 2>/dev/null || true
+    63	    cat <<'EOF'
+    64	============================================================
+    65	       HUSKY GS301 UFS INTEGRATION WORKBENCH
+    66	============================================================
+    67	Pixel 8 Pro Husky | Tensor G3 | GS301
+    68	Versioned build and integration workflow
+    69	============================================================
+    70	EOF
+    71	}
+    72	report_start() {
+    73	    {
+    74	        echo "HUSKY GS301 UFS INTEGRATION REPORT"
+    75	        echo "UTC: $(date -u +%FT%TZ)"
+    76	        echo "Workspace: $ROOT"
+    77	        echo "Original: $ORIGINAL"
+    78	        echo "V1: $V1"
+    79	        echo "V2: $V2"
+    80	        echo "Safety: no device writes, flashing or rebooting"
+    81	        echo
+    82	    } > "$REPORT"
+    83	}
+    84	report_add() {
+    85	    printf '%s\n' "$*" | tee -a "$REPORT"
+    86	}
+    87	repo_status() {
+    88	    local name="$1" dir="$2"
+    89	    report_add ""
+    90	    report_add "===== REPOSITORY: $name ====="
+    91	    if [[ ! -d "$dir/.git" ]]; then
+    92	        report_add "NOT FOUND: $dir"
+    93	        return 0
+    94	    fi
+    95	    report_add "PATH: $dir"
+    96	    report_add "ORIGIN: $(git -C "$dir" remote get-url origin 2>/dev/null || echo UNKNOWN)"
+    97	    report_add "HEAD: $(git -C "$dir" rev-parse HEAD 2>/dev/null || echo UNKNOWN)"
+    98	    report_add "BRANCH: $(git -C "$dir" branch --show-current 2>/dev/null || echo UNKNOWN)"
+    99	    report_add "WORKTREE:"
+   100	    git -C "$dir" status --short 2>&1 | tee -a "$REPORT" || true
+   101	}
+   102	scan_patterns() {
+   103	    local title="$1"
+   104	    shift
+   105	    report_add ""
+   106	    report_add "===== $title ====="
+   107	    local dir
+   108	    for dir in "$@"; do
+   109	        [[ -d "$dir" ]] || continue
+   110	        report_add "--- $dir ---"
+   240	}
+   241	action_reports() {
+   242	    header
+   243	    echo "REPORTS: $REPORTS"
+   244	    echo "LOGS:    $LOGDIR"
+   245	    echo
+   246	    find "$REPORTS" "$LOGDIR" -maxdepth 1 -type f \
+   247	        -printf '%TY-%Tm-%Td %TH:%TM  %p\n' 2>/dev/null |
+   248	        sort -r | head -n 80
+   249	    echo
+   250	    read -r -p "Enter a report/log path to view, or Enter to return: " selected
+   251	    if [[ -n "$selected" ]]; then
+   252	        case "$selected" in
+   253	            "$REPORTS"/*|"$LOGDIR"/*)
+   254	                [[ -f "$selected" ]] && less "$selected" || echo "File not found."
+   255	                ;;
+   256	            *) echo "Path rejected: choose a file under reports or logs." ;;
+   257	        esac
+   258	    fi
+   259	}
+   260	action_run_original() {
+   261	    header
+   262	    log "Launching original build script."
+   263	    bash "$ORIGINAL"
+   264	}
+   265	action_run_v1() {
+   266	    header
+   267	    log "Launching V1 preserved build script."
+   268	    bash "$V1"
+   269	}
+   270	action_run_v2_checks() {
+   271	    action_versions
+   272	}
+   273	
+   274	# V2 is now a reusable action library.
+   275	# Launch the shared interactive interface with: bash "$HOME/menu.sh"
+   276	if [[ "${BASH_SOURCE[0]}" == "$0" ]]; then
+   277	    echo "V2 is an action library; launch the shared menu instead:"
+   278	    echo "  bash \"$HOME/menu.sh\""
+   279	    exit 2
+   280	fi
++ audit-husky-ufs-script-paths.sh:90: echo
+
++ audit-husky-ufs-script-paths.sh:91: echo ==================================================
+==================================================
++ audit-husky-ufs-script-paths.sh:92: echo 'V3 INITIALIZATION AND OUTPUT'
+V3 INITIALIZATION AND OUTPUT
++ audit-husky-ufs-script-paths.sh:93: echo ==================================================
+==================================================
++ audit-husky-ufs-script-paths.sh:94: [[ -f /home/builder/resume-husky-ufs-integration-v3.sh ]]
++ audit-husky-ufs-script-paths.sh:95: nl -ba /home/builder/resume-husky-ufs-integration-v3.sh
++ audit-husky-ufs-script-paths.sh:96: sed -n '1,100p;210,290p'
+     1	#!/usr/bin/env bash
+     2	set -Eeuo pipefail
+     3	umask 077
+     4	
+     5	PS4='+ ${BASH_SOURCE##*/}:${LINENO}: '
+     6	UTC="$(date -u +%Y%m%dT%H%M%SZ)"
+     7	
+     8	ROOT="${HUSKY_UFS_ROOT:-}"
+     9	if [[ -z "$ROOT" ]]; then
+    10	    ROOT="$(
+    11	        find "$HOME" -maxdepth 1 -type d \
+    12	            -name 'husky-ufs-online-*' -print |
+    13	        sort | tail -n 1
+    14	    )"
+    15	fi
+    16	
+    17	if [[ -z "$ROOT" || ! -d "$ROOT/sources" ]]; then
+    18	    echo "ERROR: Cannot locate Husky UFS workspace."
+    19	    exit 2
+    20	fi
+    21	
+    22	EVIDENCE="$ROOT/evidence"
+    23	REPORTS="$EVIDENCE/reports"
+    24	LOGS="$EVIDENCE/logs"
+    25	mkdir -p "$REPORTS" "$LOGS"
+    26	
+    27	LOG="$LOGS/v3-ufs-tests-$UTC.txt"
+    28	REPORT="$REPORTS/v3-ufs-test-report-$UTC.txt"
+    29	
+    30	exec > >(tee -a "$LOG") 2>&1
+    31	set -x
+    32	
+    33	report() {
+    34	    printf '%s\n' "$*" | tee -a "$REPORT"
+    35	}
+    36	
+    37	: > "$REPORT"
+    38	
+    39	echo "=========================================================="
+    40	echo "V3 - UFS REPOSITORY TEST INTEGRATION"
+    41	echo "=========================================================="
+    42	echo "UTC: $UTC"
+    43	echo "Workspace: $ROOT"
+    44	echo "Report: $REPORT"
+    45	echo "Log: $LOG"
+    46	echo
+    47	echo "SAFETY POLICY:"
+    48	echo "- No source repository modifications."
+    49	echo "- No fetch, clone, commit, push or upload."
+    50	echo "- No sudo or elevated commands."
+    51	echo "- No device connection, flash, reboot or partition writes."
+    52	echo "- Do not run tests that may write to physical UFS."
+    53	echo "- Sandbox tests only when a matching test is identified."
+    54	echo
+    55	
+    56	report "V3 UFS TEST REPORT"
+    57	report "UTC: $UTC"
+    58	report "WORKSPACE: $ROOT"
+    59	report "POLICY: READ-ONLY SOURCE AUDIT; NO DEVICE WRITES"
+    60	report ""
+    61	
+    62	UBOOT="$ROOT/sources/uboot"
+    63	OUT="$ROOT/build/sandbox"
+    64	UBOOT_BIN="$OUT/u-boot"
+    65	
+    66	if [[ ! -d "$UBOOT/.git" && ! -f "$UBOOT/.git" ]]; then
+    67	    report "ERROR: U-Boot repository not found at $UBOOT"
+    68	    exit 2
+    69	fi
+    70	
+    71	report "===== REPOSITORY INVENTORY ====="
+    72	
+    73	while IFS= read -r -d '' dir; do
+    74	    if git -C "$dir" rev-parse --is-inside-work-tree >/dev/null 2>&1; then
+    75	        name="${dir##*/}"
+    76	        head="$(git -C "$dir" rev-parse HEAD)"
+    77	        branch="$(git -C "$dir" branch --show-current)"
+    78	        origin="$(git -C "$dir" remote get-url origin 2>/dev/null || true)"
+    79	        report ""
+    80	        report "REPOSITORY: $name"
+    81	        report "PATH: $dir"
+    82	        report "ORIGIN: $origin"
+    83	        report "BRANCH: $branch"
+    84	        report "HEAD: $head"
+    85	        if [[ -z "$(git -C "$dir" status --porcelain)" ]]; then
+    86	            report "WORKTREE: CLEAN"
+    87	        else
+    88	            report "WORKTREE: HAS LOCAL CHANGES (PRESERVED)"
+    89	        fi
+    90	    fi
+    91	done < <(find "$ROOT/sources" -mindepth 1 -maxdepth 1 -type d -print0)
+    92	
+    93	report ""
+    94	report "===== UFS TEST DISCOVERY ====="
+    95	
+    96	DISCOVERY="$ROOT/evidence/v3-ufs-discovery-$UTC"
+    97	mkdir -p "$DISCOVERY"
+    98	
+    99	# Find test-related files whose names explicitly identify UFS.
+   100	find "$ROOT/sources" \
+   210	    report "U-BOOT UFS UNIT TEST EXIT CODE: $rc"
+   211	    if (( rc == 0 )); then
+   212	        report "RESULT: COMMAND PASSED"
+   213	    else
+   214	        report "RESULT: COMMAND FAILED OR TEST SELECTOR UNSUPPORTED"
+   215	    fi
+   216	
+   217	elif [[ ! -x "$UBOOT_BIN" ]]; then
+   218	    report "SKIPPED: SANDBOX BINARY NOT PRESENT: $UBOOT_BIN"
+   219	    report "Build or locate the sandbox binary before running U-Boot tests."
+   220	else
+   221	    report "SKIPPED: NO MATCHING UFS UNIT TEST REGISTRATION IDENTIFIED."
+   222	    report "No generic test command will be substituted for the repository's own UFS tests."
+   223	fi
+   224	
+   225	report ""
+   226	report "===== PYTEST DISCOVERY ====="
+   227	
+   228	if [[ -f "$UBOOT/test/py/test.py" ]]; then
+   229	    report "U-BOOT PYTEST RUNNER FOUND: $UBOOT/test/py/test.py"
+   230	    if find "$UBOOT/test/py/tests" -type f \
+   231	        \( -iname '*ufs*' -o -iname '*storage*' \) \
+   232	        -print -quit 2>/dev/null | grep -q .; then
+   233	        report "POTENTIAL UFS/STORAGE PYTEST FILE FOUND."
+   234	        report "Not automatically executed: test selection and side effects require inspection."
+   235	    else
+   236	        report "No UFS-named pytest module found."
+   237	    fi
+   238	else
+   239	    report "U-BOOT PYTEST RUNNER NOT FOUND."
+   240	fi
+   241	
+   242	report ""
+   243	report "===== FINAL CLASSIFICATION ====="
+   244	report "DISCOVERED TEST FILE LIST: $DISCOVERY"
+   245	report "REPORT: $REPORT"
+   246	report "EXECUTION LOG: $LOG"
+   247	report ""
+   248	report "A sandbox result does not prove GS301 hardware UFS operation."
+   249	report "Hardware-dependent tests remain NOT RUN."
+   250	report "No physical UFS writes were attempted."
+   251	report "V3 COMPLETE"
+   252	
+   253	echo
+   254	echo "V3 completed."
+   255	echo "Report: $REPORT"
+   256	echo "Log: $LOG"
+   257	echo "Discovery: $DISCOVERY"
++ audit-husky-ufs-script-paths.sh:99: echo
+
++ audit-husky-ufs-script-paths.sh:100: echo ==================================================
+==================================================
++ audit-husky-ufs-script-paths.sh:101: echo 'WORKSPACE REPOSITORY PATHS'
+WORKSPACE REPOSITORY PATHS
++ audit-husky-ufs-script-paths.sh:102: echo ==================================================
+==================================================
++ audit-husky-ufs-script-paths.sh:103: for d in "$ROOT/sources/uboot" "$ROOT/sources/pmos-husky" "$ROOT/sources/linux-omamobile" "$ROOT/sources/omamobile" "$ROOT/sources/pixel-boot-control"
++ audit-husky-ufs-script-paths.sh:109: [[ -d /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot/.git ]]
++ audit-husky-ufs-script-paths.sh:110: printf 'FOUND\t%s\t' /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot
+FOUND	/home/builder/husky-ufs-online-20261210T081133Z/sources/uboot	+ audit-husky-ufs-script-paths.sh:111: git -C /home/builder/husky-ufs-online-20261210T081133Z/sources/uboot rev-parse --short HEAD
+ddb50d58
++ audit-husky-ufs-script-paths.sh:103: for d in "$ROOT/sources/uboot" "$ROOT/sources/pmos-husky" "$ROOT/sources/linux-omamobile" "$ROOT/sources/omamobile" "$ROOT/sources/pixel-boot-control"
++ audit-husky-ufs-script-paths.sh:109: [[ -d /home/builder/husky-ufs-online-20261210T081133Z/sources/pmos-husky/.git ]]
++ audit-husky-ufs-script-paths.sh:110: printf 'FOUND\t%s\t' /home/builder/husky-ufs-online-20261210T081133Z/sources/pmos-husky
+FOUND	/home/builder/husky-ufs-online-20261210T081133Z/sources/pmos-husky	+ audit-husky-ufs-script-paths.sh:111: git -C /home/builder/husky-ufs-online-20261210T081133Z/sources/pmos-husky rev-parse --short HEAD
+eda1fc4
++ audit-husky-ufs-script-paths.sh:103: for d in "$ROOT/sources/uboot" "$ROOT/sources/pmos-husky" "$ROOT/sources/linux-omamobile" "$ROOT/sources/omamobile" "$ROOT/sources/pixel-boot-control"
++ audit-husky-ufs-script-paths.sh:109: [[ -d /home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile/.git ]]
++ audit-husky-ufs-script-paths.sh:110: printf 'FOUND\t%s\t' /home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile
+FOUND	/home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile	+ audit-husky-ufs-script-paths.sh:111: git -C /home/builder/husky-ufs-online-20261210T081133Z/sources/linux-omamobile rev-parse --short HEAD
+d51b3a869
++ audit-husky-ufs-script-paths.sh:103: for d in "$ROOT/sources/uboot" "$ROOT/sources/pmos-husky" "$ROOT/sources/linux-omamobile" "$ROOT/sources/omamobile" "$ROOT/sources/pixel-boot-control"
++ audit-husky-ufs-script-paths.sh:109: [[ -d /home/builder/husky-ufs-online-20261210T081133Z/sources/omamobile/.git ]]
++ audit-husky-ufs-script-paths.sh:110: printf 'FOUND\t%s\t' /home/builder/husky-ufs-online-20261210T081133Z/sources/omamobile
+FOUND	/home/builder/husky-ufs-online-20261210T081133Z/sources/omamobile	+ audit-husky-ufs-script-paths.sh:111: git -C /home/builder/husky-ufs-online-20261210T081133Z/sources/omamobile rev-parse --short HEAD
+cbd411b
++ audit-husky-ufs-script-paths.sh:103: for d in "$ROOT/sources/uboot" "$ROOT/sources/pmos-husky" "$ROOT/sources/linux-omamobile" "$ROOT/sources/omamobile" "$ROOT/sources/pixel-boot-control"
++ audit-husky-ufs-script-paths.sh:109: [[ -d /home/builder/husky-ufs-online-20261210T081133Z/sources/pixel-boot-control/.git ]]
++ audit-husky-ufs-script-paths.sh:110: printf 'FOUND\t%s\t' /home/builder/husky-ufs-online-20261210T081133Z/sources/pixel-boot-control
+FOUND	/home/builder/husky-ufs-online-20261210T081133Z/sources/pixel-boot-control	+ audit-husky-ufs-script-paths.sh:111: git -C /home/builder/husky-ufs-online-20261210T081133Z/sources/pixel-boot-control rev-parse --short HEAD
+f75cab4
++ audit-husky-ufs-script-paths.sh:117: echo
+
++ audit-husky-ufs-script-paths.sh:118: echo '=== AUDIT COMPLETE ==='
+=== AUDIT COMPLETE ===
++ audit-husky-ufs-script-paths.sh:119: echo 'Report: /home/builder/husky-ufs-online-20261210T081133Z/evidence/script-path-audit-20261210T095638Z.txt'
+Report: /home/builder/husky-ufs-online-20261210T081133Z/evidence/script-path-audit-20261210T095638Z.txt
++ audit-husky-ufs-script-paths.sh:120: echo 'No scripts or repository files were changed.'
+No scripts or repository files were changed.

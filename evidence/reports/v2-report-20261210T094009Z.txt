@@ -1,0 +1,21 @@
+HUSKY GS301 UFS INTEGRATION REPORT
+UTC: 2026-12-10T09:40:23Z
+Workspace: /home/builder/husky-ufs-online-20261210T081133Z
+Original: /home/builder/resume-husky-ufs-online-build.sh
+V1: /home/builder/resume-husky-ufs-online-build-v1.sh
+V2: /home/builder/resume-husky-ufs-integration-v2.sh
+Safety: no device writes, flashing or rebooting
+
+FILE: /home/builder/resume-husky-ufs-online-build.sh
+SHA256: 80f2ca6356d7ce3e01af3aa3b260770d16c6f8ddf4f62affed6a0324cb9ff71d
+MODE: 700
+FILE: /home/builder/resume-husky-ufs-online-build-v1.sh
+SHA256: 80f2ca6356d7ce3e01af3aa3b260770d16c6f8ddf4f62affed6a0324cb9ff71d
+MODE: 700
+FILE: /home/builder/resume-husky-ufs-integration-v2.sh
+SHA256: bad37dc31e24c23861551e2119485174550339e35b8d284841a8fa1e4996d5a5
+MODE: 700
+V1 byte-identical to original: YES
+Original syntax: PASS
+V1 syntax: PASS
+V2 syntax: PASS

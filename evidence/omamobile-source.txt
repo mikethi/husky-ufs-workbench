@@ -1,0 +1,8 @@
+NAME=omamobile
+URL=https://github.com/derekross/omamobile.git
+BRANCH=main
+HEAD=cbd411b37724dd2cb7f6c12674baa1451c2bb8f4
+COMMIT=cbd411b37724dd2cb7f6c12674baa1451c2bb8f4 2026-12-09T19:40:56-05:00 omamobile-shell 0.2.175: monitor scale 1.25 and GDK_SCALE 1 on the Galaxy Tab A7 Lite (#1253)
+REMOTE:
+origin	https://github.com/derekross/omamobile.git (fetch)
+origin	https://github.com/derekross/omamobile.git (push)
